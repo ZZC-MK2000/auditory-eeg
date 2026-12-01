@@ -10,3 +10,5 @@ workspace/
 *.mp3
 *.mat
 *.jsonl
+# Optional local LP-MusicCaps source dependency
+code/information/lpmc_model/

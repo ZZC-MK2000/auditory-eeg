@@ -222,7 +222,7 @@ def main():
     if args.audio_oracle:
         audit_audio_oracle(args.out, dataset, args.clap_dir, device)
         return
-    if (args.listeners < 5 or min(args.window_seconds, args.hop_seconds, args.first_second) < 1
+    if (args.listeners < 5 or min(args.window_seconds, args.hop_seconds) < 1 or args.first_second < 0
             or (args.windows_per_song != 0 and args.windows_per_song < 4)):
         parser.error("Select at least five listeners, four windows per song, and positive timing parameters")
     args.out.mkdir(parents=True, exist_ok=True)
