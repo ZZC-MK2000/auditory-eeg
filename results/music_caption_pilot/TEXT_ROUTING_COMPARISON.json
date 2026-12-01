@@ -1,0 +1,59 @@
+{
+  "question": "Does feeding BART the caption-gated MoE output improve attribute sentences or same-song nonoverlapping caption retrieval?",
+  "protocol": {
+    "nmedt": "20 listeners, 10 songs, 48 nonoverlapping 5-second windows per song, temporal blocks 36/6/6",
+    "musin": "10 audited listeners, 12 songs, 16 nonoverlapping 5-second windows per song, temporal blocks 12/2/2",
+    "retrieval": "Generated sentence CLAP-text embedding versus cached LP-MusicCaps reference embedding for the matching audio window; pairwise comparison against same-song nonoverlapping windows.",
+    "pairwise_random_accuracy": 0.5
+  },
+  "results": {
+    "NMED-T": {
+      "shared_ordered": {
+        "attribute_window_accuracy": 0.7766666666666666,
+        "attribute_trial_accuracy": 0.808,
+        "same_song_pair_accuracy": 0.5046666666666667,
+        "same_song_mean_margin": 0.001305,
+        "audio_oracle_same_song_pair_accuracy": 0.5333333333333333,
+        "unique_generated_texts": 9
+      },
+      "routed_ordered": {
+        "attribute_window_accuracy": 0.7953333333333333,
+        "attribute_trial_accuracy": 0.831,
+        "same_song_pair_accuracy": 0.5006666666666667,
+        "same_song_mean_margin": -0.000124,
+        "audio_oracle_same_song_pair_accuracy": 0.5333333333333333,
+        "unique_generated_texts": 8
+      }
+    },
+    "MUSIN-G": {
+      "shared_pooled": {
+        "attribute_window_accuracy": 0.745,
+        "attribute_trial_accuracy": 0.7583333333333333,
+        "same_song_pair_accuracy": 0.4958333333333333,
+        "same_song_mean_margin": -0.000105,
+        "audio_oracle_same_song_pair_accuracy": 0.5,
+        "unique_generated_texts": 6
+      },
+      "routed_pooled": {
+        "attribute_window_accuracy": 0.6975,
+        "attribute_trial_accuracy": 0.7033333333333334,
+        "same_song_pair_accuracy": 0.4916666666666667,
+        "same_song_mean_margin": 0.000717,
+        "audio_oracle_same_song_pair_accuracy": 0.5,
+        "unique_generated_texts": 4
+      }
+    }
+  },
+  "conclusions": [
+    "Caption routing improves NMED-T controlled attribute sentences but not same-song segment retrieval.",
+    "Caption routing does not improve MUSIN-G attribute sentences or same-song segment retrieval.",
+    "Both datasets remain near 50% on same-song nonoverlapping retrieval; the audio oracle is 53.3% on NMED-T and 50.0% on MUSIN-G.",
+    "The current song-level attribute labels and controlled sentences do not establish segment-level description decoding."
+  ],
+  "artifacts": {
+    "NMED-T_shared": "nmedt_5s_text_decoder/retrieval.json",
+    "NMED-T_routed": "nmedt_5s_text_decoder_routed/retrieval.json",
+    "MUSIN-G_shared": "musin_5s_text_decoder_pooled/retrieval.json",
+    "MUSIN-G_routed": "musin_5s_text_decoder_routed/retrieval.json"
+  }
+}

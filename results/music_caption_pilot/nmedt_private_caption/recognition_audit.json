@@ -1,0 +1,82 @@
+{
+  "direct": {
+    "frozen": [
+      {
+        "max_embedding_change": 0.0,
+        "max_score_change": 0.0,
+        "changed_song_count": 0
+      },
+      {
+        "max_embedding_change": 0.0,
+        "max_score_change": 0.0,
+        "changed_song_count": 0
+      },
+      {
+        "max_embedding_change": 0.0,
+        "max_score_change": 0.0,
+        "changed_song_count": 0
+      }
+    ],
+    "private": [
+      {
+        "max_embedding_change": 0.0,
+        "max_score_change": 0.0,
+        "changed_song_count": 0
+      },
+      {
+        "max_embedding_change": 0.0,
+        "max_score_change": 0.0,
+        "changed_song_count": 0
+      },
+      {
+        "max_embedding_change": 0.0,
+        "max_score_change": 0.0,
+        "changed_song_count": 0
+      }
+    ],
+    "temporal": [
+      {
+        "max_embedding_change": 0.0,
+        "max_score_change": 0.0,
+        "changed_song_count": 0
+      },
+      {
+        "max_embedding_change": 0.0,
+        "max_score_change": 0.0,
+        "changed_song_count": 0
+      },
+      {
+        "max_embedding_change": 0.0,
+        "max_score_change": 0.0,
+        "changed_song_count": 0
+      }
+    ],
+    "fine": [
+      {
+        "max_embedding_change": 0.0,
+        "max_score_change": 0.0,
+        "changed_song_count": 0
+      },
+      {
+        "max_embedding_change": 0.0,
+        "max_score_change": 0.0,
+        "changed_song_count": 0
+      },
+      {
+        "max_embedding_change": 0.0,
+        "max_score_change": 0.0,
+        "changed_song_count": 0
+      }
+    ]
+  },
+  "spectral": {
+    "window_top1": 0.7525,
+    "trial_top1": 0.83,
+    "windows": 1200,
+    "trials": 200
+  },
+  "spectral_input_max_change": 0.0,
+  "spectral_windows_verified": 9600,
+  "archive_refit_changed_predictions": 0,
+  "archive_refit_max_probability_delta": 0.0
+}

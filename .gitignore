@@ -1,0 +1,12 @@
+__pycache__/
+data/
+raw/
+models/
+workspace/
+*.pt
+*.npy
+*.npz
+*.wav
+*.mp3
+*.mat
+*.jsonl

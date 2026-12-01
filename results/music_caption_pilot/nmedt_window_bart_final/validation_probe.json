@@ -1,0 +1,65 @@
+{
+  "split": "validation only",
+  "continuous_readouts": {
+    "csp_bandpower_100": {
+      "pair_accuracy": 0.4584722222222222,
+      "pair_accuracy_by_song": {
+        "22": 0.475,
+        "23": 0.4111111111111111,
+        "25": 0.42,
+        "27": 0.43125,
+        "29": 0.555
+      },
+      "song_bootstrap_interval": [
+        0.4186944444444444,
+        0.5102222222222224
+      ],
+      "stimulus_pairs": 38
+    },
+    "csp_bandpower_1000": {
+      "pair_accuracy": 0.45111111111111113,
+      "pair_accuracy_by_song": {
+        "22": 0.45,
+        "23": 0.40555555555555556,
+        "25": 0.41,
+        "27": 0.425,
+        "29": 0.565
+      },
+      "song_bootstrap_interval": [
+        0.4112222222222222,
+        0.5101111111111111
+      ],
+      "stimulus_pairs": 38
+    },
+    "caption_expert_100": {
+      "pair_accuracy": 0.5093611111111112,
+      "pair_accuracy_by_song": {
+        "22": 0.4666666666666667,
+        "23": 0.4388888888888889,
+        "25": 0.59,
+        "27": 0.55625,
+        "29": 0.495
+      },
+      "song_bootstrap_interval": [
+        0.4612222222222222,
+        0.5585833333333332
+      ],
+      "stimulus_pairs": 38
+    },
+    "caption_expert_1000": {
+      "pair_accuracy": 0.5218055555555555,
+      "pair_accuracy_by_song": {
+        "22": 0.475,
+        "23": 0.4777777777777778,
+        "25": 0.59,
+        "27": 0.55625,
+        "29": 0.51
+      },
+      "song_bootstrap_interval": [
+        0.48311111111111116,
+        0.5608055555555554
+      ],
+      "stimulus_pairs": 38
+    }
+  }
+}
