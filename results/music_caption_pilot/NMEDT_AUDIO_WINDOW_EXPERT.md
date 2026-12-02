@@ -1,5 +1,7 @@
 # NMED-T 音频窗定位专家
 
+> 此实验已归档。复现命令对应[实验时的代码版本](https://github.com/ZZC-MK2000/auditory-eeg/tree/840eff8e1afd616de5536c3d13507cafde428db2)。
+
 给定正确歌曲，模型从同曲 48 个 5 秒参考音频窗中检索准确起始位置。按整次播放留出时，三个种子的平均 Top‑1 为 2.20%，均匀随机为 2.08%。本次证据不足以把它作为可靠的片段定位器。
 
 ## 结构与训练
@@ -33,7 +35,7 @@
 
 ## 复现与载入
 
-在 pioneer 工作区，用项目 Python 环境运行。每个训练输出目录须是新目录。
+在上方链接的实验版本中，用项目 Python 环境运行。每个训练输出目录须是新目录。
 
 ```text
 python code/auditory_encoder/train_music_caption_alignment.py --cache <NMED-T完整五秒缓存> --out <试次底座目录> --split trial --architecture moe --tasks both --song-target audio --arms regional_csp --seeds 0 --epochs 24 --patience 6 --batch 96 --rank-loss correlation

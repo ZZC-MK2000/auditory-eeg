@@ -1,5 +1,7 @@
 # MUSIN-G 八秒同试次音频窗定位
 
+> 此实验已归档。复现命令对应[实验时的代码版本](https://github.com/ZZC-MK2000/auditory-eeg/tree/840eff8e1afd616de5536c3d13507cafde428db2)。
+
 给定一次未参与训练的播放及其音轨，从同一首歌的 12–16 个候选窗中找回 EEG 对应的准确起点。MoE 窗定位专家的 Top‑1 为 7.39%，均匀随机为 6.93%，直接预测时间位置的同结构对照为 7.31%。三者表现接近。
 
 ## 数据与划分
@@ -26,7 +28,7 @@
 
 ## 复现
 
-使用项目 Python 环境和现有的 MUSIN-G 原始目录、对齐核验、LP-MusicCaps 模型与 CLAP 快照。每次运行使用新的输出目录。
+在上方链接的实验版本中，使用项目 Python 环境和现有的 MUSIN-G 原始目录、对齐核验、LP-MusicCaps 模型与 CLAP 快照。每次运行使用新的输出目录。
 
 ```text
 python code/auditory_encoder/prepare_music_caption_alignment.py --data-root <数据根目录> --clap-dir <CLAP快照> --out <八秒缓存> --listeners 10 --windows-per-song 0 --first-second 0 --window-seconds 8 --hop-seconds 8
