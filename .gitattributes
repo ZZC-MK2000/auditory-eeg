@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.npy binary
+*.npz binary
+*.pt binary
+*.gz binary
+*.zip binary
+protocol/*/manifest.json -text whitespace=cr-at-eol

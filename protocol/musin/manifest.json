@@ -1,0 +1,1353 @@
+{
+  "dataset": "MUSIN-G",
+  "timing_audit_sha256": "89095d9ca8ae7859488274b26f5e367f4ab5df2524171af55d13cf33e60ade24",
+  "window_seconds": 5,
+  "hop_seconds": 5,
+  "eeg_rate": 200,
+  "subjects": [
+    "sub-001",
+    "sub-002",
+    "sub-003",
+    "sub-004",
+    "sub-005",
+    "sub-006",
+    "sub-007",
+    "sub-008",
+    "sub-009",
+    "sub-010"
+  ],
+  "test_subjects": [
+    "sub-009",
+    "sub-010"
+  ],
+  "val_subjects": [
+    "sub-008"
+  ],
+  "val_songs": [
+    3,
+    9
+  ],
+  "test_songs": [
+    6,
+    10,
+    12
+  ],
+  "legacy_electrodes": [
+    25,
+    8,
+    33,
+    24,
+    5,
+    124,
+    122,
+    45,
+    42,
+    55,
+    93,
+    108,
+    58,
+    60,
+    62,
+    85,
+    96,
+    70,
+    83
+  ],
+  "region_indices": {
+    "frontal": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      31,
+      32,
+      33,
+      37,
+      110,
+      111,
+      115,
+      116,
+      117,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+    ],
+    "central": [
+      6,
+      29,
+      30,
+      79,
+      104,
+      105
+    ],
+    "temporal": [
+      34,
+      35,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      55,
+      56,
+      62,
+      92,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      106,
+      107,
+      108,
+      109,
+      112,
+      113,
+      114,
+      118,
+      119
+    ],
+    "parietal": [
+      36,
+      52,
+      53,
+      54,
+      78,
+      85,
+      86
+    ],
+    "occipital": [
+      50,
+      51,
+      57,
+      58,
+      59,
+      60,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      80,
+      81,
+      82,
+      83,
+      84,
+      87,
+      88,
+      89,
+      90,
+      91,
+      93,
+      94,
+      95,
+      96
+    ]
+  },
+  "clap_checkpoint": "8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a",
+  "clips": [
+    {
+      "song": 1,
+      "start_s": 16,
+      "pulse_proxy": 0.037836691930612544,
+      "caption": "Amateur recording of electronic drum sounds played in free time. The sound is quiet, low fidelity and instrumental."
+    },
+    {
+      "song": 1,
+      "start_s": 21,
+      "pulse_proxy": 0.043874751799834015,
+      "caption": "Amateur recording of electronic drum sounds played in free time. The sound is quiet, low fidelity and instrumental."
+    },
+    {
+      "song": 1,
+      "start_s": 26,
+      "pulse_proxy": 0.057519596524638936,
+      "caption": "Amateur recording of electronic drum sounds played in free time. The sound is quiet, low fidelity and instrumental."
+    },
+    {
+      "song": 1,
+      "start_s": 31,
+      "pulse_proxy": 0.04490243089517011,
+      "caption": "Amateur recording of electronic drum sounds played in free time. The sound is quiet, low fidelity and instrumental."
+    },
+    {
+      "song": 1,
+      "start_s": 36,
+      "pulse_proxy": 0.04382417639149457,
+      "caption": "Amateur recording of electronic drum sounds played in free time. The sound is quiet, low fidelity and instrumental."
+    },
+    {
+      "song": 1,
+      "start_s": 41,
+      "pulse_proxy": 0.05438443976826111,
+      "caption": "Amateur recording of electronic drum sounds played in free time. The sound is quiet, low fidelity and instrumental."
+    },
+    {
+      "song": 1,
+      "start_s": 46,
+      "pulse_proxy": 0.0691809038154722,
+      "caption": "A clock ticking and sound effects. The recording is noisy, in mono and it sounds like a tutorial."
+    },
+    {
+      "song": 1,
+      "start_s": 51,
+      "pulse_proxy": 0.05605604701668242,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is noisy, in mono and it sounds like a tutorial."
+    },
+    {
+      "song": 1,
+      "start_s": 56,
+      "pulse_proxy": 0.03433829583597451,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is noisy and in mono."
+    },
+    {
+      "song": 1,
+      "start_s": 61,
+      "pulse_proxy": 0.05700976596960099,
+      "caption": "A clock ticking and sound effects. The recording is noisy, in mono and it sounds like a tutorial."
+    },
+    {
+      "song": 1,
+      "start_s": 66,
+      "pulse_proxy": 0.061959012649432516,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is noisy, in mono and it sounds like a tutorial."
+    },
+    {
+      "song": 1,
+      "start_s": 71,
+      "pulse_proxy": 0.04981936066603716,
+      "caption": "A clock ticking and clock bells sounds, alongside some camera sounds. The recording is muffled, noisy and in mono."
+    },
+    {
+      "song": 1,
+      "start_s": 76,
+      "pulse_proxy": 0.05125247622345884,
+      "caption": "A techno song that consists of a flat male vocal talking, after which there is a punchy \"4 on the floor\" kick pattern. The recording is very noisy and in mono."
+    },
+    {
+      "song": 1,
+      "start_s": 81,
+      "pulse_proxy": 0.05971972580082747,
+      "caption": "A techno song that consists of a punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps and groovy synth bass. There are some crowd cheering noises in the background. It sounds easygoing and energetic."
+    },
+    {
+      "song": 1,
+      "start_s": 86,
+      "pulse_proxy": 0.05185448804417866,
+      "caption": "A techno song that consists of a punchy \"4 on the floor\" kick pattern, followed by shimmering hi hats and groovy synth bass. There are some crowd cheering noises in the background. It sounds messy, muffled and the recording is in mono and noisy."
+    },
+    {
+      "song": 1,
+      "start_s": 91,
+      "pulse_proxy": 0.0653041731611666,
+      "caption": "House music played on a muffled male vocal. It sounds messy, in mono and the recording is very noisy and in mono."
+    },
+    {
+      "song": 2,
+      "start_s": 16,
+      "pulse_proxy": 0.04304269931447309,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 2,
+      "start_s": 21,
+      "pulse_proxy": 0.07669287539336347,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 2,
+      "start_s": 26,
+      "pulse_proxy": 0.053286204209624204,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 2,
+      "start_s": 31,
+      "pulse_proxy": 0.02215167879302276,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and noisy."
+    },
+    {
+      "song": 2,
+      "start_s": 36,
+      "pulse_proxy": 0.026484706195156464,
+      "caption": "An electro song played on a device that produces a muffled sound. The recording is noisy and in mono."
+    },
+    {
+      "song": 2,
+      "start_s": 41,
+      "pulse_proxy": 0.013554543794449016,
+      "caption": "An electro song played on a device that produces a muffled sound. The recording is noisy and in mono."
+    },
+    {
+      "song": 2,
+      "start_s": 46,
+      "pulse_proxy": 0.01850268191037715,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is noisy, in mono and it sounds like a tutorial."
+    },
+    {
+      "song": 2,
+      "start_s": 51,
+      "pulse_proxy": 0.031123082391745188,
+      "caption": "A muffled male vocal talking, after which there is a muffled male vocal. The recording is noisy, in mono and it sounds muffled and muffled."
+    },
+    {
+      "song": 2,
+      "start_s": 56,
+      "pulse_proxy": 0.018412361066758143,
+      "caption": "A muffled male vocal talking, after which he starts playing in the background. The recording is noisy and in mono."
+    },
+    {
+      "song": 2,
+      "start_s": 61,
+      "pulse_proxy": 0.02096935800709789,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 2,
+      "start_s": 66,
+      "pulse_proxy": 0.05924821693765357,
+      "caption": "A muffled male vocal talking, after which there is a muffled male vocal. The recording is in mono and noisy."
+    },
+    {
+      "song": 2,
+      "start_s": 71,
+      "pulse_proxy": 0.03534457261889523,
+      "caption": "A muffled male vocal talking, after which he starts playing a trap beat. It sounds muffled, muffled and the recording is in mono and noisy."
+    },
+    {
+      "song": 2,
+      "start_s": 76,
+      "pulse_proxy": 0.024705554891976376,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 2,
+      "start_s": 81,
+      "pulse_proxy": 0.01655269321520471,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is noisy, in mono and it sounds like a tutorial."
+    },
+    {
+      "song": 2,
+      "start_s": 86,
+      "pulse_proxy": 0.024550193300691404,
+      "caption": "An electro song played on a device that produces a muffled sound. The recording is noisy and in mono."
+    },
+    {
+      "song": 2,
+      "start_s": 91,
+      "pulse_proxy": 0.04361254562443371,
+      "caption": "A muffled male vocal talking, after which there is a short snippet of breathy flute melody. The recording is noisy, in mono and it sounds muffled and slightly distorted."
+    },
+    {
+      "song": 3,
+      "start_s": 16,
+      "pulse_proxy": 0.034274233102001075,
+      "caption": "An ambient song that consists of a flat male vocal talking, after which there is a mellow bell melody. The recording is noisy and in mono."
+    },
+    {
+      "song": 3,
+      "start_s": 21,
+      "pulse_proxy": 0.018782197531118185,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is noisy, in mono and it sounds emotional and passionate."
+    },
+    {
+      "song": 3,
+      "start_s": 26,
+      "pulse_proxy": 0.0226273021775491,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and noisy."
+    },
+    {
+      "song": 3,
+      "start_s": 31,
+      "pulse_proxy": 0.02999713917206935,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and noisy."
+    },
+    {
+      "song": 3,
+      "start_s": 36,
+      "pulse_proxy": 0.016420769558423323,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and noisy."
+    },
+    {
+      "song": 3,
+      "start_s": 41,
+      "pulse_proxy": 0.01705760138814723,
+      "caption": "A muffled male vocal talking, after which there is a groovy bass guitar. The recording is noisy, in mono and it sounds muffled and muffled."
+    },
+    {
+      "song": 3,
+      "start_s": 46,
+      "pulse_proxy": 0.011193970492934127,
+      "caption": "A muffled male vocal talking, after which there is a backing track playing. The recording is muffled, noisy, in mono and slightly distorted."
+    },
+    {
+      "song": 3,
+      "start_s": 51,
+      "pulse_proxy": 0.035067849482102426,
+      "caption": "A live performance of blues songs and it consists of a fruity male vocal singing over groovy bass, punchy snare, shimmering cymbals and electric guitar melody. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 3,
+      "start_s": 56,
+      "pulse_proxy": 0.010101510262469991,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and noisy."
+    },
+    {
+      "song": 3,
+      "start_s": 61,
+      "pulse_proxy": 0.01790036956228006,
+      "caption": "A live performance of blues songs and it consists of a fruity male vocal singing over groovy bass, punchy snare, shimmering cymbals and electric guitar melody."
+    },
+    {
+      "song": 3,
+      "start_s": 66,
+      "pulse_proxy": 0.015413534765700843,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal talking, after which there is a groovy bass, punchy snare and shimmering cymbals. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 3,
+      "start_s": 71,
+      "pulse_proxy": 0.007980411627715258,
+      "caption": "An electro song played live and it consists of a flat male vocal talking, after which there is a punchy snare and a shimmering cymbals. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 3,
+      "start_s": 76,
+      "pulse_proxy": 0.0072987778099004395,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal talking, after which there is a groovy bass guitar. The recording is noisy, in mono and it sounds emotional and passionate."
+    },
+    {
+      "song": 3,
+      "start_s": 81,
+      "pulse_proxy": 0.014684413610464764,
+      "caption": "A live performance of blues songs and it consists of a fruity male vocal singing over some wooden percussion. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 3,
+      "start_s": 86,
+      "pulse_proxy": 0.006954418778160706,
+      "caption": "A live performance of blues songs and it consists of a fruity male vocal singing over groovy bass, punchy snare, shimmering cymbals and electric guitar melody."
+    },
+    {
+      "song": 3,
+      "start_s": 91,
+      "pulse_proxy": 0.02129404673711967,
+      "caption": "An electro song played live and it consists of a flat male vocal talking, after which there is a punchy snare and a shimmering cymbals. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 16,
+      "pulse_proxy": 0.033073093558677887,
+      "caption": "A short snippet of breathy flute melody at the beginning of the loop, followed by birds chirping and water flowing sounds, due to the fact that it was recorded outdoors. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 21,
+      "pulse_proxy": 0.02048918645329688,
+      "caption": "A short snippet of breathy flute melody at the beginning of the loop, followed by birds chirping and water flowing sounds, due to the fact that it was recorded outdoors. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 26,
+      "pulse_proxy": 0.024920241102936353,
+      "caption": "A short snippet of breathy flute melody at the beginning of the loop, followed by birds chirping and water flowing sounds, due to the fact that it was recorded outdoors. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 31,
+      "pulse_proxy": 0.07721563992309707,
+      "caption": "An ambient song that consists of a flat male vocal talking, after which there is a shimmering cymbals. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 36,
+      "pulse_proxy": 0.026064927164789583,
+      "caption": "An ambient song that consists of a flat male vocal talking, after which there is a shimmering cymbals. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 41,
+      "pulse_proxy": 0.05248797873792593,
+      "caption": "A short snippet of breathy flute melody at the beginning of the loop, followed by birds chirping and water flowing sounds, due to the fact that it was recorded outdoors. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 46,
+      "pulse_proxy": 0.03606113967729238,
+      "caption": "A muffled male vocal talking, after which he starts playing in the background. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 51,
+      "pulse_proxy": 0.04639857507225724,
+      "caption": "A short snippet of breathy flute melody. The recording is noisy and in mono, as it was probably recorded with a phone."
+    },
+    {
+      "song": 4,
+      "start_s": 56,
+      "pulse_proxy": 0.025285619323528498,
+      "caption": "A short snippet of breathy flute melody at the beginning of the loop, followed by birds chirping and water flowing sounds. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 61,
+      "pulse_proxy": 0.033157520213489264,
+      "caption": "A short snippet of breathy flute melody. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 66,
+      "pulse_proxy": 0.039208605925872254,
+      "caption": "A muffled male vocal talking, after which he starts playing in the background. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 71,
+      "pulse_proxy": 0.027435579164198486,
+      "caption": "A muffled echoing male vocal talking, after which he starts playing in the background. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 76,
+      "pulse_proxy": 0.01786265504797269,
+      "caption": "A muffled male vocal talking, after which he starts playing in the background. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 81,
+      "pulse_proxy": 0.029950375887227938,
+      "caption": "A muffled male vocal talking, after which he starts playing in the background. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 86,
+      "pulse_proxy": 0.030555633642960815,
+      "caption": "A muffled male vocal talking, after which he starts playing in the background. The recording is noisy and in mono."
+    },
+    {
+      "song": 4,
+      "start_s": 91,
+      "pulse_proxy": 0.02189268741458787,
+      "caption": "A short snippet of breathy flute melody at the beginning of the loop, followed by birds chirping and water flowing sounds, due to the fact that it was recorded outdoors. The recording is noisy and in mono."
+    },
+    {
+      "song": 5,
+      "start_s": 16,
+      "pulse_proxy": 0.00926285004213547,
+      "caption": "A distortion guitar lick. It sounds messy and in mono, as it was probably recorded with a phone. The recording is noisy and in mono."
+    },
+    {
+      "song": 5,
+      "start_s": 21,
+      "pulse_proxy": 0.006849685836718137,
+      "caption": "A muffled flat male vocal talking, after which he starts playing over electric guitar chords. It sounds messy and the recording is in mono."
+    },
+    {
+      "song": 5,
+      "start_s": 26,
+      "pulse_proxy": 0.01548138041208871,
+      "caption": "A muffled male vocal talking, after which there is a loud electric guitar chord being played. It sounds messy and the recording is in mono and noisy."
+    },
+    {
+      "song": 5,
+      "start_s": 31,
+      "pulse_proxy": 0.010020682969520616,
+      "caption": "A cover of a rock song and it consists of an echoing male vocal singing over punchy kick and snare hits, shimmering cymbals and groovy bass guitar. It sounds energetic and the recording is in mono and noisy."
+    },
+    {
+      "song": 5,
+      "start_s": 36,
+      "pulse_proxy": 0.014585439234484292,
+      "caption": "A flat male vocal talking, after which there is a groovy bass guitar. It sounds messy and the recording is in mono and noisy."
+    },
+    {
+      "song": 5,
+      "start_s": 41,
+      "pulse_proxy": 0.008955578758717855,
+      "caption": "A flat male vocal talking, after which there is a groovy bass guitar. It sounds messy and the recording is in mono and noisy."
+    },
+    {
+      "song": 5,
+      "start_s": 46,
+      "pulse_proxy": 0.006148157210232669,
+      "caption": "A didgeridoo melody playing over punchy kick and snare hits. It sounds energetic and the recording is in mono and noisy."
+    },
+    {
+      "song": 5,
+      "start_s": 51,
+      "pulse_proxy": 0.006323012519958828,
+      "caption": "A live performance of a rock song and it consists of an arpeggiated electric guitar melody, groovy bass, shimmering cymbals and punchy snare. It sounds energetic and the recording is in mono and noisy."
+    },
+    {
+      "song": 5,
+      "start_s": 56,
+      "pulse_proxy": 0.008981912898367056,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal singing over groovy bass, punchy snare, shimmering cymbals and electric guitar melody."
+    },
+    {
+      "song": 5,
+      "start_s": 61,
+      "pulse_proxy": 0.02305976273976299,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal talking over groovy bass, punchy snare, shimmering hi hats and electric guitar melody."
+    },
+    {
+      "song": 5,
+      "start_s": 66,
+      "pulse_proxy": 0.021712371817181417,
+      "caption": "A live performance of bagpipe melodies and some crowd cheering noises. The recording is noisy, in mono and it sounds suspenseful and intense."
+    },
+    {
+      "song": 5,
+      "start_s": 71,
+      "pulse_proxy": 0.02199914296072997,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal singing over groovy bass, punchy snare, shimmering hi hats and electric guitar melody."
+    },
+    {
+      "song": 5,
+      "start_s": 76,
+      "pulse_proxy": 0.01070097563931425,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal singing over groovy bass, punchy snare, shimmering hi hats and electric guitar melody."
+    },
+    {
+      "song": 5,
+      "start_s": 81,
+      "pulse_proxy": 0.006904455007651862,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal talking over groovy bass, punchy snare, shimmering hi hats and electric guitar melody. As it was recorded with a phone, there are some crowd cheering noises."
+    },
+    {
+      "song": 5,
+      "start_s": 86,
+      "pulse_proxy": 0.03922671829803878,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal singing over groovy bass, punchy snare, shimmering hi hats and electric guitar melody."
+    },
+    {
+      "song": 5,
+      "start_s": 91,
+      "pulse_proxy": 0.04816043998021566,
+      "caption": "An electro song played live and it consists of at least a punchy snare and a boomy bass. There are some crowd cheering noises in the background. The recording is noisy and in mono."
+    },
+    {
+      "song": 6,
+      "start_s": 16,
+      "pulse_proxy": 0.016095905290656985,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is noisy and in mono."
+    },
+    {
+      "song": 6,
+      "start_s": 21,
+      "pulse_proxy": 0.013827667039267487,
+      "caption": "A didgeridoo melody played. It sounds mystical, suspenseful and the recording is in mono and noisy."
+    },
+    {
+      "song": 6,
+      "start_s": 26,
+      "pulse_proxy": 0.016101163630683358,
+      "caption": "A didgeridoo melody playing over a groovy bass guitar. There are some crowd cheering noises in the background. The recording is in mono and noisy."
+    },
+    {
+      "song": 6,
+      "start_s": 31,
+      "pulse_proxy": 0.01568562216009407,
+      "caption": "A didgeridoo melody playing over a groovy bass guitar. There are some crowd cheering noises in the background. The recording is in mono and noisy."
+    },
+    {
+      "song": 6,
+      "start_s": 36,
+      "pulse_proxy": 0.015201389403144808,
+      "caption": "A didgeridoo melody playing over a groovy bass guitar. There are some crowd cheering noises in the background. The recording is in mono and noisy."
+    },
+    {
+      "song": 6,
+      "start_s": 41,
+      "pulse_proxy": 0.019030069057741787,
+      "caption": "A didgeridoo melody playing over a groovy bass guitar. There are some crowd cheering noises in the background. The recording is in mono and noisy."
+    },
+    {
+      "song": 6,
+      "start_s": 46,
+      "pulse_proxy": 0.015136330186409749,
+      "caption": "A didgeridoo melody playing over some claps and some camera shuttering sounds in the background. The recording is noisy and in mono."
+    },
+    {
+      "song": 6,
+      "start_s": 51,
+      "pulse_proxy": 0.01622633784758181,
+      "caption": "A didgeridoo melody playing over a groovy bass guitar. There are some crowd cheering noises in the background. The recording is in mono and noisy."
+    },
+    {
+      "song": 6,
+      "start_s": 56,
+      "pulse_proxy": 0.016823631320766506,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 6,
+      "start_s": 61,
+      "pulse_proxy": 0.013343795271743885,
+      "caption": "An electro song that consists of a flat male vocal talking, after which he starts playing. The recording is in mono and noisy."
+    },
+    {
+      "song": 6,
+      "start_s": 66,
+      "pulse_proxy": 0.022993803746189284,
+      "caption": "An electro song played on a playback instrumental. The recording is noisy and in mono."
+    },
+    {
+      "song": 6,
+      "start_s": 71,
+      "pulse_proxy": 0.011140332121774952,
+      "caption": "An electro song played on a playback instrumental and it consists of groovy bass guitar. The recording is noisy and in mono."
+    },
+    {
+      "song": 6,
+      "start_s": 76,
+      "pulse_proxy": 0.01457180952642933,
+      "caption": "An echoing male vocal talking, after which there is a synth pad playing. The recording is noisy, in mono and it sounds reverberant, as it was probably recorded with a phone."
+    },
+    {
+      "song": 6,
+      "start_s": 81,
+      "pulse_proxy": 0.023281474303391708,
+      "caption": "A muffled male vocal talking, after which there is a synth bass playing. The recording is noisy, in mono and it sounds reverberant, as it was probably recorded with a phone."
+    },
+    {
+      "song": 6,
+      "start_s": 86,
+      "pulse_proxy": 0.05361015116973886,
+      "caption": "A theremin solo melody. The recording is noisy and in mono, as it was probably recorded with a phone."
+    },
+    {
+      "song": 6,
+      "start_s": 91,
+      "pulse_proxy": 0.045738539485892335,
+      "caption": "A theremin melody. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 16,
+      "pulse_proxy": 0.0435983467151068,
+      "caption": "A short snippet of breathy flute melody at the beginning of the loop, after which there is a theremin swell. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 21,
+      "pulse_proxy": 0.020721984933940573,
+      "caption": "This audio contains a digital drum playing in the mid- to higher register with a lot of vibrato. Then a male voice starts singing in a higher pitch. This song may be playing in a live concert."
+    },
+    {
+      "song": 7,
+      "start_s": 26,
+      "pulse_proxy": 0.014285704595784822,
+      "caption": "A short snippet of breathy flute melody at the beginning of the loop, after which there is a theremin swell. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 31,
+      "pulse_proxy": 0.02427436758993589,
+      "caption": "This audio contains a digital drum playing in the mid- to higher register with a lot of vibrato. Then a male voice starts speaking in a higher pitch. This song may be playing in a movie-scene."
+    },
+    {
+      "song": 7,
+      "start_s": 36,
+      "pulse_proxy": 0.036706127266714565,
+      "caption": "A short snippet of flat male vocals talking, after which there is a shimmering cymbals. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 41,
+      "pulse_proxy": 0.034518401793831185,
+      "caption": "A short snippet of flat male vocals talking, after which there is a loud bell ringing. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 46,
+      "pulse_proxy": 0.030300502827463573,
+      "caption": "A short snippet of flat male vocals talking, after which there is a loud bell ringing. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 51,
+      "pulse_proxy": 0.018610549570351843,
+      "caption": "A short snippet of breathy flute melody at the beginning of the loop, after which there is a muffled male vocal talking. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 56,
+      "pulse_proxy": 0.053404796735965605,
+      "caption": "A muffled male vocal talking, after which there is a short snippet of breathy flute melody. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 61,
+      "pulse_proxy": 0.02896615890775548,
+      "caption": "A short snippet of breathy flute melody. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 66,
+      "pulse_proxy": 0.031055709118852203,
+      "caption": "A short snippet of breathy flute melody at the beginning of the loop, followed by birds chirping and water flowing sounds, due to the fact that it was recorded outdoors. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 71,
+      "pulse_proxy": 0.03657914765360312,
+      "caption": "A short snippet of breathy flute melody at the beginning of the loop, followed by birds chirping and water flowing sounds, due to the fact that it was recorded outdoors. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 76,
+      "pulse_proxy": 0.034598111913703086,
+      "caption": "A short snippet of breathy flute melody at the beginning of the loop, followed by birds chirping and water flowing sounds, due to the fact that it was recorded outdoors. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 81,
+      "pulse_proxy": 0.037541185940324774,
+      "caption": "A muffled male vocal talking, after which there is a short snippet of breathy flute melody. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 86,
+      "pulse_proxy": 0.04178396198617395,
+      "caption": "A short snippet of breathy flute melody at the beginning of the loop, after which there is a theremin swell. The recording is noisy and in mono."
+    },
+    {
+      "song": 7,
+      "start_s": 91,
+      "pulse_proxy": 0.03161311724104742,
+      "caption": "A short snippet of breathy flute melody. The recording is noisy and in mono."
+    },
+    {
+      "song": 8,
+      "start_s": 16,
+      "pulse_proxy": 0.01519433557199365,
+      "caption": "A bagpipe melody played over some percussive wooden elements. The recording is muffled, noisy and in mono."
+    },
+    {
+      "song": 8,
+      "start_s": 21,
+      "pulse_proxy": 0.010749980932954168,
+      "caption": "An electro song played on playback, followed by some camera sounds. The recording is muffled, noisy and in mono."
+    },
+    {
+      "song": 8,
+      "start_s": 26,
+      "pulse_proxy": 0.01591965290806291,
+      "caption": "A live performance of bagpipe melodies played over some percussive wooden elements. The recording is muffled, noisy, in mono and it sounds soulful and passionate."
+    },
+    {
+      "song": 8,
+      "start_s": 31,
+      "pulse_proxy": 0.015333054170066748,
+      "caption": "An electro song played on playback, followed by some camera sounds. The recording is noisy and in mono."
+    },
+    {
+      "song": 8,
+      "start_s": 36,
+      "pulse_proxy": 0.012036327723497569,
+      "caption": "A live performance of bagpipe melodies played over some percussive wooden elements. The recording is muffled, noisy, in mono and it sounds soulful and passionate."
+    },
+    {
+      "song": 8,
+      "start_s": 41,
+      "pulse_proxy": 0.025454471016850864,
+      "caption": "A muffled male vocal talking, after which he starts playing in the background. The recording is noisy and in mono."
+    },
+    {
+      "song": 8,
+      "start_s": 46,
+      "pulse_proxy": 0.017313889925754767,
+      "caption": "A live performance of bagpipe melodies played over some percussive wooden elements. The recording is muffled, noisy, in mono and it sounds soulful and passionate."
+    },
+    {
+      "song": 8,
+      "start_s": 51,
+      "pulse_proxy": 0.010093547905695612,
+      "caption": "Flat male vocals talking, after which there is a short snippet of breathy flute melody. The recording is noisy and in mono."
+    },
+    {
+      "song": 8,
+      "start_s": 56,
+      "pulse_proxy": 0.036755117994126604,
+      "caption": "A clock ticking and clock bells sounds, alongside some camera sounds. The recording is noisy and in mono."
+    },
+    {
+      "song": 8,
+      "start_s": 61,
+      "pulse_proxy": 0.023380080397201297,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal talking, after which there is a groovy bass, punchy snare and shimmering cymbals. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 8,
+      "start_s": 66,
+      "pulse_proxy": 0.028999255765939397,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal singing over some muffled instrumental. The recording is muffled, noisy, in mono and it sounds passionate and emotional."
+    },
+    {
+      "song": 8,
+      "start_s": 71,
+      "pulse_proxy": 0.02364975856314933,
+      "caption": "A clock ticking and clock bells sounds, alongside some camera sounds. The recording is noisy and in mono."
+    },
+    {
+      "song": 8,
+      "start_s": 76,
+      "pulse_proxy": 0.01605064257430948,
+      "caption": "A flat male vocal talking, after which there is a some crowd cheering noises. It sounds messy, in mono and the recording is noisy and in mono."
+    },
+    {
+      "song": 8,
+      "start_s": 81,
+      "pulse_proxy": 0.01846317934752014,
+      "caption": "A muffled male vocal talking, after which there is a short snippet of breathy flute melody. The recording is noisy, in mono and it sounds passionate and emotional."
+    },
+    {
+      "song": 8,
+      "start_s": 86,
+      "pulse_proxy": 0.013632020995080738,
+      "caption": "A live performance of some camera shuttering sounds, followed by a short snippet of breathy flute melody. The recording is noisy, in mono and it sounds passionate and emotional."
+    },
+    {
+      "song": 8,
+      "start_s": 91,
+      "pulse_proxy": 0.014154468927779544,
+      "caption": "A live performance of bagpipe melodies played over some percussive wooden elements. The recording is muffled, noisy, in mono and it sounds suspenseful and intense."
+    },
+    {
+      "song": 9,
+      "start_s": 16,
+      "pulse_proxy": 0.027648719981122782,
+      "caption": "A muffled male vocal talking, after which there is a short snippet of breathy flute melody. The recording is noisy, in mono and it sounds suspenseful and intense."
+    },
+    {
+      "song": 9,
+      "start_s": 21,
+      "pulse_proxy": 0.03322380878107192,
+      "caption": "A muffled male vocal talking, after which there is a harmonica. It sounds muffled and the recording is noisy and in mono."
+    },
+    {
+      "song": 9,
+      "start_s": 26,
+      "pulse_proxy": 0.01603145953660302,
+      "caption": "A muffled male vocal talking, after which he starts playing a staccato note. It sounds muffled and the recording is noisy and in mono."
+    },
+    {
+      "song": 9,
+      "start_s": 31,
+      "pulse_proxy": 0.03390030828783878,
+      "caption": "A reggae song played on a device that can produce mono sounds only, and it consists of a passionate male vocal singing over some muffled instrumental. The recording is muffled, noisy, in mono and slightly distorted."
+    },
+    {
+      "song": 9,
+      "start_s": 36,
+      "pulse_proxy": 0.02161314718102161,
+      "caption": "A reggae song played on a device that can produce mono sounds only, and it consists of a passionate male vocal singing over some muffled instrumental. The recording is very noisy and in mono."
+    },
+    {
+      "song": 9,
+      "start_s": 41,
+      "pulse_proxy": 0.0075383896972790855,
+      "caption": "A muffled male vocal talking, after which there is a loud bell melody. It sounds messy, in mono and the recording is noisy and in mono."
+    },
+    {
+      "song": 9,
+      "start_s": 46,
+      "pulse_proxy": 0.028733026656252752,
+      "caption": "A reggae song played on a device that can produce mono sounds only, and it consists of a passionate male vocal singing over some muffled instrumental. It sounds muffled, happy, joyful and fun. The recording is noisy and in mono."
+    },
+    {
+      "song": 9,
+      "start_s": 51,
+      "pulse_proxy": 0.018883632563072895,
+      "caption": "A clock ticking and clock bells sounds, alongside some camera sounds. The recording is loud, noisy and in mono."
+    },
+    {
+      "song": 9,
+      "start_s": 56,
+      "pulse_proxy": 0.025741557336700013,
+      "caption": "A reggae song played on a device that can produce mono sounds only, and it consists of a passionate male vocal singing over some muffled instrumental. The recording is very noisy and in mono."
+    },
+    {
+      "song": 9,
+      "start_s": 61,
+      "pulse_proxy": 0.028611242876459976,
+      "caption": "A reggae song played on a device that can produce mono sounds only, and it consists of a passionate male vocal singing over some muffled instrumental. The recording is very noisy and in mono."
+    },
+    {
+      "song": 9,
+      "start_s": 66,
+      "pulse_proxy": 0.022486909183180127,
+      "caption": "A reggae song played on a device that can produce mono sounds only, and it consists of a passionate male vocal singing over some muffled instrumental. The recording is very noisy and in mono."
+    },
+    {
+      "song": 9,
+      "start_s": 71,
+      "pulse_proxy": 0.033091729138395656,
+      "caption": "A muffled male vocal talking, after which he starts playing a flute melody. It sounds muffled and the recording is noisy and in mono."
+    },
+    {
+      "song": 9,
+      "start_s": 76,
+      "pulse_proxy": 0.030103908947429314,
+      "caption": "A didgeridoo melody played over some camera shuttering sound effects. The recording is muffled, noisy and in mono."
+    },
+    {
+      "song": 9,
+      "start_s": 81,
+      "pulse_proxy": 0.012962279786140622,
+      "caption": "A reggae song played on a device that can produce mono sounds only, and it consists of a passionate male vocal singing over some muffled instrumental. The recording is muffled, noisy, in mono and it sounds soulful and reverberant."
+    },
+    {
+      "song": 9,
+      "start_s": 86,
+      "pulse_proxy": 0.026231193662869266,
+      "caption": "A didgeridoo melody played over some camera shuttering sound effects. The recording is noisy and in mono."
+    },
+    {
+      "song": 9,
+      "start_s": 91,
+      "pulse_proxy": 0.01996881554109607,
+      "caption": "A muffled male vocal talking, after which there is a muffled male vocal. It sounds muffled, messy and the recording is in mono and noisy."
+    },
+    {
+      "song": 10,
+      "start_s": 16,
+      "pulse_proxy": 0.049059417838024824,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 10,
+      "start_s": 21,
+      "pulse_proxy": 0.07149093639535258,
+      "caption": "A flat male vocal talking, after which there is an acoustic guitar percussive tapping. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 10,
+      "start_s": 26,
+      "pulse_proxy": 0.07278650416666911,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 10,
+      "start_s": 31,
+      "pulse_proxy": 0.025824924258678196,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is noisy and in mono."
+    },
+    {
+      "song": 10,
+      "start_s": 36,
+      "pulse_proxy": 0.07129367851304233,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 10,
+      "start_s": 41,
+      "pulse_proxy": 0.0387605646359483,
+      "caption": "A flat male vocal talking, after which he starts playing. The recording is in mono, noisy and it sounds like a tutorial."
+    },
+    {
+      "song": 10,
+      "start_s": 46,
+      "pulse_proxy": 0.04582655732137483,
+      "caption": "A muffled male vocal talking, after which he starts singing. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 10,
+      "start_s": 51,
+      "pulse_proxy": 0.05125132373045629,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 10,
+      "start_s": 56,
+      "pulse_proxy": 0.07018521112867247,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 10,
+      "start_s": 61,
+      "pulse_proxy": 0.05470577916631314,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is in mono and so noisy that it is almost crushed."
+    },
+    {
+      "song": 10,
+      "start_s": 66,
+      "pulse_proxy": 0.0646293534180479,
+      "caption": "A muffled male vocal talking, after which he starts playing a flute melody. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 10,
+      "start_s": 71,
+      "pulse_proxy": 0.05461258908627216,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is noisy, in mono and it sounds soulful and passionate."
+    },
+    {
+      "song": 10,
+      "start_s": 76,
+      "pulse_proxy": 0.07265476482460975,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is noisy, in mono and it sounds soulful and passionate."
+    },
+    {
+      "song": 10,
+      "start_s": 81,
+      "pulse_proxy": 0.06688220359479276,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is noisy, in mono and it sounds soulful and emotional."
+    },
+    {
+      "song": 10,
+      "start_s": 86,
+      "pulse_proxy": 0.07238438793011394,
+      "caption": "A muffled male vocal talking, after which he starts playing a flute melody. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 10,
+      "start_s": 91,
+      "pulse_proxy": 0.017047287872922028,
+      "caption": "A muffled male vocal talking, after which he starts playing. The recording is muffled, noisy and in mono."
+    },
+    {
+      "song": 11,
+      "start_s": 16,
+      "pulse_proxy": 0.04773691379713918,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal singing over groovy bass, punchy snare and shimmering cymbals. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 11,
+      "start_s": 21,
+      "pulse_proxy": 0.060204251769725756,
+      "caption": "A reggae song played on a device that can produce mono sounds only, as it was probably recorded with a phone. The recording is muffled, noisy and in mono."
+    },
+    {
+      "song": 11,
+      "start_s": 26,
+      "pulse_proxy": 0.06503842009977556,
+      "caption": "An electro song played live and it consists of at least a punchy snare and a boomy bass. There are some crowd cheering noises in the background. It sounds muffled, energetic, aggressive and the recording is very noisy and in mono."
+    },
+    {
+      "song": 11,
+      "start_s": 31,
+      "pulse_proxy": 0.036753910985925786,
+      "caption": "A reggae song played on a device that can produce mono sounds only, as it was probably recorded with a phone. The recording is noisy and in mono."
+    },
+    {
+      "song": 11,
+      "start_s": 36,
+      "pulse_proxy": 0.06891612865241588,
+      "caption": "A live performance of blues songs and it consists of a muffled male vocal singing over groovy bass, punchy snare, shimmering cymbals and electric guitar melody."
+    },
+    {
+      "song": 11,
+      "start_s": 41,
+      "pulse_proxy": 0.059385750269001614,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal talking, after which there is a groovy bass, punchy snare and electric guitar melody. The recording is muffled and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 11,
+      "start_s": 46,
+      "pulse_proxy": 0.024005629806096794,
+      "caption": "A live performance of blues songs and it consists of a fruity male vocal singing over groovy bass, punchy snare and shimmering cymbals. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 11,
+      "start_s": 51,
+      "pulse_proxy": 0.06552227527222067,
+      "caption": "A live performance of blues songs and it consists of a fruity male vocal singing over groovy bass, punchy snare, shimmering cymbals and electric guitar melody."
+    },
+    {
+      "song": 11,
+      "start_s": 56,
+      "pulse_proxy": 0.06576506565534318,
+      "caption": "A muffled male vocal talking, after which there is a punchy \"4 on the floor\" kick pattern. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 11,
+      "start_s": 61,
+      "pulse_proxy": 0.027453876705818173,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal singing over groovy bass, punchy snare and shimmering cymbals. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 11,
+      "start_s": 66,
+      "pulse_proxy": 0.04310056554820663,
+      "caption": "A live performance of blues songs and it consists of a fruity male vocal singing over groovy bass, punchy snare, shimmering cymbals and electric guitar melody."
+    },
+    {
+      "song": 11,
+      "start_s": 71,
+      "pulse_proxy": 0.06724320045776724,
+      "caption": "A live performance of blues songs and it consists of a fruity male vocal singing over groovy bass, punchy snare, shimmering cymbals and electric guitar melody."
+    },
+    {
+      "song": 11,
+      "start_s": 76,
+      "pulse_proxy": 0.05178444644665112,
+      "caption": "An electro song played on a device that can be heard. The recording is muffled, noisy and in mono."
+    },
+    {
+      "song": 11,
+      "start_s": 81,
+      "pulse_proxy": 0.044732318022830536,
+      "caption": "An electro song played live and it consists of at least a punchy snare and a boomy bass. There are some crowd cheering noises in the background. It sounds muffled, energetic, aggressive and distorted as the recording is very noisy and in mono."
+    },
+    {
+      "song": 11,
+      "start_s": 86,
+      "pulse_proxy": 0.042556659954881955,
+      "caption": "An electro song played live and it consists of at least a punchy snare and a boomy bass. There are some crowd cheering noises in the background. The recording is noisy and in mono."
+    },
+    {
+      "song": 11,
+      "start_s": 91,
+      "pulse_proxy": 0.051766868380405846,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal talking, after which there is a punchy \"4 on the floor\" kick pattern. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 12,
+      "start_s": 16,
+      "pulse_proxy": 0.023496275317053453,
+      "caption": "An electro song played live and it consists of a flat male vocal talking, after which there is a punchy snare and a shimmering cymbals. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 12,
+      "start_s": 21,
+      "pulse_proxy": 0.025912693960231437,
+      "caption": "An electro song played live and it consists of a flat male vocal talking, after which there is a punchy snare and a boomy bass. The recording is noisy and in mono."
+    },
+    {
+      "song": 12,
+      "start_s": 26,
+      "pulse_proxy": 0.01494471719951358,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal talking, after which there is a groovy bass, punchy snare and shimmering cymbals. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 12,
+      "start_s": 31,
+      "pulse_proxy": 0.041459285396474706,
+      "caption": "A muffled male vocal talking, after which there is a short snippet of breathy flute melody. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 12,
+      "start_s": 36,
+      "pulse_proxy": 0.015680440480841423,
+      "caption": "A muffled male vocal talking, after which he starts playing over some muffled sounds. The recording is in mono and noisy."
+    },
+    {
+      "song": 12,
+      "start_s": 41,
+      "pulse_proxy": 0.022322049899403805,
+      "caption": "An electro song played on a device that produces a muffled sound. The recording is very noisy and in mono."
+    },
+    {
+      "song": 12,
+      "start_s": 46,
+      "pulse_proxy": 0.012727629717520065,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal talking, after which there is a groovy bass, punchy snare and shimmering cymbals. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 12,
+      "start_s": 51,
+      "pulse_proxy": 0.02315253125134658,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal singing over some wooden percussion. The recording is muffled, noisy, in mono and it sounds emotional and passionate."
+    },
+    {
+      "song": 12,
+      "start_s": 56,
+      "pulse_proxy": 0.021708820487946527,
+      "caption": "An electro song played live and it consists of a muffled male vocal singing over some muffled instrumental. The recording is noisy, in mono and it sounds muffled and muffled, as it was probably recorded with a phone."
+    },
+    {
+      "song": 12,
+      "start_s": 61,
+      "pulse_proxy": 0.007993938714158834,
+      "caption": "A live performance of blues songs and it consists of a fruity male vocal singing over groovy bass, punchy snare, shimmering cymbals and electric guitar melody."
+    },
+    {
+      "song": 12,
+      "start_s": 66,
+      "pulse_proxy": 0.011755902291965867,
+      "caption": "A live performance of blues songs and it consists of a flat male vocal talking, after which there is a punchy snare and a boomy bass. The recording is in mono and noisy, as it was probably recorded with a phone."
+    },
+    {
+      "song": 12,
+      "start_s": 71,
+      "pulse_proxy": 0.020522353006150643,
+      "caption": "A live performance of blues songs and it consists of a harmonica solo melody played over groovy bass, punchy snare, shimmering cymbals and electric guitar melody."
+    },
+    {
+      "song": 12,
+      "start_s": 76,
+      "pulse_proxy": 0.01087473149578048,
+      "caption": "An electro song played live and it consists of at least a punchy snare and a boomy bass. There are some crowd cheering noises in the background. It sounds muffled, energetic, aggressive and distorted as the recording is very noisy and in mono."
+    },
+    {
+      "song": 12,
+      "start_s": 81,
+      "pulse_proxy": 0.013445322316953433,
+      "caption": "An electro song played live and it consists of at least a punchy snare and a boomy bass. There are some crowd cheering noises in the background. It sounds muffled, energetic, aggressive and distorted as the recording is very noisy and in mono."
+    },
+    {
+      "song": 12,
+      "start_s": 86,
+      "pulse_proxy": 0.013301287647100658,
+      "caption": "An electro song played live and it consists of at least a punchy snare and a boomy bass. There are some crowd cheering noises in the background. It sounds muffled, energetic, aggressive and distorted as the recording is very noisy and in mono."
+    },
+    {
+      "song": 12,
+      "start_s": 91,
+      "pulse_proxy": 0.023015917374652806,
+      "caption": "An electro song played live and it consists of a flat male vocal talking, after which there is a punchy snare and a shimmering cymbals. The recording is in mono and noisy, as it was probably recorded with a phone."
+    }
+  ],
+  "captioner": "LP-MusicCaps, 5 seconds of audio zero-padded to its 10-second input",
+  "eeg_preprocessing": "128 active EGI channels, omitting the zero Cz reference. Filter 0.75–45 Hz, clip at ±200 µV, average-reference, then resample to 200 Hz."
+}

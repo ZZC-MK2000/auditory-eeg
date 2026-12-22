@@ -1,0 +1,482 @@
+{
+  "sub-001/1": {
+    "onset": 9.998680628418922,
+    "file": "sub-001_ses-01_task-MusicListening_run-1_eeg.set"
+  },
+  "sub-001/2": {
+    "onset": 9.997674740195274,
+    "file": "sub-001_ses-02_task-MusicListening_run-2_eeg.set"
+  },
+  "sub-001/3": {
+    "onset": 9.99767449915409,
+    "file": "sub-001_ses-03_task-MusicListening_run-3_eeg.set"
+  },
+  "sub-001/4": {
+    "onset": 9.999678382277489,
+    "file": "sub-001_ses-04_task-MusicListening_run-4_eeg.set"
+  },
+  "sub-001/5": {
+    "onset": 10.000675817251205,
+    "file": "sub-001_ses-05_task-MusicListening_run-5_eeg.set"
+  },
+  "sub-001/6": {
+    "onset": 9.998675956606865,
+    "file": "sub-001_ses-06_task-MusicListening_run-6_eeg.set"
+  },
+  "sub-001/7": {
+    "onset": 9.998676487922669,
+    "file": "sub-001_ses-07_task-MusicListening_run-7_eeg.set"
+  },
+  "sub-001/8": {
+    "onset": 9.998674677371978,
+    "file": "sub-001_ses-08_task-MusicListening_run-8_eeg.set"
+  },
+  "sub-001/9": {
+    "onset": 9.99967516708374,
+    "file": "sub-001_ses-09_task-MusicListening_run-9_eeg.set"
+  },
+  "sub-001/10": {
+    "onset": 9.998679129362106,
+    "file": "sub-001_ses-10_task-MusicListening_run-10_eeg.set"
+  },
+  "sub-001/11": {
+    "onset": 9.99967925989628,
+    "file": "sub-001_ses-11_task-MusicListening_run-11_eeg.set"
+  },
+  "sub-001/12": {
+    "onset": 10.000673375368118,
+    "file": "sub-001_ses-12_task-MusicListening_run-12_eeg.set"
+  },
+  "sub-002/1": {
+    "onset": 9.99903094804287,
+    "file": "sub-002_ses-01_task-MusicListening_run-1_eeg.set"
+  },
+  "sub-002/2": {
+    "onset": 9.999029604792595,
+    "file": "sub-002_ses-02_task-MusicListening_run-2_eeg.set"
+  },
+  "sub-002/3": {
+    "onset": 9.99903812289238,
+    "file": "sub-002_ses-03_task-MusicListening_run-3_eeg.set"
+  },
+  "sub-002/4": {
+    "onset": 9.999037896990776,
+    "file": "sub-002_ses-04_task-MusicListening_run-4_eeg.set"
+  },
+  "sub-002/5": {
+    "onset": 9.999037823677064,
+    "file": "sub-002_ses-05_task-MusicListening_run-5_eeg.set"
+  },
+  "sub-002/6": {
+    "onset": 9.99903163266182,
+    "file": "sub-002_ses-06_task-MusicListening_run-6_eeg.set"
+  },
+  "sub-002/7": {
+    "onset": 9.999031038403512,
+    "file": "sub-002_ses-07_task-MusicListening_run-7_eeg.set"
+  },
+  "sub-002/8": {
+    "onset": 9.999032590389252,
+    "file": "sub-002_ses-08_task-MusicListening_run-8_eeg.set"
+  },
+  "sub-002/9": {
+    "onset": 9.999033527135849,
+    "file": "sub-002_ses-09_task-MusicListening_run-9_eeg.set"
+  },
+  "sub-002/10": {
+    "onset": 9.999030480265617,
+    "file": "sub-002_ses-10_task-MusicListening_run-10_eeg.set"
+  },
+  "sub-002/11": {
+    "onset": 9.999033747196197,
+    "file": "sub-002_ses-11_task-MusicListening_run-11_eeg.set"
+  },
+  "sub-002/12": {
+    "onset": 9.99903898370266,
+    "file": "sub-002_ses-12_task-MusicListening_run-12_eeg.set"
+  },
+  "sub-003/1": {
+    "onset": 10.00091358780861,
+    "file": "sub-003_ses-01_task-MusicListening_run-1_eeg.set"
+  },
+  "sub-003/2": {
+    "onset": 9.99791957938671,
+    "file": "sub-003_ses-02_task-MusicListening_run-2_eeg.set"
+  },
+  "sub-003/3": {
+    "onset": 9.99991845536232,
+    "file": "sub-003_ses-03_task-MusicListening_run-3_eeg.set"
+  },
+  "sub-003/4": {
+    "onset": 9.998919280409813,
+    "file": "sub-003_ses-04_task-MusicListening_run-4_eeg.set"
+  },
+  "sub-003/5": {
+    "onset": 9.997918162941932,
+    "file": "sub-003_ses-05_task-MusicListening_run-5_eeg.set"
+  },
+  "sub-003/6": {
+    "onset": 10.000914868593217,
+    "file": "sub-003_ses-06_task-MusicListening_run-6_eeg.set"
+  },
+  "sub-003/7": {
+    "onset": 9.997912403583527,
+    "file": "sub-003_ses-07_task-MusicListening_run-7_eeg.set"
+  },
+  "sub-003/8": {
+    "onset": 9.999916170239448,
+    "file": "sub-003_ses-08_task-MusicListening_run-8_eeg.set"
+  },
+  "sub-003/9": {
+    "onset": 9.997913691878319,
+    "file": "sub-003_ses-09_task-MusicListening_run-9_eeg.set"
+  },
+  "sub-003/10": {
+    "onset": 9.997916105151177,
+    "file": "sub-003_ses-10_task-MusicListening_run-10_eeg.set"
+  },
+  "sub-003/11": {
+    "onset": 9.997921756386758,
+    "file": "sub-003_ses-11_task-MusicListening_run-11_eeg.set"
+  },
+  "sub-003/12": {
+    "onset": 9.999920866012573,
+    "file": "sub-003_ses-12_task-MusicListening_run-12_eeg.set"
+  },
+  "sub-004/1": {
+    "onset": 9.999327924489975,
+    "file": "sub-004_ses-01_task-MusicListening_run-1_eeg.set"
+  },
+  "sub-004/2": {
+    "onset": 9.999326396226882,
+    "file": "sub-004_ses-02_task-MusicListening_run-2_eeg.set"
+  },
+  "sub-004/3": {
+    "onset": 9.999327863693237,
+    "file": "sub-004_ses-03_task-MusicListening_run-3_eeg.set"
+  },
+  "sub-004/4": {
+    "onset": 9.999327092051505,
+    "file": "sub-004_ses-04_task-MusicListening_run-4_eeg.set"
+  },
+  "sub-004/5": {
+    "onset": 9.999331382155418,
+    "file": "sub-004_ses-05_task-MusicListening_run-5_eeg.set"
+  },
+  "sub-004/6": {
+    "onset": 9.999328332304955,
+    "file": "sub-004_ses-06_task-MusicListening_run-6_eeg.set"
+  },
+  "sub-004/7": {
+    "onset": 9.99932616865635,
+    "file": "sub-004_ses-07_task-MusicListening_run-7_eeg.set"
+  },
+  "sub-004/8": {
+    "onset": 9.99932783150673,
+    "file": "sub-004_ses-08_task-MusicListening_run-8_eeg.set"
+  },
+  "sub-004/9": {
+    "onset": 9.999329966783524,
+    "file": "sub-004_ses-09_task-MusicListening_run-9_eeg.set"
+  },
+  "sub-004/10": {
+    "onset": 9.99933176755905,
+    "file": "sub-004_ses-10_task-MusicListening_run-10_eeg.set"
+  },
+  "sub-004/11": {
+    "onset": 9.999333138942719,
+    "file": "sub-004_ses-11_task-MusicListening_run-11_eeg.set"
+  },
+  "sub-004/12": {
+    "onset": 9.999325490951538,
+    "file": "sub-004_ses-12_task-MusicListening_run-12_eeg.set"
+  },
+  "sub-005/1": {
+    "onset": 9.999470727562905,
+    "file": "sub-005_ses-01_task-MusicListening_run-1_eeg.set"
+  },
+  "sub-005/2": {
+    "onset": 9.999471853971482,
+    "file": "sub-005_ses-02_task-MusicListening_run-2_eeg.set"
+  },
+  "sub-005/3": {
+    "onset": 9.999467412233352,
+    "file": "sub-005_ses-03_task-MusicListening_run-3_eeg.set"
+  },
+  "sub-005/4": {
+    "onset": 9.999468051075935,
+    "file": "sub-005_ses-04_task-MusicListening_run-4_eeg.set"
+  },
+  "sub-005/5": {
+    "onset": 9.999468797087669,
+    "file": "sub-005_ses-05_task-MusicListening_run-5_eeg.set"
+  },
+  "sub-005/6": {
+    "onset": 9.999468220353126,
+    "file": "sub-005_ses-06_task-MusicListening_run-6_eeg.set"
+  },
+  "sub-005/7": {
+    "onset": 9.999468940973282,
+    "file": "sub-005_ses-07_task-MusicListening_run-7_eeg.set"
+  },
+  "sub-005/8": {
+    "onset": 9.999473303198814,
+    "file": "sub-005_ses-08_task-MusicListening_run-8_eeg.set"
+  },
+  "sub-005/9": {
+    "onset": 9.999470776557922,
+    "file": "sub-005_ses-09_task-MusicListening_run-9_eeg.set"
+  },
+  "sub-005/10": {
+    "onset": 9.999468569397926,
+    "file": "sub-005_ses-10_task-MusicListening_run-10_eeg.set"
+  },
+  "sub-005/11": {
+    "onset": 9.9994666005373,
+    "file": "sub-005_ses-11_task-MusicListening_run-11_eeg.set"
+  },
+  "sub-005/12": {
+    "onset": 9.999473178744315,
+    "file": "sub-005_ses-12_task-MusicListening_run-12_eeg.set"
+  },
+  "sub-006/1": {
+    "onset": 9.99925520002842,
+    "file": "sub-006_ses-01_task-MusicListening_run-1_eeg.set"
+  },
+  "sub-006/2": {
+    "onset": 9.999246818661689,
+    "file": "sub-006_ses-02_task-MusicListening_run-2_eeg.set"
+  },
+  "sub-006/3": {
+    "onset": 9.999255706787109,
+    "file": "sub-006_ses-03_task-MusicListening_run-3_eeg.set"
+  },
+  "sub-006/4": {
+    "onset": 9.999248724460601,
+    "file": "sub-006_ses-04_task-MusicListening_run-4_eeg.set"
+  },
+  "sub-006/5": {
+    "onset": 9.9992557015419,
+    "file": "sub-006_ses-05_task-MusicListening_run-5_eeg.set"
+  },
+  "sub-006/6": {
+    "onset": 9.999255588054657,
+    "file": "sub-006_ses-06_task-MusicListening_run-6_eeg.set"
+  },
+  "sub-006/7": {
+    "onset": 9.999249463677407,
+    "file": "sub-006_ses-07_task-MusicListening_run-7_eeg.set"
+  },
+  "sub-006/8": {
+    "onset": 9.999251431703568,
+    "file": "sub-006_ses-08_task-MusicListening_run-8_eeg.set"
+  },
+  "sub-006/9": {
+    "onset": 9.999256195187568,
+    "file": "sub-006_ses-09_task-MusicListening_run-9_eeg.set"
+  },
+  "sub-006/10": {
+    "onset": 9.999252593874932,
+    "file": "sub-006_ses-10_task-MusicListening_run-10_eeg.set"
+  },
+  "sub-006/11": {
+    "onset": 9.999252907752991,
+    "file": "sub-006_ses-11_task-MusicListening_run-11_eeg.set"
+  },
+  "sub-006/12": {
+    "onset": 9.9992476490736,
+    "file": "sub-006_ses-12_task-MusicListening_run-12_eeg.set"
+  },
+  "sub-007/1": {
+    "onset": 9.999261007666588,
+    "file": "sub-007_ses-01_task-MusicListening_run-1_eeg.set"
+  },
+  "sub-007/2": {
+    "onset": 9.999255509018898,
+    "file": "sub-007_ses-02_task-MusicListening_run-2_eeg.set"
+  },
+  "sub-007/3": {
+    "onset": 9.999265046596527,
+    "file": "sub-007_ses-03_task-MusicListening_run-3_eeg.set"
+  },
+  "sub-007/4": {
+    "onset": 9.99926449918747,
+    "file": "sub-007_ses-04_task-MusicListening_run-4_eeg.set"
+  },
+  "sub-007/5": {
+    "onset": 9.999260566711426,
+    "file": "sub-007_ses-05_task-MusicListening_run-5_eeg.set"
+  },
+  "sub-007/6": {
+    "onset": 9.999258338332176,
+    "file": "sub-007_ses-06_task-MusicListening_run-6_eeg.set"
+  },
+  "sub-007/7": {
+    "onset": 9.999256915330887,
+    "file": "sub-007_ses-07_task-MusicListening_run-7_eeg.set"
+  },
+  "sub-007/8": {
+    "onset": 9.999259748101235,
+    "file": "sub-007_ses-08_task-MusicListening_run-8_eeg.set"
+  },
+  "sub-007/9": {
+    "onset": 9.999260364651679,
+    "file": "sub-007_ses-09_task-MusicListening_run-9_eeg.set"
+  },
+  "sub-007/10": {
+    "onset": 9.99926402425766,
+    "file": "sub-007_ses-10_task-MusicListening_run-10_eeg.set"
+  },
+  "sub-007/11": {
+    "onset": 9.999257212996483,
+    "file": "sub-007_ses-11_task-MusicListening_run-11_eeg.set"
+  },
+  "sub-007/12": {
+    "onset": 9.999261919856071,
+    "file": "sub-007_ses-12_task-MusicListening_run-12_eeg.set"
+  },
+  "sub-008/1": {
+    "onset": 9.998707928061485,
+    "file": "sub-008_ses-01_task-MusicListening_run-1_eeg.set"
+  },
+  "sub-008/2": {
+    "onset": 9.998707137703896,
+    "file": "sub-008_ses-02_task-MusicListening_run-2_eeg.set"
+  },
+  "sub-008/3": {
+    "onset": 9.998713829278946,
+    "file": "sub-008_ses-03_task-MusicListening_run-3_eeg.set"
+  },
+  "sub-008/4": {
+    "onset": 9.998708244800568,
+    "file": "sub-008_ses-04_task-MusicListening_run-4_eeg.set"
+  },
+  "sub-008/5": {
+    "onset": 9.99871086382866,
+    "file": "sub-008_ses-05_task-MusicListening_run-5_eeg.set"
+  },
+  "sub-008/6": {
+    "onset": 9.998707243323325,
+    "file": "sub-008_ses-06_task-MusicListening_run-6_eeg.set"
+  },
+  "sub-008/7": {
+    "onset": 9.998706665039062,
+    "file": "sub-008_ses-07_task-MusicListening_run-7_eeg.set"
+  },
+  "sub-008/8": {
+    "onset": 9.998714630246162,
+    "file": "sub-008_ses-08_task-MusicListening_run-8_eeg.set"
+  },
+  "sub-008/9": {
+    "onset": 9.998710862517356,
+    "file": "sub-008_ses-09_task-MusicListening_run-9_eeg.set"
+  },
+  "sub-008/10": {
+    "onset": 9.99870634508133,
+    "file": "sub-008_ses-10_task-MusicListening_run-10_eeg.set"
+  },
+  "sub-008/11": {
+    "onset": 9.99871260678768,
+    "file": "sub-008_ses-11_task-MusicListening_run-11_eeg.set"
+  },
+  "sub-008/12": {
+    "onset": 9.99871191740036,
+    "file": "sub-008_ses-12_task-MusicListening_run-12_eeg.set"
+  },
+  "sub-009/1": {
+    "onset": 9.999320227265358,
+    "file": "sub-009_ses-01_task-MusicListening_run-1_eeg.set"
+  },
+  "sub-009/2": {
+    "onset": 9.999328670978546,
+    "file": "sub-009_ses-02_task-MusicListening_run-2_eeg.set"
+  },
+  "sub-009/3": {
+    "onset": 9.999320096969605,
+    "file": "sub-009_ses-03_task-MusicListening_run-3_eeg.set"
+  },
+  "sub-009/4": {
+    "onset": 9.999325643062592,
+    "file": "sub-009_ses-04_task-MusicListening_run-4_eeg.set"
+  },
+  "sub-009/5": {
+    "onset": 9.999323916077614,
+    "file": "sub-009_ses-05_task-MusicListening_run-5_eeg.set"
+  },
+  "sub-009/6": {
+    "onset": 9.999327492237091,
+    "file": "sub-009_ses-06_task-MusicListening_run-6_eeg.set"
+  },
+  "sub-009/7": {
+    "onset": 9.999328114867211,
+    "file": "sub-009_ses-07_task-MusicListening_run-7_eeg.set"
+  },
+  "sub-009/8": {
+    "onset": 9.999326366901398,
+    "file": "sub-009_ses-08_task-MusicListening_run-8_eeg.set"
+  },
+  "sub-009/9": {
+    "onset": 9.999321457982063,
+    "file": "sub-009_ses-09_task-MusicListening_run-9_eeg.set"
+  },
+  "sub-009/10": {
+    "onset": 9.999325202345847,
+    "file": "sub-009_ses-10_task-MusicListening_run-10_eeg.set"
+  },
+  "sub-009/11": {
+    "onset": 9.999320739984512,
+    "file": "sub-009_ses-11_task-MusicListening_run-11_eeg.set"
+  },
+  "sub-009/12": {
+    "onset": 9.999324707150459,
+    "file": "sub-009_ses-12_task-MusicListening_run-12_eeg.set"
+  },
+  "sub-010/1": {
+    "onset": 9.99999864256382,
+    "file": "sub-010_ses-01_task-MusicListening_run-1_eeg.set"
+  },
+  "sub-010/2": {
+    "onset": 9.999999871492387,
+    "file": "sub-010_ses-02_task-MusicListening_run-2_eeg.set"
+  },
+  "sub-010/3": {
+    "onset": 9.998002387285233,
+    "file": "sub-010_ses-03_task-MusicListening_run-3_eeg.set"
+  },
+  "sub-010/4": {
+    "onset": 9.996994614124299,
+    "file": "sub-010_ses-04_task-MusicListening_run-4_eeg.set"
+  },
+  "sub-010/5": {
+    "onset": 9.999002318143845,
+    "file": "sub-010_ses-05_task-MusicListening_run-5_eeg.set"
+  },
+  "sub-010/6": {
+    "onset": 9.99999718439579,
+    "file": "sub-010_ses-06_task-MusicListening_run-6_eeg.set"
+  },
+  "sub-010/7": {
+    "onset": 9.998999868631364,
+    "file": "sub-010_ses-07_task-MusicListening_run-7_eeg.set"
+  },
+  "sub-010/8": {
+    "onset": 10.000998908042908,
+    "file": "sub-010_ses-08_task-MusicListening_run-8_eeg.set"
+  },
+  "sub-010/9": {
+    "onset": 9.999995369076728,
+    "file": "sub-010_ses-09_task-MusicListening_run-9_eeg.set"
+  },
+  "sub-010/10": {
+    "onset": 9.998003584504128,
+    "file": "sub-010_ses-10_task-MusicListening_run-10_eeg.set"
+  },
+  "sub-010/11": {
+    "onset": 9.998998349905014,
+    "file": "sub-010_ses-11_task-MusicListening_run-11_eeg.set"
+  },
+  "sub-010/12": {
+    "onset": 9.998003188252449,
+    "file": "sub-010_ses-12_task-MusicListening_run-12_eeg.set"
+  }
+}

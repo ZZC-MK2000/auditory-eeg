@@ -1,0 +1,44 @@
+{
+  "checkpoints": {
+    "2026": {
+      "epoch": 11,
+      "mid": 0.40048905834555626,
+      "sha256": "5733966bc942e83ccf2224fde3e104d557c5ec8639283d693f7fc10523d9adee"
+    },
+    "2027": {
+      "epoch": 11,
+      "mid": 0.4048809014260769,
+      "sha256": "fb9be43aa4ce3278f28d680bef856d9325db8b01b6e1cacec688a9d21816fff8"
+    },
+    "2028": {
+      "epoch": 12,
+      "mid": 0.4002829365432262,
+      "sha256": "ed75c12c860951976302f5c7a13c7764d45bec03d77c20ee1e6d1639e6ff26a3"
+    }
+  },
+  "source_inputs": {
+    "inputs": {
+      "version": 1,
+      "convention": "First D128 timing click minus 1000 samples at 1000 Hz",
+      "source_timing_sha256": "a454c7ff403d2bf2dc9f22647bbc38a99257941605d0ccec96ed2142edcea3aa",
+      "windows": 9600,
+      "people": 20,
+      "seconds": 5,
+      "rate_native": 125,
+      "channels_native": 128,
+      "legacy_rate": 200,
+      "legacy_channels": 82,
+      "input_hashes": {
+        "eeg82_200.npy": "6e5d34175aba09c2dfbec29ac217b3496557502900b2faa54d9fb21e66985833",
+        "eeg128_125.npy": "5274ab100e02b71bbb29fbf7de75bae4d9de20ad63faffa6f988b9a79f7905b1"
+      }
+    },
+    "initial_weights": {
+      "results\\music_caption_pilot\\nmedt_5s_block_moe_audio_3seed\\regional_csp_s0.pt": "2051f2563072a0454817faa61537a0f8bd067b5325ad85c9fbb5d7ca85118d11",
+      "results\\unified_benchmark\\joint_four\\known_listeners\\complete_spatial\\model.pt": "c18273a981a9e7aa3e6de1365b872ca9bc13dad065f3b0ce857b01bf16ee016c"
+    },
+    "note": "Early-window pretrained initialization retained; every evaluation feature regenerated on the corrected clock."
+  },
+  "support_budget": 120,
+  "test_window_seconds": 5
+}

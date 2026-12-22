@@ -1,0 +1,3113 @@
+{
+  "dataset": "NMED-T",
+  "timing_sha256": "a454c7ff403d2bf2dc9f22647bbc38a99257941605d0ccec96ed2142edcea3aa",
+  "window_seconds": 5,
+  "hop_seconds": 5,
+  "eeg_rate": 200,
+  "subjects": [
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "19",
+    "20",
+    "21",
+    "23"
+  ],
+  "region_indices": {
+    "frontal": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "central": [
+      4,
+      7,
+      18,
+      19,
+      20,
+      22,
+      25,
+      30,
+      55,
+      60,
+      67,
+      70,
+      71,
+      74
+    ],
+    "temporal": [
+      21,
+      23,
+      24,
+      26,
+      31,
+      32,
+      33,
+      37,
+      38,
+      61,
+      62,
+      64,
+      65,
+      66,
+      68,
+      69,
+      72,
+      73
+    ],
+    "parietal": [
+      27,
+      28,
+      29,
+      34,
+      35,
+      36,
+      41,
+      49,
+      53,
+      54,
+      58,
+      59,
+      63
+    ],
+    "occipital": [
+      39,
+      40,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51,
+      52,
+      56,
+      57
+    ]
+  },
+  "legacy_electrodes": [
+    15,
+    6,
+    18,
+    14,
+    4,
+    78,
+    77,
+    25,
+    23,
+    31,
+    61,
+    70,
+    34,
+    36,
+    37,
+    54,
+    63,
+    44,
+    52
+  ],
+  "electrode_order": [
+    "E1",
+    "E2",
+    "E3",
+    "E5",
+    "E6",
+    "E8",
+    "E10",
+    "E13",
+    "E15",
+    "E16",
+    "E18",
+    "E20",
+    "E23",
+    "E24",
+    "E25",
+    "E26",
+    "E32",
+    "E33",
+    "E34",
+    "E35",
+    "E37",
+    "E39",
+    "E42",
+    "E44",
+    "E45",
+    "E46",
+    "E50",
+    "E51",
+    "E52",
+    "E54",
+    "E55",
+    "E56",
+    "E57",
+    "E58",
+    "E59",
+    "E60",
+    "E62",
+    "E63",
+    "E64",
+    "E65",
+    "E66",
+    "E67",
+    "E69",
+    "E70",
+    "E71",
+    "E72",
+    "E74",
+    "E75",
+    "E76",
+    "E78",
+    "E82",
+    "E83",
+    "E84",
+    "E85",
+    "E86",
+    "E87",
+    "E89",
+    "E90",
+    "E91",
+    "E92",
+    "E93",
+    "E95",
+    "E96",
+    "E97",
+    "E99",
+    "E100",
+    "E101",
+    "E102",
+    "E107",
+    "E108",
+    "E110",
+    "E112",
+    "E114",
+    "E115",
+    "E116",
+    "E118",
+    "E122",
+    "E124",
+    "E125",
+    "E126",
+    "E127",
+    "E128"
+  ],
+  "clap_checkpoint": "8fa0f1c6d0433df6e97c127f64b2a1d6c0dcda8a",
+  "clips": [
+    {
+      "song": 21,
+      "start_s": 15,
+      "pulse_proxy": 0.03362274370291525,
+      "caption": "A hip hop song that consists of mellow synth pad chords played over reversed crash cymbals, punchy kick and snare hits. It sounds weird and the recording is noisy and in mono."
+    },
+    {
+      "song": 21,
+      "start_s": 20,
+      "pulse_proxy": 0.014374883735744708,
+      "caption": "An ambient song that consists of a mellow electric guitar melody played over playback that consists of punchy kick and snare hits, shimmering hi hats and groovy bass. It sounds weird and the recording is noisy and in mono."
+    },
+    {
+      "song": 21,
+      "start_s": 25,
+      "pulse_proxy": 0.02443843472143495,
+      "caption": "An electric guitar melody. It sounds weird and the recording is noisy and in mono."
+    },
+    {
+      "song": 21,
+      "start_s": 30,
+      "pulse_proxy": 0.03016926441650942,
+      "caption": "An ambient song that consists of a synth pad chord played. It sounds weird and the recording is noisy and in mono."
+    },
+    {
+      "song": 21,
+      "start_s": 35,
+      "pulse_proxy": 0.04002284626028232,
+      "caption": "An electro song that consists of mellow synth pad chords, followed by punchy kick and snare hits, shimmering cymbals and groovy bass. It sounds weird and easygoing."
+    },
+    {
+      "song": 21,
+      "start_s": 40,
+      "pulse_proxy": 0.022825450439697068,
+      "caption": "A clean electric guitar lick played over playback that consists of punchy kick and snare hits, shimmering hi hats and groovy bass guitar. It sounds weird and the recording is noisy and in mono."
+    },
+    {
+      "song": 21,
+      "start_s": 45,
+      "pulse_proxy": 0.023399122859908056,
+      "caption": "An ambient song that consists of wide synth pad chords and echoing bells. It sounds weird, chill and the recording is noisy and in mono."
+    },
+    {
+      "song": 21,
+      "start_s": 50,
+      "pulse_proxy": 0.027493062846239223,
+      "caption": "A pop song that consists of a mellow piano melody played over playback that consists of soft bass, buzzy synth lead melody and filtered male vocal singing over it. The recording is mono and noisy."
+    },
+    {
+      "song": 21,
+      "start_s": 55,
+      "pulse_proxy": 0.03331253705456488,
+      "caption": "The Drum & Bass song features a mellow electric guitar melody, synth pad chord, long crash cymbal, buzzy synth lead melody and distant, fading out drums playing in the background. It sounds relaxing and calming."
+    },
+    {
+      "song": 21,
+      "start_s": 60,
+      "pulse_proxy": 0.03848230633597367,
+      "caption": "A R&B song that consists of soft male vocal singing over mellow piano melody, filtered bass, wooden percussion and shimmering hi hats. There are some crowd noises in the background. The recording is noisy and in mono."
+    },
+    {
+      "song": 21,
+      "start_s": 65,
+      "pulse_proxy": 0.019853092757919993,
+      "caption": "A wide synth pad, soft sustained strings melody, mellow piano melody and wooden percussion. It sounds mystical, suspenseful and haunting, like something you would hear in movies."
+    },
+    {
+      "song": 21,
+      "start_s": 70,
+      "pulse_proxy": 0.05204106352531239,
+      "caption": "An electro song that consists of a punchy \"4 on the floor\" kick pattern, shimmering hi hats, mellow synth bass and groovy synth bass. There are some white noise in the background. It sounds energetic and passionate."
+    },
+    {
+      "song": 21,
+      "start_s": 75,
+      "pulse_proxy": 0.0387002971301378,
+      "caption": "The song is an instrumental. The tempo is medium with a synthesiser arrangement, digital drumming rhythm, clapping percussion and a strong bass line. The song is energetic and exciting. The audio quality is poor."
+    },
+    {
+      "song": 21,
+      "start_s": 80,
+      "pulse_proxy": 0.023535833067663662,
+      "caption": "This audio contains a digital drum with a kick on every beat along with a synth bass and a male voice singing in a higher pitch. In the background you can hear birds chirping. This song may be playing while working out."
+    },
+    {
+      "song": 21,
+      "start_s": 85,
+      "pulse_proxy": 0.020138515941234635,
+      "caption": "A commercial song that consists of a mellow synth pad chord, wooden percussion, shimmering cymbals and groovy bass. It sounds weird and easygoing."
+    },
+    {
+      "song": 21,
+      "start_s": 90,
+      "pulse_proxy": 0.024973167525097408,
+      "caption": "A synth pad one shot at the end, after which there is a soft male vocal talking. In the background you can hear the crowd cheering. The recording is mono and noisy."
+    },
+    {
+      "song": 21,
+      "start_s": 95,
+      "pulse_proxy": 0.039032161593461796,
+      "caption": "An electro song that consists of a punchy kick, mellow snare hits, shimmering hi hats, synth pad chords and groovy bass. It sounds energetic and the recording is noisy and in mono."
+    },
+    {
+      "song": 21,
+      "start_s": 100,
+      "pulse_proxy": 0.031513067681179195,
+      "caption": "A R&B song that consists of flat male vocals singing over punchy kick, shimmering cymbals, synth pad and groovy bass. It sounds emotional, passionate and energetic."
+    },
+    {
+      "song": 21,
+      "start_s": 105,
+      "pulse_proxy": 0.028291310125304586,
+      "caption": "An electro song that consists of a mellow synth pad chord, shimmering cymbals, punchy kick, groovy bass and synth pad chords. It sounds relaxing and easygoing."
+    },
+    {
+      "song": 21,
+      "start_s": 110,
+      "pulse_proxy": 0.039835402547460985,
+      "caption": "A synth pad one shot at the end, after which there is a soft male vocal talking. It sounds relaxing and the recording is noisy."
+    },
+    {
+      "song": 21,
+      "start_s": 115,
+      "pulse_proxy": 0.025596582534369052,
+      "caption": "A synth pad played over mellow bells, after which there is a short snippet of breathy flute melody. It sounds relaxing and calming."
+    },
+    {
+      "song": 21,
+      "start_s": 120,
+      "pulse_proxy": 0.04470086870328797,
+      "caption": "A didgeridoo melody played over wooden percussion. It sounds weird and like something you would hear in a meditation session. The recording is noisy and in mono."
+    },
+    {
+      "song": 21,
+      "start_s": 125,
+      "pulse_proxy": 0.02185603870980831,
+      "caption": "The song is an instrumental. The tempo is medium with a keyboard accompaniment with no other instrumentation. The song is emotional and powerful. The audio quality is poor."
+    },
+    {
+      "song": 21,
+      "start_s": 130,
+      "pulse_proxy": 0.036255615252822525,
+      "caption": "A hip hop song that consists of a flat male vocal singing over punchy kick and snare hits, shimmering hi hats, simple bass and mellow synth pad. It sounds energetic and addictive."
+    },
+    {
+      "song": 21,
+      "start_s": 135,
+      "pulse_proxy": 0.018565870703643916,
+      "caption": "An electro song that consists of a passionate female vocal singing over punchy kick and snare hits, shimmering hi hats, synth pad and groovy bass. It sounds energetic and addictive."
+    },
+    {
+      "song": 21,
+      "start_s": 140,
+      "pulse_proxy": 0.04760268137678994,
+      "caption": "A hip hop song that consists of a flat male vocal singing over punchy kick and snare hits, shimmering hi hats, wooden percussions, mellow synth keys melody and groovy bass. It sounds easygoing and energetic."
+    },
+    {
+      "song": 21,
+      "start_s": 145,
+      "pulse_proxy": 0.021468229802678613,
+      "caption": "An electro song that consists of a mellow synth pad chord, followed by punchy kick and snare hits, shimmering hi hats, synth pad and groovy bass. It sounds energetic and exciting."
+    },
+    {
+      "song": 21,
+      "start_s": 150,
+      "pulse_proxy": 0.024039067060385888,
+      "caption": "A R&B song that consists of a passionate female vocal singing over punchy kick, shimmering hi hats, synth pad, mellow piano melody and groovy bass. It sounds emotional, energetic and passionate."
+    },
+    {
+      "song": 21,
+      "start_s": 155,
+      "pulse_proxy": 0.016240322545607512,
+      "caption": "A techno song that consists of a passionate female vocal singing over punchy kick, shimmering hi hats, synth pad, mellow synth bass and groovy synth bass. It sounds energetic and exciting."
+    },
+    {
+      "song": 21,
+      "start_s": 160,
+      "pulse_proxy": 0.04038594877902714,
+      "caption": "A R&B song that consists of a passionate male vocal, alongside wide harmonizing background vocals, singing over punchy kick and snare hits, shimmering hi hats, synth keys melody and groovy bass. It sounds energetic and exciting."
+    },
+    {
+      "song": 21,
+      "start_s": 165,
+      "pulse_proxy": 0.05790329779632061,
+      "caption": "A house song that consists of a passionate female vocal singing over punchy kick, shimmering hi hats, groovy synth bass and mellow synth pad chords. It sounds soft, mellow, suspenseful and intense."
+    },
+    {
+      "song": 21,
+      "start_s": 170,
+      "pulse_proxy": 0.019357750769401945,
+      "caption": "A jazz song that consists of a passionate female vocal singing over mellow piano melody, groovy bass, wooden percussion, shimmering hi hats, punchy kick and snare hits. It sounds soulful, passionate and emotional."
+    },
+    {
+      "song": 21,
+      "start_s": 175,
+      "pulse_proxy": 0.025103647250659177,
+      "caption": "A mellow synth pad playing over punchy kick, shimmering hi hats, \"4 on the floor\" kick pattern, shimmering hi hats and groovy synth bass. It sounds soft, mellow and passionate."
+    },
+    {
+      "song": 21,
+      "start_s": 180,
+      "pulse_proxy": 0.016495674362634247,
+      "caption": "A R&B song that consists of a passionate female vocal singing over mellow synth pad chords, punchy kick, shimmering hi hats, reversed crash cymbals, groovy bass and synth lead melody. It sounds soft, mellow, passionate and emotional."
+    },
+    {
+      "song": 21,
+      "start_s": 185,
+      "pulse_proxy": 0.00829802981674507,
+      "caption": "This music is instrumental. The tempo is slow with a ukulele playing a single note. There are no other instruments in this clip. There are no voices in this clip. This is an instrumental song. The audio quality is poor."
+    },
+    {
+      "song": 21,
+      "start_s": 190,
+      "pulse_proxy": 0.008015278867154743,
+      "caption": "This is an amateur recording of a latin dance music piece. There is a marimba playing a melodic melody. The atmosphere is easygoing. This piece could be used in the soundtrack of a drama movie during the scenes where the feeling of regret is emphasized."
+    },
+    {
+      "song": 21,
+      "start_s": 195,
+      "pulse_proxy": 0.020135473545659713,
+      "caption": "This music is instrumental. The tempo is slow with a melancholic saxophone harmony. The music is soft, mellow, sentimental, nostalgic, melancholic and poignant. This music is a Western Classical Instrumental."
+    },
+    {
+      "song": 21,
+      "start_s": 200,
+      "pulse_proxy": 0.017527651160872206,
+      "caption": "This music is instrumental. The tempo is fast with a vigorous and rapid western classical saxophone harmony. The music is spirited, melodic, intense, suspenseful, mysterious and suspenseful. This music is a Hard Electronica."
+    },
+    {
+      "song": 21,
+      "start_s": 205,
+      "pulse_proxy": 0.014990041246415947,
+      "caption": "A wide synth pad chords playing over mellow synth pad chords. It sounds soft, mellow and passionate - like something you would hear in clubs during the 80s."
+    },
+    {
+      "song": 21,
+      "start_s": 210,
+      "pulse_proxy": 0.01038554875890537,
+      "caption": "This is the live performance of a soap opera soundtrack. The orchestra plays a loud and suspenseful melody. There are strings playing a melancholic tune. The atmosphere is gloomy. This piece could be used in the soundtrack of a drama movie during a scene of hopelessness or heartbreak."
+    },
+    {
+      "song": 21,
+      "start_s": 215,
+      "pulse_proxy": 0.023772267226449754,
+      "caption": "This music is a Western Classical. The tempo is slow with a melodic violin harmony. The music is soft, mellow, euphonious, melancholic, nostalgic, pensive, emotional and sentimental. This music is a Western Classical."
+    },
+    {
+      "song": 21,
+      "start_s": 220,
+      "pulse_proxy": 0.027589703846335772,
+      "caption": "A commercial song that consists of a mellow synth pad chord, soft kick, echoing synth keys and filtered synth bass. It sounds relaxing, calming and like something you would hear in clubs."
+    },
+    {
+      "song": 21,
+      "start_s": 225,
+      "pulse_proxy": 0.03245477059477373,
+      "caption": "A techno song that consists of a passionate female vocal singing over punchy kick and snare hits, shimmering hi hats, groovy synth bass, sustained strings melody and mellow synth pad chords. It sounds energetic, fun, happy and joyful."
+    },
+    {
+      "song": 21,
+      "start_s": 230,
+      "pulse_proxy": 0.023875182852494747,
+      "caption": "A techno song that consists of a passionate female vocal, alongside harmonizing background vocals, singing over punchy kick and snare hits, shimmering hi hats, synth pad, groovy bass and mellow piano melody. It sounds energetic and addictive."
+    },
+    {
+      "song": 21,
+      "start_s": 235,
+      "pulse_proxy": 0.02936424846827806,
+      "caption": "This is an electronic dance music piece. There is a melodic pad playing the main tune. The piano is playing the main tune while the bass guitar is playing in the background. There is a rhythmic background that can be heard. The atmosphere is easygoing."
+    },
+    {
+      "song": 21,
+      "start_s": 240,
+      "pulse_proxy": 0.03776022750106093,
+      "caption": "A techno song that consists of a passionate female vocal singing over punchy kick, shimmering hi hats, mellow synth keys, synth pad chords, sustained strings melody and groovy bass. It sounds energetic and exciting."
+    },
+    {
+      "song": 21,
+      "start_s": 245,
+      "pulse_proxy": 0.01566582634371013,
+      "caption": "A techno song that consists of a passionate female vocal singing over punchy kick, mellow synth keys, shimmering hi hats, reversed crash cymbals, punchy kick and groovy synth bass. It sounds energetic and exciting."
+    },
+    {
+      "song": 21,
+      "start_s": 250,
+      "pulse_proxy": 0.01695396549355218,
+      "caption": "A house song that consists of a passionate female vocal singing over punchy kick, shimmering hi hats, mellow synth keys, tinny bells melody, synth pad chords and groovy bass. It sounds happy, fun and joyful - like something you would hear in clubs."
+    },
+    {
+      "song": 22,
+      "start_s": 15,
+      "pulse_proxy": 0.021718227545540456,
+      "caption": "A techno song that consists an echoing male vocal over punchy \"4 on the floor\" kick pattern, shimmering hi hats, reversed crash cymbals and punchy \"4 on the floor\" kick pattern. It sounds hypnotic, energetic and exciting."
+    },
+    {
+      "song": 22,
+      "start_s": 20,
+      "pulse_proxy": 0.013734723275574975,
+      "caption": "This is a house music piece. There is a female vocalist singing in a rap-like manner in the lead. The melody is being played by the digital drums with a bass guitar playing in the background. The rhythm is provided by an electronic drum beat. The atmosphere is danceable and energetic."
+    },
+    {
+      "song": 22,
+      "start_s": 25,
+      "pulse_proxy": 0.012388620921198041,
+      "caption": "This is a house music piece. There is a male vocalist singing in a rap-like manner in the lead. The melody is being played by the keyboard with the bass guitar playing in the background. The rhythm is provided by an acoustic drum beat. The atmosphere is danceable."
+    },
+    {
+      "song": 22,
+      "start_s": 30,
+      "pulse_proxy": 0.029270638676240145,
+      "caption": "An electro song that consists of a passionate male vocal singing over punchy \"4 on the floor\" kick pattern, groovy bass, shimmering hi hats, reversed snare hits and punchy \"4 on the floor\" kick pattern. It sounds energetic and addictive."
+    },
+    {
+      "song": 22,
+      "start_s": 35,
+      "pulse_proxy": 0.010020879457247327,
+      "caption": "This is a house music piece. There is a female vocalist singing melodically in the lead. The repeated theme is being played by the keyboard with the backing of a bass guitar and a loud electronic drum beat. The atmosphere is danceable and energetic."
+    },
+    {
+      "song": 22,
+      "start_s": 40,
+      "pulse_proxy": 0.022277001998677083,
+      "caption": "A techno song that consists an echoing female vocal singing over punchy kick and snare hits, shimmering hi hats, wooden percussions, groovy bass and synth lead melody. It sounds energetic, groovy and hypnotic."
+    },
+    {
+      "song": 22,
+      "start_s": 45,
+      "pulse_proxy": 0.029004600502901465,
+      "caption": "An electro song that consists of a passionate female vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy bass and synth lead melody. It sounds energetic and exciting."
+    },
+    {
+      "song": 22,
+      "start_s": 50,
+      "pulse_proxy": 0.019787699980673347,
+      "caption": "The song is an instrumental. The tempo is medium with a digital drum rhythm, disc scratching sounds, strong bass line and various percussion hits. The song is energetic and exciting. The audio quality is poor."
+    },
+    {
+      "song": 22,
+      "start_s": 55,
+      "pulse_proxy": 0.015665145044999794,
+      "caption": "An electro song that consists of a flat male vocal singing over punchy kick and snare hits, shimmering hi hats, wide funky electric guitar melody and groovy bass. It sounds energetic and addictive."
+    },
+    {
+      "song": 22,
+      "start_s": 60,
+      "pulse_proxy": 0.026239831078592405,
+      "caption": "An electro song that consists of a repetitive male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, wide funky electric guitar melody and groovy synth bass. It sounds groovy and addictive."
+    },
+    {
+      "song": 22,
+      "start_s": 65,
+      "pulse_proxy": 0.024685672287624253,
+      "caption": "An electro song that consists of a repetitive male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, wide funky electric guitar melody and groovy synth bass. It sounds energetic and addictive."
+    },
+    {
+      "song": 22,
+      "start_s": 70,
+      "pulse_proxy": 0.014538367648003838,
+      "caption": "This is a house music piece. There is a female vocalist singing in a rap-like manner in the lead. The melody is being played by the keyboard with the bass guitar playing in the background. The rhythmic background consists of an electronic drum beat. The atmosphere is danceable and energetic."
+    },
+    {
+      "song": 22,
+      "start_s": 75,
+      "pulse_proxy": 0.015152654911541746,
+      "caption": "An electro song that consists of a passionate female vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, wide tinny wooden percussions, groovy bass and synth lead melody. It sounds energetic and addictive."
+    },
+    {
+      "song": 22,
+      "start_s": 80,
+      "pulse_proxy": 0.01418260514424385,
+      "caption": "An electro song that consists of a repetitive female vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps and groovy synth bass. It sounds energetic, groovy and hypnotic. The recording is noisy and in mono."
+    },
+    {
+      "song": 22,
+      "start_s": 85,
+      "pulse_proxy": 0.021594526786142473,
+      "caption": "This techno song features a male voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. After two bars, the bass plays a repetitive melody. A synth plays a repetitive melody in the background. The mood of this song is happy."
+    },
+    {
+      "song": 22,
+      "start_s": 90,
+      "pulse_proxy": 0.01398253510808531,
+      "caption": "This techno song features a male voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played on every count. The bass plays the root notes of the chords. After two bars, the other instruments are not audible."
+    },
+    {
+      "song": 22,
+      "start_s": 95,
+      "pulse_proxy": 0.01126919424152784,
+      "caption": "This song contains a digital drum playing a techno groove with a kick on every beat. A synth bass is playing a melody along with an e-guitar sound playing a melody in a higher register. A male voice is singing in a higher pitch than the male voice takes over singing."
+    },
+    {
+      "song": 22,
+      "start_s": 100,
+      "pulse_proxy": 0.011820576729904046,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. After two bars, the snare is struck and the bass plays a groovy bassline. A synth plays a repetitive melody in the lower register."
+    },
+    {
+      "song": 22,
+      "start_s": 105,
+      "pulse_proxy": 0.026308716512511994,
+      "caption": "A techno song that consists of a passionate male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, wide synth lead melody and groovy synth bass. It sounds addictive, energetic and groovy."
+    },
+    {
+      "song": 22,
+      "start_s": 110,
+      "pulse_proxy": 0.029281785485142632,
+      "caption": "An indie song that consists of a passionate female vocal singing over punchy kick and snare hits, shimmering hi hats, reversed crash cymbals and groovy bass. It sounds groovy, emotional and the recording is noisy."
+    },
+    {
+      "song": 22,
+      "start_s": 115,
+      "pulse_proxy": 0.04370875074794113,
+      "caption": "An electro song that consists of flat male vocals singing over punchy kick and snare hits, shimmering hi hats, reversed crash cymbals and synth lead melody. It sounds groovy, chill and like something you would hear in clubs."
+    },
+    {
+      "song": 22,
+      "start_s": 120,
+      "pulse_proxy": 0.04486533956454649,
+      "caption": "An electro song that consists of a filter modulated bass, after which there is a flat male vocal talking. The recording is noisy and in mono."
+    },
+    {
+      "song": 22,
+      "start_s": 125,
+      "pulse_proxy": 0.030278054930924485,
+      "caption": "This is an amateur recording of a dance music piece. There is a female vocalist singing melodically in the lead. The melody is being played by the keyboard while the bass guitar is playing in the background. The rhythm is provided by an electronic drum beat. The atmosphere is groovy."
+    },
+    {
+      "song": 22,
+      "start_s": 130,
+      "pulse_proxy": 0.031513279010843644,
+      "caption": "An electro song that consists of a passionate male vocal singing over punchy kick and snare hits, shimmering hi hats, distorted bass, synth pad and groovy synth melody. It sounds energetic, groovy and addictive - like something you would hear in clubs during the 80s."
+    },
+    {
+      "song": 22,
+      "start_s": 135,
+      "pulse_proxy": 0.022891490816030487,
+      "caption": "An electro song that consists of a flat male vocal singing over punchy kick and snare hits, shimmering hi hats, reversed crash cymbals, synth lead melody and groovy bass. It sounds urban, groovy and the recording is noisy and in mono."
+    },
+    {
+      "song": 22,
+      "start_s": 140,
+      "pulse_proxy": 0.04253504163567765,
+      "caption": "An indie rock song that consists of a punchy kick and snare hits, shimmering hi hats, groovy bass, wide electric guitar melody and reverberant \"4 on the floor\" kick pattern."
+    },
+    {
+      "song": 22,
+      "start_s": 145,
+      "pulse_proxy": 0.012513104050425708,
+      "caption": "This techno song features programmed percussion playing at a fast tempo. The kick is played on every count of the beat. After two bars, the percussion plays a crash cymbal and pauses. There are no other instruments in this song. This is an instrumental song. There are no voices in this song."
+    },
+    {
+      "song": 22,
+      "start_s": 150,
+      "pulse_proxy": 0.024263162110065725,
+      "caption": "A techno song that consists of a filter modulated synth bass, after which there is a short snippet of flat male vocals. It sounds addictive, groovy and the recording is noisy and in mono."
+    },
+    {
+      "song": 22,
+      "start_s": 155,
+      "pulse_proxy": 0.019911061852078218,
+      "caption": "A techno song that consists of flat male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, reversed crash cymbals and groovy synth bass. It sounds addictive, energetic and hypnotic."
+    },
+    {
+      "song": 22,
+      "start_s": 160,
+      "pulse_proxy": 0.031901520535761604,
+      "caption": "An indie song that consists of a passionate female vocal singing over punchy kick and snare hits, shimmering hi hats, wide electric guitar melody and groovy bass. It sounds energetic and addictive."
+    },
+    {
+      "song": 22,
+      "start_s": 165,
+      "pulse_proxy": 0.017115158843487247,
+      "caption": "An electro song that consists of a passionate female vocal singing over punchy kick and snare hits, shimmering hi hats, wide electric guitar melody and groovy bass. There are some crowd cheering noises in the background. It sounds groovy, energetic and addictive."
+    },
+    {
+      "song": 22,
+      "start_s": 170,
+      "pulse_proxy": 0.020487097936397858,
+      "caption": "An indie song that consists of a passionate male vocal singing over punchy kick and snare hits, shimmering hi hats, wide electric guitar melody and groovy bass. There are crowd chattering noises in the background. The recording is noisy and in mono."
+    },
+    {
+      "song": 22,
+      "start_s": 175,
+      "pulse_proxy": 0.02597825929987782,
+      "caption": "A pop song that consists of harmonizing vocals singing over punchy kick and snare hits, shimmering hi hats, wide electric guitar melody and groovy bass. It sounds energetic and passionate. The recording is noisy and in mono."
+    },
+    {
+      "song": 22,
+      "start_s": 180,
+      "pulse_proxy": 0.019578634965157802,
+      "caption": "A male singer sings this spirited melody with backup singers in vocal harmony. The song is medium tempo with a steady drumming rhythm, various percussion, percussive bass line, keyboard accompaniment and various percussion hits. The song is lively and spirited. The audio quality is poor."
+    },
+    {
+      "song": 22,
+      "start_s": 185,
+      "pulse_proxy": 0.006655020172605787,
+      "caption": "A techno song that consists of a flat male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, wide tinny wooden percussions, groovy bass and repetitive synth lead melody. It sounds energetic and addictive."
+    },
+    {
+      "song": 22,
+      "start_s": 190,
+      "pulse_proxy": 0.020801366038695427,
+      "caption": "The song is an instrumental. The tempo is medium with a percussive bass line, steady drumming rhythm, keyboard accompaniment and various percussion hits. The song is youthful and energetic. The audio quality is poor."
+    },
+    {
+      "song": 22,
+      "start_s": 195,
+      "pulse_proxy": 0.018938133552220078,
+      "caption": "This techno song features programmed percussion. There are no other instruments in this song. This is an instrumental song. There are no voices in this song. This is an amateur recording. This song can be played in a techno club."
+    },
+    {
+      "song": 22,
+      "start_s": 200,
+      "pulse_proxy": 0.011469330398957004,
+      "caption": "This audio contains a digital drum playing a kick on every beat. An e-bass is playing an arpeggio melody along with a synth lead sound playing in a higher pitch. This song may be playing in a techno club."
+    },
+    {
+      "song": 22,
+      "start_s": 205,
+      "pulse_proxy": 0.010734818934650208,
+      "caption": "A digital drum roll, followed by shimmering cymbals and wooden kick hits. It sounds weird and like something you would hear in clubs."
+    },
+    {
+      "song": 22,
+      "start_s": 210,
+      "pulse_proxy": 0.014438367731028544,
+      "caption": "An electro song that consists of wooden percussion, after which there is a punchy \"4 on the floor\" kick pattern, shimmering shakers and some wooden percussive elements. It sounds groovy and the recording is noisy and in mono."
+    },
+    {
+      "song": 22,
+      "start_s": 215,
+      "pulse_proxy": 0.0176605043260701,
+      "caption": "The song is an instrumental. The tempo is medium with a percussive bass line, keyboard accompaniment and various percussion hits. The song is youthful and energetic. The audio quality is poor."
+    },
+    {
+      "song": 22,
+      "start_s": 220,
+      "pulse_proxy": 0.006276887536729188,
+      "caption": "This is an amateur recording of a techno dance music piece. There is a melodic pad playing in the background. The rhythmic background is provided by the acoustic guitar and the bass guitar. The rhythmic background is provided by a basic electronic drum beat. The atmosphere is danceable and energetic."
+    },
+    {
+      "song": 22,
+      "start_s": 225,
+      "pulse_proxy": 0.015480237637301086,
+      "caption": "This is an amateur recording of a techno dance music piece. The piece can be sampled for use in beat-making. There is a repeating male vocal sample in the lead. The rhythm is being played by the electronic drums. There is an atmosphere to this piece."
+    },
+    {
+      "song": 22,
+      "start_s": 230,
+      "pulse_proxy": 0.022373938223388647,
+      "caption": "This techno song features programmed percussion. The kick is played on every beat. A low-to-medium range is played on the fourth count of the beat. After two bars, the percussion plays a simple beat. The bass plays the root notes of the chords."
+    },
+    {
+      "song": 22,
+      "start_s": 235,
+      "pulse_proxy": 0.020284042654667725,
+      "caption": "This techno song features programmed percussion. The kick is played on every beat. After two bars, the percussion plays a repeated beat. The kick is played on every count of the bar. After two bars, the percussion plays a simple beat. A synth plays a repetitive melody in the lower register."
+    },
+    {
+      "song": 22,
+      "start_s": 240,
+      "pulse_proxy": 0.030329569480091172,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. A synth plays a repetitive melody in the lower register. The bass plays the root notes of the chords."
+    },
+    {
+      "song": 22,
+      "start_s": 245,
+      "pulse_proxy": 0.027081096502043666,
+      "caption": "This song contains digital drums playing a techno groove with a kick on every beat. A sub bass is playing a repeated melody along with a female voice singing in a higher key. A synth pluck is playing a melody in a higher key along with a female voice."
+    },
+    {
+      "song": 22,
+      "start_s": 250,
+      "pulse_proxy": 0.025392110866430076,
+      "caption": "An electro song that consists of a repetitive male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, wide wooden percussions, groovy bass and synth lead melody. It sounds energetic and exciting."
+    },
+    {
+      "song": 23,
+      "start_s": 15,
+      "pulse_proxy": 0.009564483262195079,
+      "caption": "An electro song that consists of a punchy \"4 on the floor\" kick pattern, shimmering hi hats, synth bass and mellow synth lead melody. It sounds groovy and energetic."
+    },
+    {
+      "song": 23,
+      "start_s": 20,
+      "pulse_proxy": 0.038580670439097776,
+      "caption": "An electro song that consists of a punchy kick, buzzy synth bass, shimmering hi hats, mellow synth bass and echoing male vocals. It sounds groovy, weird and like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 25,
+      "pulse_proxy": 0.012911995717026548,
+      "caption": "A punchy kick and snare hits, followed by shimmering hi hats, buzzy synth bass and 8 bit synth lead melody. It sounds groovy, weird and like something you would hear as background music in games."
+    },
+    {
+      "song": 23,
+      "start_s": 30,
+      "pulse_proxy": 0.01370946182249663,
+      "caption": "A techno song that consists of a punchy kick, shimmering hi hats, buzzy synth bass and mellow synth lead melody. It sounds groovy, weird and like something you would hear in nightclubs."
+    },
+    {
+      "song": 23,
+      "start_s": 35,
+      "pulse_proxy": 0.01829330019537957,
+      "caption": "A punchy kick and snare hits, followed by shimmering hi hats and buzzy synth bass. It sounds energetic, weird and like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 40,
+      "pulse_proxy": 0.01084265797490543,
+      "caption": "An electro song that consists of a punchy kick, shimmering hi hats, buzzy synth bass and synth lead melody. It sounds energetic, groovy and like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 45,
+      "pulse_proxy": 0.04023674684083725,
+      "caption": "A techno song that consists of a filtered, reverberant female vocal singing over punchy kick and snare hits, shimmering cymbals, synth lead melody and synth pad chords. It sounds groovy, weird and like something you would hear in games."
+    },
+    {
+      "song": 23,
+      "start_s": 50,
+      "pulse_proxy": 0.009485322417185136,
+      "caption": "A pop song that consists of a filtered, reverberant flat male vocal singing over punchy kick and snare hits, shimmering hi hats, synth lead melody and groovy synth bass. It sounds addictive, happy and fun - like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 55,
+      "pulse_proxy": 0.02683978727772449,
+      "caption": "This is a pop music piece. There is a male vocalist singing melodically in the lead. The melody is being played by the synth sound while the bass guitar is playing in the background. The rhythm is provided by an electronic drum beat. The atmosphere is danceable and emotional."
+    },
+    {
+      "song": 23,
+      "start_s": 60,
+      "pulse_proxy": 0.010721181917990654,
+      "caption": "A R&B song that consists of a passionate male vocal, alongside wide harmonizing background vocals, singing over punchy kick and snare hits, shimmering cymbals, synth pad chords, distorted bass and mellow synth lead melody."
+    },
+    {
+      "song": 23,
+      "start_s": 65,
+      "pulse_proxy": 0.023218796904285875,
+      "caption": "A pop song that consists of a passionate female vocal singing over punchy kick, shimmering hi hats, mellow synth keys and groovy synth bass. It sounds addictive, energetic and exciting."
+    },
+    {
+      "song": 23,
+      "start_s": 70,
+      "pulse_proxy": 0.013273744132288181,
+      "caption": "A R&B song that consists of passionate male vocals, alongside wide harmonizing background vocals, singing over shimmering cymbals, punchy kick and snare hits, shimmering hi hats, synth lead melody and simple bass."
+    },
+    {
+      "song": 23,
+      "start_s": 75,
+      "pulse_proxy": 0.006870978235259836,
+      "caption": "A pop song that consists of a wide echoing synth lead melody, followed by shimmering hi hats, punchy kick, claps, groovy bass and synth lead melody. It sounds addictive, happy and fun - like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 80,
+      "pulse_proxy": 0.017605261235261967,
+      "caption": "A techno song that consists of a punchy \"4 on the floor\" kick pattern, shimmering hi hats, mellow synth bass and synth lead melody. It sounds happy, joyful and like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 85,
+      "pulse_proxy": 0.0341471300506389,
+      "caption": "A techno song that consists of a punchy kick, shimmering hi hats, reversed crash cymbals, followed by synth lead melody and groovy synth bass. It sounds energetic, weird and like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 90,
+      "pulse_proxy": 0.019287242294453,
+      "caption": "An electro song that consists of a punchy \"4 on the floor\" kick pattern, shimmering hi hats, synth bass and echoing synth lead melody. It sounds energetic, weird and like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 95,
+      "pulse_proxy": 0.01968887946980299,
+      "caption": "An electro song that consists of a punchy kick, shimmering hi hats, buzzy synth bass and synth lead melody. It sounds energetic, weird and like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 100,
+      "pulse_proxy": 0.014498336460659612,
+      "caption": "A punchy kick and snare hits, followed by shimmering hi hats and buzzy synth bass. It sounds energetic and weird."
+    },
+    {
+      "song": 23,
+      "start_s": 105,
+      "pulse_proxy": 0.01142592219391126,
+      "caption": "A R&B song that consists of flat male vocals, alongside filtered background female vocals, singing over punchy kick and snare hits, shimmering hi hats, distorted bass and synth lead melody. It sounds energetic, exciting and addictive - like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 110,
+      "pulse_proxy": 0.022807198718892235,
+      "caption": "This is a Romanian pop music piece. There is a male vocalist singing with autotune. The melody is being played by a synth sound. There is a bass guitar playing a simple bass line while the rhythmic background consists of a slow tempo electronic drum beat. The atmosphere is sentimental."
+    },
+    {
+      "song": 23,
+      "start_s": 115,
+      "pulse_proxy": 0.022509013728546332,
+      "caption": "This music is an electronic instrumental. The tempo is medium with a strong bass line, keyboard accompaniment and rhythmic acoustic guitar accompaniment. The music is incessant, trippy, hypnotic, psychedelic and trance like. This music is a Techno Pop/EDM."
+    },
+    {
+      "song": 23,
+      "start_s": 120,
+      "pulse_proxy": 0.02099518981637215,
+      "caption": "A R&B song that consists of flat male vocals, alongside filtered background female vocals, singing over punchy kick and snare hits, shimmering cymbals, synth lead melody and groovy bass."
+    },
+    {
+      "song": 23,
+      "start_s": 125,
+      "pulse_proxy": 0.024782278356683625,
+      "caption": "A R&B song that consists of a flat male vocal singing over punchy kick and snare hits, shimmering hi hats, synth lead melody and groovy synth bass. It sounds energetic, fun and addictive - like something you would hear in clubs during the 80s."
+    },
+    {
+      "song": 23,
+      "start_s": 130,
+      "pulse_proxy": 0.010553535261698246,
+      "caption": "A pop song that consists of a passionate male vocal, alongside wide harmonizing background vocals, singing over punchy kick and snare hits, shimmering cymbals, distorted bass and mellow synth lead melody."
+    },
+    {
+      "song": 23,
+      "start_s": 135,
+      "pulse_proxy": 0.013499556619966649,
+      "caption": "This is a pop music piece. There is a male vocalist singing melodically in the lead. The tune is being played by the electric guitar while the bass guitar is playing in the background. There is a slow tempo acoustic drum beat in the rhythmic background. The atmosphere is cheerful."
+    },
+    {
+      "song": 23,
+      "start_s": 140,
+      "pulse_proxy": 0.020545381655974373,
+      "caption": "A R&B song that consists of a passionate female vocal, alongside harmonizing background vocals, singing over shimmering cymbals, punchy kick and snare hits, groovy bass and soft kick hits."
+    },
+    {
+      "song": 23,
+      "start_s": 145,
+      "pulse_proxy": 0.0135206785781547,
+      "caption": "A live performance of a pop song that consists of an arpeggiated electric guitar melody, punchy kick and snare hits, shimmering hi hats and synth lead melody. It sounds emotional, energetic and the recording is noisy and in mono."
+    },
+    {
+      "song": 23,
+      "start_s": 150,
+      "pulse_proxy": 0.014924893607458632,
+      "caption": "A cover of a pop song and it consists of an arpeggiated synth melody, followed by synth pad chords and mellow strings. It sounds passionate, emotional and the recording is noisy and in mono."
+    },
+    {
+      "song": 23,
+      "start_s": 155,
+      "pulse_proxy": 0.01150854210001217,
+      "caption": "A R&B song that consists of a passionate female vocal singing over shimmering hi hats, mellow piano melody, sustained strings melody and some claps. It sounds soft, mellow and passionate."
+    },
+    {
+      "song": 23,
+      "start_s": 160,
+      "pulse_proxy": 0.00998787838338112,
+      "caption": "A pop song that consists of a passionate male vocal, alongside harmonizing background female vocals, singing over some claps, shimmering cymbals and mellow piano melody. It sounds soft, mellow and passionate."
+    },
+    {
+      "song": 23,
+      "start_s": 165,
+      "pulse_proxy": 0.009589820338100756,
+      "caption": "A R&B song that consists of a flat male vocal singing over synth pad chords, mellow piano melody, shimmering cymbals and soft kick hits. It sounds soft, mellow and passionate - like something you would hear in clubs during the 80s."
+    },
+    {
+      "song": 23,
+      "start_s": 170,
+      "pulse_proxy": 0.017336515646281667,
+      "caption": "A cover of a pop song and it consists of an echoing female vocal singing over electric guitar arpeggiated melody, shimmering bells melody and mellow bass. There are some crowd cheering noises in the background. It sounds soft, mellow and passionate."
+    },
+    {
+      "song": 23,
+      "start_s": 175,
+      "pulse_proxy": 0.024391063267940154,
+      "caption": "A flat male vocal talking over electric guitar melody, synth pad chords and sustained strings. It sounds mellow, soft, emotional and the recording is noisy and in mono."
+    },
+    {
+      "song": 23,
+      "start_s": 180,
+      "pulse_proxy": 0.010595185100187119,
+      "caption": "An electro song that consists of a flat male vocal singing over punchy kick and snare hits, shimmering hi hats, synth lead melody and groovy bass. It sounds happy, joyful and fun."
+    },
+    {
+      "song": 23,
+      "start_s": 185,
+      "pulse_proxy": 0.009559917960835261,
+      "caption": "An electro song that consists of a wide echoing synth, punchy kick and snare hits, shimmering hi hats, followed by synth lead melody and groovy bass. It sounds energetic, weird and like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 190,
+      "pulse_proxy": 0.013549136534221552,
+      "caption": "A wide filtered, reverberant laser synth, punchy kick layered with shimmering hi hats and synth lead melody. It sounds addictive, weird and like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 195,
+      "pulse_proxy": 0.014369664272732638,
+      "caption": "An electro song that consists of a punchy kick, shimmering hi hats, reversed crash cymbals, followed by synth lead melody and groovy synth bass. It sounds energetic and exciting."
+    },
+    {
+      "song": 23,
+      "start_s": 200,
+      "pulse_proxy": 0.009374482492294452,
+      "caption": "A techno song that consists of a punchy \"4 on the floor\" kick pattern, shimmering hi hats, synth lead melody and groovy synth bass. It sounds energetic and like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 205,
+      "pulse_proxy": 0.02715059942483791,
+      "caption": "A wide filtered, reverberant flat male vocal singing over punchy kick and snare hits, shimmering hi hats, synth pad and groovy synth bass. It sounds energetic, weird and like something you would hear in clubs."
+    },
+    {
+      "song": 23,
+      "start_s": 210,
+      "pulse_proxy": 0.01311534424960617,
+      "caption": "This is a pop music piece. There is a male vocalist singing melodically in the lead. The melody is being played by the synth sound. There is a bass guitar playing a simple bass line while the rhythmic background consists of a slow tempo electronic drum beat. The atmosphere is sentimental."
+    },
+    {
+      "song": 23,
+      "start_s": 215,
+      "pulse_proxy": 0.027918185499720923,
+      "caption": "This is a Romanian pop music piece. There is a male vocalist singing with autotune. The melody is being played by a synth sound. There is a bass guitar playing a simple bass line while the rhythmic background consists of a slow tempo electronic drum beat. The atmosphere is sentimental."
+    },
+    {
+      "song": 23,
+      "start_s": 220,
+      "pulse_proxy": 0.018511271809488885,
+      "caption": "This music is an electronic instrumental. The tempo is medium with a strong bass line, keyboard accompaniment and rhythmic acoustic guitar strumming. The music is intense, sinister, scary, anticipatory, futuristic, spotty and unnerving. This music is Synth Pop/ Techno Pop."
+    },
+    {
+      "song": 23,
+      "start_s": 225,
+      "pulse_proxy": 0.02793434222604783,
+      "caption": "A pop song that consists of a passionate male vocal, alongside harmonizing background vocals, singing over claps, shimmering cymbals, groovy bass and soft kick hits. It sounds energetic and addictive - like something you would hear in clubs during the 80s."
+    },
+    {
+      "song": 23,
+      "start_s": 230,
+      "pulse_proxy": 0.016324874270370715,
+      "caption": "This is a pop music piece. There is a male vocalist singing melodically in the lead. The melody is being played by the synth sound while the bass guitar is playing in the background. There is a slow tempo electronic drum beat. The atmosphere is sentimental."
+    },
+    {
+      "song": 23,
+      "start_s": 235,
+      "pulse_proxy": 0.033461099256278576,
+      "caption": "This is a pop music piece. There is a male vocalist singing melodically in the lead. The melody is being played by an electric guitar and the keyboard while the bass guitar is playing in the background. The rhythm is provided by a slow tempo electronic drum beat. The atmosphere is sentimental."
+    },
+    {
+      "song": 23,
+      "start_s": 240,
+      "pulse_proxy": 0.011861615228960802,
+      "caption": "This is a pop music piece. There is a male vocalist singing melodically in the lead. The tune is being played by the electric guitar while the bass guitar is playing in the background. There is a slow tempo electronic drum beat. The atmosphere is sentimental."
+    },
+    {
+      "song": 23,
+      "start_s": 245,
+      "pulse_proxy": 0.014435493659983966,
+      "caption": "This music is an electronic instrumental. The tempo is medium with a strong bass line, keyboard accompaniment and rhythmic acoustic guitar accompaniment. The music is muffled, but the audio quality is inferior and it is incoherent. This music is a Pop/EDM."
+    },
+    {
+      "song": 23,
+      "start_s": 250,
+      "pulse_proxy": 0.020576841213484937,
+      "caption": "A R&B song that consists of a passionate male vocal, alongside wide harmonizing background female vocals, singing over shimmering cymbals, punchy kick and snare hits, groovy bass and synth lead melody. It sounds emotional, passionate and energetic."
+    },
+    {
+      "song": 24,
+      "start_s": 15,
+      "pulse_proxy": 0.047845759639457135,
+      "caption": "An electro song that consists of a muffled male vocal singing over punchy kick and snare hits, shimmering hi hats, wide mellow synth lead melody and simple bass. It sounds groovy and the recording is noisy and in mono."
+    },
+    {
+      "song": 24,
+      "start_s": 20,
+      "pulse_proxy": 0.022929934640949813,
+      "caption": "An ambient song that consists of a filter modulated synth bass, after which there is a punchy \"4 on the floor\" kick pattern. It sounds groovy and the recording is noisy and in mono."
+    },
+    {
+      "song": 24,
+      "start_s": 25,
+      "pulse_proxy": 0.020861108242145328,
+      "caption": "An ambient song that consists of flat male vocal talking, after which there is a punchy \"4 on the floor\" kick pattern. It sounds groovy and the recording is noisy."
+    },
+    {
+      "song": 24,
+      "start_s": 30,
+      "pulse_proxy": 0.027829366596144996,
+      "caption": "An ambient song that consists of a mellow synth pad chord played. It sounds relaxing, calming and the recording is noisy."
+    },
+    {
+      "song": 24,
+      "start_s": 35,
+      "pulse_proxy": 0.011521046743657769,
+      "caption": "An ambient song that consists of a filter modulated synth bass. It sounds groovy and the recording is noisy and in mono."
+    },
+    {
+      "song": 24,
+      "start_s": 40,
+      "pulse_proxy": 0.023748650586806686,
+      "caption": "An ambient song that consists of a synth pad chord played. It sounds groovy, cool and the recording is noisy and in mono."
+    },
+    {
+      "song": 24,
+      "start_s": 45,
+      "pulse_proxy": 0.02088791107802932,
+      "caption": "A techno song that consists of soft, mellow synth pad chord, shimmering hi hats, \"4 on the floor\" kick pattern and groovy bass. It sounds calming, relaxing and hypnotic."
+    },
+    {
+      "song": 24,
+      "start_s": 50,
+      "pulse_proxy": 0.04210134872818915,
+      "caption": "An ambient song that consists of a passionate female vocal singing over mellow piano melody, shimmering hi hats, \"4 on the floor\" kick pattern and groovy bass. It sounds relaxing, calming and hypnotic."
+    },
+    {
+      "song": 24,
+      "start_s": 55,
+      "pulse_proxy": 0.0128467408449336,
+      "caption": "An ambient song that consists of a mellow synth pad, soft kick hits, echoing bells, shimmering hi hats and punchy \"4 on the floor\" kick pattern. It sounds relaxing, calming and easygoing."
+    },
+    {
+      "song": 24,
+      "start_s": 60,
+      "pulse_proxy": 0.07069054767658862,
+      "caption": "An ambient song that consists of a flat female vocal singing over mellow piano melody, shimmering hi hats, \"4 on the floor\" kick pattern and groovy bass. It sounds calming, relaxing and hypnotic."
+    },
+    {
+      "song": 24,
+      "start_s": 65,
+      "pulse_proxy": 0.019391419859130357,
+      "caption": "An ambient song that consists of a mellow synth pad, soft kick hits, echoing bells, shimmering hi hats and groovy bass. It sounds relaxing, calming and easygoing."
+    },
+    {
+      "song": 24,
+      "start_s": 70,
+      "pulse_proxy": 0.01782525518224376,
+      "caption": "The song is an instrumental. The song is medium tempo with a groovy bass line, steady drumming rhythm, keyboard accompaniment and various percussion hits. The song is a techno dance tune. The audio quality is poor."
+    },
+    {
+      "song": 24,
+      "start_s": 75,
+      "pulse_proxy": 0.02814334205569626,
+      "caption": "An ambient song that consists of a mellow synth pad chord, after which there is a punchy kick and snare hits. It sounds groovy and the recording is noisy."
+    },
+    {
+      "song": 24,
+      "start_s": 80,
+      "pulse_proxy": 0.034630301606818584,
+      "caption": "A commercial song that consists of a mellow synth pad chord, after which there is a punchy kick and snare hits. It sounds groovy and the recording is noisy."
+    },
+    {
+      "song": 24,
+      "start_s": 85,
+      "pulse_proxy": 0.030910445844736834,
+      "caption": "A glockenspiel. It sounds weird and the recording is noisy and in mono."
+    },
+    {
+      "song": 24,
+      "start_s": 90,
+      "pulse_proxy": 0.022834480548743565,
+      "caption": "A techno song that consists of a soft, mellow synth pad, punchy kick and shimmering hi hats. It sounds relaxing, calming and easygoing."
+    },
+    {
+      "song": 24,
+      "start_s": 95,
+      "pulse_proxy": 0.03327757468230858,
+      "caption": "A pop song that consists of a passionate female vocal, alongside harmonizing background female vocals, singing over groovy bass, shimmering hi hats, \"4 on the floor\" kick pattern and mellow keys melody. It sounds relaxing, calming and easygoing."
+    },
+    {
+      "song": 24,
+      "start_s": 100,
+      "pulse_proxy": 0.031324139136466714,
+      "caption": "A techno song that consists of a mellow synth pad, followed by soft kick and shimmering hi hats. It sounds calming and relaxing."
+    },
+    {
+      "song": 24,
+      "start_s": 105,
+      "pulse_proxy": 0.023254259034819702,
+      "caption": "The song is an instrumental. The tempo is medium with a keyboard accompaniment and no other instrumentation. The song is emotional and passionate. The song is a techno dance rhythm."
+    },
+    {
+      "song": 24,
+      "start_s": 110,
+      "pulse_proxy": 0.016593767829515032,
+      "caption": "A pop song that consists of a passionate female vocal, alongside harmonizing background female vocals, singing over mellow piano chords, shimmering hi hats, \"4 on the floor\" kick pattern and groovy bass. It sounds soft, mellow and passionate."
+    },
+    {
+      "song": 24,
+      "start_s": 115,
+      "pulse_proxy": 0.01640584897213612,
+      "caption": "A R&B song that consists of a passionate female vocal singing over mellow piano melody, shimmering hi hats, punchy kick and groovy bass. It sounds soft, mellow and relaxing."
+    },
+    {
+      "song": 24,
+      "start_s": 120,
+      "pulse_proxy": 0.01008263798216872,
+      "caption": "A pop song that consists of a passionate female vocal singing over mellow piano melody and shimmering bells. It sounds emotional, mellow and soft."
+    },
+    {
+      "song": 24,
+      "start_s": 125,
+      "pulse_proxy": 0.022642267514166037,
+      "caption": "A pop song that consists of a flat male vocal singing over mellow synth pad chords. It sounds relaxing, calming and easygoing."
+    },
+    {
+      "song": 24,
+      "start_s": 130,
+      "pulse_proxy": 0.019237258330842184,
+      "caption": "A cover of a pop song and it consists of a flat male vocal singing over mellow piano melody and shimmering bells. It sounds calming, relaxing and easygoing."
+    },
+    {
+      "song": 24,
+      "start_s": 135,
+      "pulse_proxy": 0.04880663789254846,
+      "caption": "A filter modulated synth bass. It sounds relaxing, calming and like something you would hear in games."
+    },
+    {
+      "song": 24,
+      "start_s": 140,
+      "pulse_proxy": 0.019255746665501415,
+      "caption": "A mellow synth pad playing. It sounds weird and like a tutorial."
+    },
+    {
+      "song": 24,
+      "start_s": 145,
+      "pulse_proxy": 0.039631676671175335,
+      "caption": "A mellow synth pad playing. It sounds relaxing, calming and the recording is noisy."
+    },
+    {
+      "song": 24,
+      "start_s": 150,
+      "pulse_proxy": 0.021700474090297676,
+      "caption": "A mellow synth pad playing. It sounds like a tutorial and the recording is noisy and in mono."
+    },
+    {
+      "song": 24,
+      "start_s": 155,
+      "pulse_proxy": 0.01926689948953703,
+      "caption": "The song is an instrumental. The song is medium tempo with a keyboard accompaniment and steady drumming rhythm. The song is emotional and passionate. The audio quality is poor."
+    },
+    {
+      "song": 24,
+      "start_s": 160,
+      "pulse_proxy": 0.012925387975229843,
+      "caption": "A mellow synth pad playing. It sounds like a tutorial and the recording is noisy and in mono."
+    },
+    {
+      "song": 24,
+      "start_s": 165,
+      "pulse_proxy": 0.020584562858022792,
+      "caption": "A mellow synth pad playing. It sounds like a tutorial and the recording is noisy and in mono."
+    },
+    {
+      "song": 24,
+      "start_s": 170,
+      "pulse_proxy": 0.01840029257744685,
+      "caption": "A reverberant mellow electric guitar melody. It sounds groovy, cool and the recording is noisy and in mono."
+    },
+    {
+      "song": 24,
+      "start_s": 175,
+      "pulse_proxy": 0.025682474825722904,
+      "caption": "A mellow synth pad playing. It sounds weird and like a tutorial."
+    },
+    {
+      "song": 24,
+      "start_s": 180,
+      "pulse_proxy": 0.05674160439281484,
+      "caption": "A reverberant mellow piano melody. It sounds calming, relaxing and the recording is noisy and in mono."
+    },
+    {
+      "song": 24,
+      "start_s": 185,
+      "pulse_proxy": 0.019367406222982143,
+      "caption": "A techno song that consists of a soft female vocal singing over mellow piano melody, shimmering hi hats, \"4 on the floor\" kick pattern and groovy bass. It sounds relaxing, calming and easygoing."
+    },
+    {
+      "song": 24,
+      "start_s": 190,
+      "pulse_proxy": 0.019322510234540395,
+      "caption": "An ambient song that consists of a mellow synth pad, soft kick hits, shimmering hi hats and groovy bass. It sounds relaxing, calming and easygoing."
+    },
+    {
+      "song": 24,
+      "start_s": 195,
+      "pulse_proxy": 0.024694102317697586,
+      "caption": "A mellow synth pad playing, after which there is a flat male vocal talking. It sounds like a tutorial and the recording is noisy."
+    },
+    {
+      "song": 24,
+      "start_s": 200,
+      "pulse_proxy": 0.02259253984537484,
+      "caption": "A techno song that consists of a soft female vocal singing over mellow synth pad, shimmering hi hats, \"4 on the floor\" kick pattern and groovy bass. It sounds relaxing, calming and easygoing."
+    },
+    {
+      "song": 24,
+      "start_s": 205,
+      "pulse_proxy": 0.021093893745124808,
+      "caption": "A pop song that consists of a flat male vocal singing over mellow piano melody, groovy bass, shimmering hi hats, punchy kick and snare hits. It sounds soft, mellow and relaxing."
+    },
+    {
+      "song": 24,
+      "start_s": 210,
+      "pulse_proxy": 0.021924621842308728,
+      "caption": "This is an electronic music piece. There is a synth playing a mellow tune. A synth pad is playing the main tune. The atmosphere is calming and relaxing. This piece could be used in the soundtrack of a sci-fi video game. It could also be playing in the background at a nightclub."
+    },
+    {
+      "song": 24,
+      "start_s": 215,
+      "pulse_proxy": 0.027104721383696035,
+      "caption": "A theremin solo melody. It sounds mellow, soft, relaxing and hypnotic. The recording is a bit noisy."
+    },
+    {
+      "song": 24,
+      "start_s": 220,
+      "pulse_proxy": 0.01406627871237719,
+      "caption": "A synth pad playing over mellow piano chords. It sounds soft, mellow, relaxing and like something you would hear in clubs. The recording is a bit noisy."
+    },
+    {
+      "song": 24,
+      "start_s": 225,
+      "pulse_proxy": 0.012914425103184435,
+      "caption": "A synth pad, followed by mellow keys melody. It sounds relaxing, calming and like something you would hear in a spa."
+    },
+    {
+      "song": 24,
+      "start_s": 230,
+      "pulse_proxy": 0.02875959525585292,
+      "caption": "This is an electronic music piece. There is a synth playing a mellow tune. An e-guitar is playing the main melody. There is a synth bass playing a simple bass line in the background. The rhythmic background consists of a slow tempo electronic drum beat."
+    },
+    {
+      "song": 24,
+      "start_s": 235,
+      "pulse_proxy": 0.029861916364143867,
+      "caption": "A mellow synth pad playing. It sounds relaxing, calming and the recording is noisy and in mono."
+    },
+    {
+      "song": 24,
+      "start_s": 240,
+      "pulse_proxy": 0.017072207695479794,
+      "caption": "An ambient song that consists of a mellow synth pad chord, after which there is a burst of electric guitar melody. It sounds relaxing, calming and easygoing."
+    },
+    {
+      "song": 24,
+      "start_s": 245,
+      "pulse_proxy": 0.01667016789807502,
+      "caption": "An ambient song that consists of a mellow synth pad chord, wide plucked strings melody and wooden percussion. It sounds happy, joyful and fun. The recording is noisy and in mono."
+    },
+    {
+      "song": 24,
+      "start_s": 250,
+      "pulse_proxy": 0.025695796962617493,
+      "caption": "A theremin melody. It sounds weird and like a tutorial. The recording is noisy and in mono."
+    },
+    {
+      "song": 25,
+      "start_s": 15,
+      "pulse_proxy": 0.059204632158549146,
+      "caption": "A country song that consists of a flat male vocal singing over punchy kick and snare hits, shimmering hi hats, acoustic rhythm guitar chords and groovy bass. It sounds energetic and the recording is noisy and in mono."
+    },
+    {
+      "song": 25,
+      "start_s": 20,
+      "pulse_proxy": 0.05955544503555049,
+      "caption": "This audio contains acoustic drums playing with a crash cymbal. A male voice is singing in a higher key. This is an amateur recording. This song may be playing live at a festival."
+    },
+    {
+      "song": 25,
+      "start_s": 25,
+      "pulse_proxy": 0.05024070059248035,
+      "caption": "This song features a synth playing the main melody. This is accompanied by percussion playing a simple beat. The hi-hat is played in eighth notes. The bass plays the root notes of the chords. There are no other instruments in this song. There are no voices in this song."
+    },
+    {
+      "song": 25,
+      "start_s": 30,
+      "pulse_proxy": 0.043435183163426525,
+      "caption": "This song features the main melody played on a synth. This is accompanied by percussion playing a simple beat. The hi-hat is played at every count. There are no other instruments in this song. There are no voices in this song. This song can be played in a club."
+    },
+    {
+      "song": 25,
+      "start_s": 35,
+      "pulse_proxy": 0.034495904153379185,
+      "caption": "This song features a male voice singing the main melody. This is accompanied by percussion playing a simple beat. The hi-hat is played in eighth notes. The bass plays the root notes of the chords. A synth plays a repetitive melody in the background. There are no voices in this song."
+    },
+    {
+      "song": 25,
+      "start_s": 40,
+      "pulse_proxy": 0.03593262937743304,
+      "caption": "This song features a synth playing the main melody. This is accompanied by percussion playing a simple beat. The hi-hat is played in eighth notes. The bass plays the root notes of the chords. There are no other instruments in this song. There are no voices in this song."
+    },
+    {
+      "song": 25,
+      "start_s": 45,
+      "pulse_proxy": 0.035280944346826465,
+      "caption": "This song features the main melody played on a synth. This is accompanied by percussion playing a simple beat. The hi-hat is played at every count. There are no other instruments in this song. There are no voices in this song. This song can be played in a club."
+    },
+    {
+      "song": 25,
+      "start_s": 50,
+      "pulse_proxy": 0.018308437425154485,
+      "caption": "This song features a synth lead playing the main melody. This is accompanied by percussion playing a simple beat. The hi-hat is played in eighth times. There are no other instruments in this song. There are no voices in this song. This song can be played in a club."
+    },
+    {
+      "song": 25,
+      "start_s": 55,
+      "pulse_proxy": 0.012870164727272782,
+      "caption": "The song is an instrumental. The tempo is medium with a groovy bass line, steady drumming rhythm, keyboard accompaniment and various percussion hits. The song is youthful and energetic. The song is a techno dance rhythm."
+    },
+    {
+      "song": 25,
+      "start_s": 60,
+      "pulse_proxy": 0.007987895873123688,
+      "caption": "This song features a synth playing the main melody. There are no other instruments in this song. There is no voice in this song. This song can be played in a club."
+    },
+    {
+      "song": 25,
+      "start_s": 65,
+      "pulse_proxy": 0.006291308967523237,
+      "caption": "The song is an instrumental. The tempo is medium with a groovy bass line, steady drumming rhythm, keyboard accompaniment and various percussion hits. The song is groovy and energetic. The song is a techno dance rhythm."
+    },
+    {
+      "song": 25,
+      "start_s": 70,
+      "pulse_proxy": 0.013649701887871358,
+      "caption": "This song contains a digital drums playing with a kick on every beat. A sub-bass is playing a short rhythmic melody. A synth pad is playing a short melody with a lot of reverb. Then the song breaks into the next part and a male voice starts singing."
+    },
+    {
+      "song": 25,
+      "start_s": 75,
+      "pulse_proxy": 0.010639936572943197,
+      "caption": "This song contains a digital drums playing a groove on the ride cymbal. A synth pad is playing a melody along with a male voice sample. In the background you can hear a synth pad playing a melody in the lower register. A male voice is singing in a higher key."
+    },
+    {
+      "song": 25,
+      "start_s": 80,
+      "pulse_proxy": 0.01191860797257138,
+      "caption": "A song that consists of a flat male vocal talking, after which there is a groovy bass guitar. The recording is noisy and in mono."
+    },
+    {
+      "song": 25,
+      "start_s": 85,
+      "pulse_proxy": 0.009310156077748794,
+      "caption": "This song contains a acoustic drums playing with a kick on every beat. An e-bass is playing a short repeating melody on the backbeat. A e-guitar is playing the same melody in the lower register. A male voice is singing in a higher key with delay on his voice."
+    },
+    {
+      "song": 25,
+      "start_s": 90,
+      "pulse_proxy": 0.013448143889583186,
+      "caption": "The song is an instrumental. The tempo is medium with a groovy bass line, steady drumming rhythm, keyboard accompaniment and various percussion hits. The song is youthful and energetic. The audio quality is poor."
+    },
+    {
+      "song": 25,
+      "start_s": 95,
+      "pulse_proxy": 0.008992107035680196,
+      "caption": "An ambient song that consists of a wooden percussion, after which there is a high pitched female vocal talking. The recording is noisy and in mono."
+    },
+    {
+      "song": 25,
+      "start_s": 100,
+      "pulse_proxy": 0.00645080868150323,
+      "caption": "The song is an instrumental. The tempo is medium with a groovy drumming rhythm, keyboard accompaniment and various percussion hits. The song is youthful and energetic. The song is a techno dance rhythm."
+    },
+    {
+      "song": 25,
+      "start_s": 105,
+      "pulse_proxy": 0.018101221054502,
+      "caption": "The song is an instrumental. The tempo is medium with a groovy bass line, steady drumming rhythm, keyboard accompaniment and various percussion hits. The song is groovy and energetic. The song is a techno dance rhythm."
+    },
+    {
+      "song": 25,
+      "start_s": 110,
+      "pulse_proxy": 0.019161118151722663,
+      "caption": "A groovy synth pad, after which there is a high pitched female vocal talking. It sounds groovy and the recording is noisy and in mono."
+    },
+    {
+      "song": 25,
+      "start_s": 115,
+      "pulse_proxy": 0.02185983943521332,
+      "caption": "A groovy synth pad, punchy kick and snare hits, shimmering hi hats, after which there is a short snippet of flat male vocals. It sounds groovy and energetic."
+    },
+    {
+      "song": 25,
+      "start_s": 120,
+      "pulse_proxy": 0.028830849351653007,
+      "caption": "A groovy synth pad, after which there is a flat male vocal talking. The recording is noisy and in mono."
+    },
+    {
+      "song": 25,
+      "start_s": 125,
+      "pulse_proxy": 0.020558397113154263,
+      "caption": "This is a Hip-Hop music piece. There is a male vocalist singing melodically in the lead. The tune is being played by the keyboard while the bass guitar is playing in the background. The rhythm is provided by a slow tempo acoustic drum beat. The atmosphere is chill."
+    },
+    {
+      "song": 25,
+      "start_s": 130,
+      "pulse_proxy": 0.02716893082217099,
+      "caption": "This clip features a male voice singing the main melody. This is accompanied by percussion playing a beat. The kick is played on every count. The hi-hat is played on the fourth count of each bar. The bass plays the root notes of the chords. A synth plays a melody in the background."
+    },
+    {
+      "song": 25,
+      "start_s": 135,
+      "pulse_proxy": 0.024352087246506247,
+      "caption": "This is a hip-hop music piece. There is a male vocalist talking in the lead. The tune is being played by the keyboard while the bass guitar is playing in the background. The rhythmic background is provided by a basic acoustic drum beat. The atmosphere is chill and trippy."
+    },
+    {
+      "song": 25,
+      "start_s": 140,
+      "pulse_proxy": 0.019400226876166236,
+      "caption": "This song features a male voice singing the main melody. This is accompanied by percussion playing a simple beat. The bass plays the root notes of the chords. A synth plays a melody in the background. There are no other instruments in this song. There are no voices in this song."
+    },
+    {
+      "song": 25,
+      "start_s": 145,
+      "pulse_proxy": 0.02820047035165962,
+      "caption": "This song features a male voice singing the main melody. This is accompanied by percussion playing a beat. The kick is played on every count. A synth plays a repetitive melody in the background. There are no other instruments in this song. There is no voice in this song."
+    },
+    {
+      "song": 25,
+      "start_s": 150,
+      "pulse_proxy": 0.022431554605825993,
+      "caption": "This song contains a acoustic drum playing a groove along with an e-bass. A e-guitar is playing a short repeating melody. A male voice is singing in the midrange while a male voice is singing in the midrange. In the background you can hear a synth pad playing a melody."
+    },
+    {
+      "song": 25,
+      "start_s": 155,
+      "pulse_proxy": 0.02809242909065607,
+      "caption": "This song contains a acoustic drum playing a groove along with a e-bass. A e-guitar is playing a short repeating melody. A e-guitar is playing the same melody in the midrange. A male voice is singing in a higher register."
+    },
+    {
+      "song": 25,
+      "start_s": 160,
+      "pulse_proxy": 0.02630877739391598,
+      "caption": "This song contains a acoustic drums playing a groove on the drums. A e-bass is playing a short repeating melody. A e-guitar is playing the same melody with a male voice chanting in the lower register. In the background you can hear birds chirping."
+    },
+    {
+      "song": 25,
+      "start_s": 165,
+      "pulse_proxy": 0.01274189216076297,
+      "caption": "The song is an instrumental. The tempo is medium with a groovy bass line, steady drumming rhythm, keyboard accompaniment and various percussion hits. The song is youthful and energetic. The audio quality is poor."
+    },
+    {
+      "song": 25,
+      "start_s": 170,
+      "pulse_proxy": 0.007464635235672994,
+      "caption": "An ambient song that consists of a groovy \"4 on the floor\" kick pattern, after which there is a short male vocal talking. The recording is noisy and in mono."
+    },
+    {
+      "song": 25,
+      "start_s": 175,
+      "pulse_proxy": 0.010580071711932112,
+      "caption": "An ambient song that consists of a short snippet of flat male vocals, after which there is a punchy kick and snare hits. The recording is noisy and in mono."
+    },
+    {
+      "song": 25,
+      "start_s": 180,
+      "pulse_proxy": 0.007227868402082418,
+      "caption": "This song features a synth playing the main melody. This is accompanied by programmed percussion playing a trap beat. The kick is played on every count of each bar. There are no other instruments in this song. There are no voices in this song. This song can be played in a club."
+    },
+    {
+      "song": 25,
+      "start_s": 185,
+      "pulse_proxy": 0.0100218744433109,
+      "caption": "An electro song that consists of a \"4 on the floor\" kick pattern, after which there is a synth lead sound. It sounds groovy and the recording is noisy."
+    },
+    {
+      "song": 25,
+      "start_s": 190,
+      "pulse_proxy": 0.021159543714260994,
+      "caption": "A synth pad played, after which he starts playing. The recording is noisy and in mono."
+    },
+    {
+      "song": 25,
+      "start_s": 195,
+      "pulse_proxy": 0.025142087734607684,
+      "caption": "A synth pad played, after which there is a flat male vocal. The recording is noisy and in mono."
+    },
+    {
+      "song": 25,
+      "start_s": 200,
+      "pulse_proxy": 0.008719822021605416,
+      "caption": "A short snippet of flat male vocals, followed by steel guitar melodies. It sounds happy and joyful. The recording is noisy and in mono."
+    },
+    {
+      "song": 25,
+      "start_s": 205,
+      "pulse_proxy": 0.015265861258561258,
+      "caption": "A children's song that consists of a flat male vocal talking, after which there is a synth lead melody playing. It sounds happy, joyful and fun. The recording is noisy and in mono."
+    },
+    {
+      "song": 25,
+      "start_s": 210,
+      "pulse_proxy": 0.009930100957772251,
+      "caption": "A commercial song that consists of a flat male vocal, after which there is a synth lead melody played. The recording is noisy, in mono and it sounds happy and joyful."
+    },
+    {
+      "song": 25,
+      "start_s": 215,
+      "pulse_proxy": 0.012374475138501876,
+      "caption": "This music is instrumental. The tempo is fast with an enthusiastic acoustic guitar harmony. The tempo is fast with a vigorous drumming rhythm, percussive bass line, keyboard accompaniment and various percussion hits. The song is energetic, spirited, enthusiastic, happy and cheerful."
+    },
+    {
+      "song": 25,
+      "start_s": 220,
+      "pulse_proxy": 0.03260532535661183,
+      "caption": "This song features a synth playing the main melody. This is accompanied by percussion playing a simple beat. The hi-hat is played in eighth notes. The bass plays the root notes of the chords. There are no other instruments in this song. There are no voices in this song."
+    },
+    {
+      "song": 25,
+      "start_s": 225,
+      "pulse_proxy": 0.026246585232398693,
+      "caption": "This song features the main melody played on a synth. This is accompanied by percussion playing a simple beat. The hi-hat is played in eighth notes. The bass plays the root notes of the chords. There are no voices in this song. This song can be played in a club."
+    },
+    {
+      "song": 25,
+      "start_s": 230,
+      "pulse_proxy": 0.031247884973878006,
+      "caption": "This song features the main melody played on a synth. This is accompanied by percussion playing a simple beat. The hi-hat is played in eighth notes. There are no other instruments in this song. There are no voices in this song. This song can be played in a club."
+    },
+    {
+      "song": 25,
+      "start_s": 235,
+      "pulse_proxy": 0.03416942118852463,
+      "caption": "This song features a synth playing the main melody. This is accompanied by percussion playing a simple beat. The hi-hat is played in eighth notes. The bass plays the root notes of the chords. There are no voices in this song. This song can be played in a club."
+    },
+    {
+      "song": 25,
+      "start_s": 240,
+      "pulse_proxy": 0.016146257784910335,
+      "caption": "This afrobeat song features a male voice singing the main melody. This is accompanied by percussion playing a trap beat. The kick is played on every count of each bar. There are no other instruments in this song. There are no voices in this song. This song can be played in a club."
+    },
+    {
+      "song": 25,
+      "start_s": 245,
+      "pulse_proxy": 0.01812146167275166,
+      "caption": "This music is instrumental. The tempo is fast with a groovy bass line, keyboard accompaniment and various percussion hits. The music is upbeat, catchy, energetic,engaging, happy and fun. This music is a Reggae song."
+    },
+    {
+      "song": 25,
+      "start_s": 250,
+      "pulse_proxy": 0.01742806876486294,
+      "caption": "This music is instrumental. The tempo is medium with a groovy bass line, keyboard accompaniment and steady drumming with various percussion hits. The music is upbeat, catchy, emotional, energetic and pulsating."
+    },
+    {
+      "song": 26,
+      "start_s": 15,
+      "pulse_proxy": 0.015439623308336627,
+      "caption": "A cover of a rock song and it consists of an arpeggiated electric guitar melody playing over it. The recording is noisy and in mono."
+    },
+    {
+      "song": 26,
+      "start_s": 20,
+      "pulse_proxy": 0.02196212496312095,
+      "caption": "A breathy flute melody playing over acoustic rhythm guitar. It sounds happy, fun and joyful. The recording is noisy and in mono."
+    },
+    {
+      "song": 26,
+      "start_s": 25,
+      "pulse_proxy": 0.021729733829638314,
+      "caption": "This music is instrumental. The tempo is fast with a vivacious acoustic guitar riff. The music is upbeat, catchy, happy, fun, euphonious and pleasant. This music is a Folk song instrumental."
+    },
+    {
+      "song": 26,
+      "start_s": 30,
+      "pulse_proxy": 0.10494922891410187,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth pads are played in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 35,
+      "pulse_proxy": 0.11024942029074918,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth chords are played in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 40,
+      "pulse_proxy": 0.08683838845790862,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth sounds are played in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 45,
+      "pulse_proxy": 0.10486318537500419,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth chords are played in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 50,
+      "pulse_proxy": 0.09990492132684908,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth sounds are played in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 55,
+      "pulse_proxy": 0.10912485898065008,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth chords are played in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 60,
+      "pulse_proxy": 0.058569300566747945,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth chords are played in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 65,
+      "pulse_proxy": 0.10822817101589458,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every count. The bass plays the root notes of the chords. A synth plays a melody in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 70,
+      "pulse_proxy": 0.05248520009709859,
+      "caption": "This is a dancehall/reggae music piece. There is a female vocalist singing melodically in the lead. The melody is being played by the keyboard while the bass guitar is playing in the background. The rhythm consists of a simple electronic drum beat."
+    },
+    {
+      "song": 26,
+      "start_s": 75,
+      "pulse_proxy": 0.06476612094789518,
+      "caption": "A female singer sings this cool melody with backup singers in vocal harmony. The song is medium tempo with a steady drumming rhythm, keyboard accompaniment, percussive bass line and various percussion hits. The song is groovy and energetic. The song is a modern techno dance hit."
+    },
+    {
+      "song": 26,
+      "start_s": 80,
+      "pulse_proxy": 0.05774100621611307,
+      "caption": "This is a techno house music piece. There is a female vocalist singing melodically in the lead. The melody is being played by the piano and the electronic drums. There is a strong bass sound in the background. The rhythmic background consists of an electronic drum beat."
+    },
+    {
+      "song": 26,
+      "start_s": 85,
+      "pulse_proxy": 0.04463056231225656,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth sounds are played in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 90,
+      "pulse_proxy": 0.07371323023451207,
+      "caption": "A female singer sings this cool melody with backup singers in vocal harmony. The song is medium tempo with a groovy drumming rhythm, keyboard accompaniment, percussive bass line and keyboard accompaniment. The song is fresh and youthful. The song is a dance groove with ambient sounds."
+    },
+    {
+      "song": 26,
+      "start_s": 95,
+      "pulse_proxy": 0.06998723995496448,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. A synth plays a melody in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 100,
+      "pulse_proxy": 0.0700183195951303,
+      "caption": "This is a techno house music piece. There is a female vocalist singing melodically in the lead. The melody is being played by the piano and the electronic drums. There is a strong bass sound in the background. The rhythmic background consists of an electronic drum beat."
+    },
+    {
+      "song": 26,
+      "start_s": 105,
+      "pulse_proxy": 0.09361444119984445,
+      "caption": "This is a dance-pop music piece. There is a female vocalist singing melodically. The main tune is being played by the piano and the electric guitar while the bass guitar is playing in the background. The rhythmic background consists of a hip-hop electronic drum beat."
+    },
+    {
+      "song": 26,
+      "start_s": 110,
+      "pulse_proxy": 0.011163235745890723,
+      "caption": "This music is an upbeat instrumental. The tempo is fast with a lively guitar lead harmony. The music is youthful, buoyant, energetic, enthusiastic, happy, playful and vivacious. This music is a Western Classical."
+    },
+    {
+      "song": 26,
+      "start_s": 115,
+      "pulse_proxy": 0.0069003838798420486,
+      "caption": "A children's song that consists of a flat male vocal singing over acoustic guitar melody, after which there is a synth lead melody. It sounds happy, fun and joyful. The recording is noisy and in mono."
+    },
+    {
+      "song": 26,
+      "start_s": 120,
+      "pulse_proxy": 0.012569141856215623,
+      "caption": "A breathy flute melody playing over playback that consists of acoustic rhythm guitar, wooden percussion and shimmering shakers. It sounds soulful, passionate and the recording is noisy and in mono."
+    },
+    {
+      "song": 26,
+      "start_s": 125,
+      "pulse_proxy": 0.01607014807045175,
+      "caption": "This is an indie folk music piece. There is a melancholic melody being played by the banjo and the trombone, then they both stop and the organ can be heard holding a note. The atmosphere is sentimental."
+    },
+    {
+      "song": 26,
+      "start_s": 130,
+      "pulse_proxy": 0.0630793731161734,
+      "caption": "An electro song that consists of a punchy \"4 on the floor\" kick pattern, short snare hits, shimmering hi hats and groovy synth bass. It sounds groovy and the recording is noisy and in mono."
+    },
+    {
+      "song": 26,
+      "start_s": 135,
+      "pulse_proxy": 0.055880608713267284,
+      "caption": "An electro song that consists of a filtered, echoing female vocal singing over punchy kick and snare hits, reversed synth bass and groovy synth lead melody. It sounds mellow, chill and the recording is noisy."
+    },
+    {
+      "song": 26,
+      "start_s": 140,
+      "pulse_proxy": 0.06486595932399253,
+      "caption": "An electro song that consists of a mellow synth pad chord, followed by punchy kick and snare hits, shimmering hi hats and groovy synth bass. It sounds groovy and the recording is noisy."
+    },
+    {
+      "song": 26,
+      "start_s": 145,
+      "pulse_proxy": 0.05867312031341442,
+      "caption": "An electro song that consists of a short snippet of flat male vocal singing over punchy kick, wooden percussion, shimmering hi hats and groovy synth bass. It sounds mellow, relaxing and the recording is noisy."
+    },
+    {
+      "song": 26,
+      "start_s": 150,
+      "pulse_proxy": 0.028338867723109062,
+      "caption": "A pop song that consists of a passionate female vocal singing over sustained strings melody and mellow acoustic guitar chords. It sounds emotional, passionate and the recording is noisy and in mono."
+    },
+    {
+      "song": 26,
+      "start_s": 155,
+      "pulse_proxy": 0.11457975452219024,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth pads play a melody in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 160,
+      "pulse_proxy": 0.08242718992709885,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. A synth plays a repetitive melody in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 165,
+      "pulse_proxy": 0.1074219004681893,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every count. The bass plays the root notes of the chords. A synth plays a melody in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 170,
+      "pulse_proxy": 0.07749177460159555,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth chords are played in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 175,
+      "pulse_proxy": 0.07899482469749879,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth sounds are played in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 180,
+      "pulse_proxy": 0.08667087010684153,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth sounds are played in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 185,
+      "pulse_proxy": 0.10298971967414923,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. A synth plays a repetitive melody in the background. The bass plays the root notes of the chords. Synth pads are played in the background."
+    },
+    {
+      "song": 26,
+      "start_s": 190,
+      "pulse_proxy": 0.04775998066949005,
+      "caption": "A female singer sings this cool melody with backup singers in vocal harmony. The song is medium tempo with a groovy drumming rhythm, keyboard accompaniment, steady bass line and various percussion hits. The song is modern K-pop."
+    },
+    {
+      "song": 26,
+      "start_s": 195,
+      "pulse_proxy": 0.06879953769672206,
+      "caption": "A female singer sings this cool melody with backup singers in vocal harmony. The song is medium tempo with a steady drumming rhythm, keyboard accompaniment, percussive bass line and various percussion hits. The song is groovy and has a bad audio quality."
+    },
+    {
+      "song": 26,
+      "start_s": 200,
+      "pulse_proxy": 0.05535160575718639,
+      "caption": "This is a pop music piece. There is a female vocalist singing melodically. The melody is being played by the piano and the electric guitar while the bass guitar is playing in the background. The rhythmic background consists of an electronic drum beat. The atmosphere is easygoing."
+    },
+    {
+      "song": 26,
+      "start_s": 205,
+      "pulse_proxy": 0.053550310537087205,
+      "caption": "A female singer sings this cool dance melody. The song is medium tempo with a groovy bass line, steady drumming rhythm, keyboard accompaniment and a percussive bass line. The song is exciting and cheerful. The song is a pop dance song."
+    },
+    {
+      "song": 26,
+      "start_s": 210,
+      "pulse_proxy": 0.07617142655704753,
+      "caption": "A female singer sings this cool pop melody. The song is medium tempo with a steady drumming rhythm, keyboard accompaniment, percussive bass line and various percussion hits. The song is fresh and youthful. The audio quality is poor."
+    },
+    {
+      "song": 26,
+      "start_s": 215,
+      "pulse_proxy": 0.08238231959606594,
+      "caption": "A pop song that consists of a passionate female vocal singing over punchy kick, shimmering hi hats, mellow synth bass and groovy piano melody. It sounds soft, mellow and exciting."
+    },
+    {
+      "song": 26,
+      "start_s": 220,
+      "pulse_proxy": 0.0640224417970018,
+      "caption": "This is a pop music piece. There is a female vocalist singing melodically. The melody is being played by the piano and the electric guitar while the bass guitar is playing in the background. The rhythmic background consists of an electronic drum beat. The atmosphere is easygoing."
+    },
+    {
+      "song": 26,
+      "start_s": 225,
+      "pulse_proxy": 0.07212655143633546,
+      "caption": "A cover of a pop song and it consists of a mellow female vocal singing over punchy kick, shimmering hi hats, sustained synth bass and groovy piano melody. It sounds emotional, passionate and heartfelt."
+    },
+    {
+      "song": 26,
+      "start_s": 230,
+      "pulse_proxy": 0.05787258158850142,
+      "caption": "An electro song that consists of a passionate female vocal singing over punchy kick and snare hits, shimmering hi hats, tinny bells melody, synth lead melody and groovy bass. It sounds energetic and addictive."
+    },
+    {
+      "song": 26,
+      "start_s": 235,
+      "pulse_proxy": 0.06938009328302992,
+      "caption": "This music is instrumental. The tempo is fast with synthesiser articulation, hard hitting digital drums and electronic arrangements. The music is youthful, buoyant, energetic,punchy, groovy and pulsating with a dance groove. This music is a Techno Pop/Synth Pop."
+    },
+    {
+      "song": 26,
+      "start_s": 240,
+      "pulse_proxy": 0.047552348582874805,
+      "caption": "An electro song that consists of a mellow synth pad chord, shimmering hi hats, punchy kick and snare hits. It sounds groovy and the recording is noisy."
+    },
+    {
+      "song": 26,
+      "start_s": 245,
+      "pulse_proxy": 0.04688841753269164,
+      "caption": "This music is instrumental. The tempo is fast with synthesiser articulation, digital drumming and electronic beats. The music is incessant, soft, mellow, relaxing, hypnotic and trance like. This music is Techno Pop."
+    },
+    {
+      "song": 26,
+      "start_s": 250,
+      "pulse_proxy": 0.057539246655986934,
+      "caption": "This is an Afrobeat music piece. There is a melodic pad playing the main tune. The rhythmic background consists of a slow tempo electronic drum beat. The atmosphere is danceable and energetic. This piece could be used in the soundtrack of a mobile car racing game."
+    },
+    {
+      "song": 27,
+      "start_s": 15,
+      "pulse_proxy": 0.028320969442957172,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played in the background. The percussion plays the root notes of the chords. The bass plays the root notes of the chords."
+    },
+    {
+      "song": 27,
+      "start_s": 20,
+      "pulse_proxy": 0.04125108468996346,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth pads play a melody in the background."
+    },
+    {
+      "song": 27,
+      "start_s": 25,
+      "pulse_proxy": 0.0202493591599053,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth pads are played in the background."
+    },
+    {
+      "song": 27,
+      "start_s": 30,
+      "pulse_proxy": 0.03628803404692547,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth chords are played in the background."
+    },
+    {
+      "song": 27,
+      "start_s": 35,
+      "pulse_proxy": 0.04862587359987341,
+      "caption": "A R&B song that consists of a passionate male vocal, alongside wide harmonizing vocals, singing over punchy kick and snare hits, shimmering hi hats, synth pad chords, tinny wooden percussions, groovy bass and mellow synth keys melody."
+    },
+    {
+      "song": 27,
+      "start_s": 40,
+      "pulse_proxy": 0.0328061147520763,
+      "caption": "A R&B song that consists of a passionate male vocal, alongside wide harmonizing background vocals, singing over tinny bells melody, punchy kick and shimmering hi hats, groovy bass and mellow synth keys melody."
+    },
+    {
+      "song": 27,
+      "start_s": 45,
+      "pulse_proxy": 0.04591748891524794,
+      "caption": "A pop song that consists of a passionate male vocal, alongside harmonizing background male vocals, singing over claps, shimmering hi hats, punchy kick and groovy bass. It sounds energetic, happy and fun."
+    },
+    {
+      "song": 27,
+      "start_s": 50,
+      "pulse_proxy": 0.028737165620452965,
+      "caption": "A R&B song that consists of a passionate male vocal, alongside harmonizing vocals, singing over punchy kick and snare hits, shimmering hi hats, mellow synth keys melody and groovy bass."
+    },
+    {
+      "song": 27,
+      "start_s": 55,
+      "pulse_proxy": 0.039268366974894255,
+      "caption": "A male singer sings this cool melody with backup singers in vocal harmony. The song is medium tempo with a steady drumming rhythm, keyboard accompaniment, percussive bass line and various percussion hits. The song is groovy and story telling in nature. The song is a pop dance song."
+    },
+    {
+      "song": 27,
+      "start_s": 60,
+      "pulse_proxy": 0.02633648967637293,
+      "caption": "A pop song that consists of a passionate male vocal, alongside wide harmonizing vocals, singing over punchy kick and snare hits, shimmering hi hats, claps, synth pad chords and groovy synth bass."
+    },
+    {
+      "song": 27,
+      "start_s": 65,
+      "pulse_proxy": 0.04453640135117755,
+      "caption": "A male singer sings this cool melody with backup singers in vocal harmony. The song is medium tempo with a groovy bass line, steady drumming rhythm, keyboard accompaniment and percussive bass line. The song is groovy and has a dance rhythm. The song is a pop dance song."
+    },
+    {
+      "song": 27,
+      "start_s": 70,
+      "pulse_proxy": 0.0169818041805097,
+      "caption": "A pop song that consists of a flat male vocal, alongside filtered, echoing male vocal, singing over punchy kick and snare hits, shimmering hi hats, groovy bass and synth lead melody. It sounds energetic and addictive."
+    },
+    {
+      "song": 27,
+      "start_s": 75,
+      "pulse_proxy": 0.030335939302649724,
+      "caption": "A pop song that consists of a flat male vocal singing over punchy kick and snare hits, shimmering hi hats, synth lead melody, groovy synth bass and mellow synth keys melody. It sounds groovy, like something you would hear in clubs."
+    },
+    {
+      "song": 27,
+      "start_s": 80,
+      "pulse_proxy": 0.02198801460940714,
+      "caption": "A male singer sings this cool melody with backup singers in vocal harmony. The song is medium tempo with a steady drumming rhythm, keyboard accompaniment, percussive bass line and various percussion hits. The song is groovy and energetic. The song is a techno dance tune."
+    },
+    {
+      "song": 27,
+      "start_s": 85,
+      "pulse_proxy": 0.027012677593493965,
+      "caption": "A pop song that consists of an echoing flat male vocal singing over punchy kick and snare hits, shimmering hi hats, reversed crash cymbals, synth lead melody and groovy synth bass. It sounds energetic and exciting."
+    },
+    {
+      "song": 27,
+      "start_s": 90,
+      "pulse_proxy": 0.020563969010261654,
+      "caption": "A techno song that consists of a passionate female vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, tinny metallic percussions, groovy bass and synth lead melody. It sounds energetic and addictive - like something you would hear in clubs."
+    },
+    {
+      "song": 27,
+      "start_s": 95,
+      "pulse_proxy": 0.029532471440659944,
+      "caption": "This song contains a digital techno drum with a kick on every beat. A sub-bass is inviting to dance along with synth pluck sounds playing a melody in a higher key. A very low pitched male voice sample comes in for a moment before a synth pad comes in."
+    },
+    {
+      "song": 27,
+      "start_s": 100,
+      "pulse_proxy": 0.0291413448787113,
+      "caption": "A R&B song that consists of flat male vocal singing over punchy kick and snare hits, shimmering hi hats, wooden percussions, groovy bass and mellow synth lead melody. It sounds weird, energetic and addictive - like something you would hear in clubs."
+    },
+    {
+      "song": 27,
+      "start_s": 105,
+      "pulse_proxy": 0.026792466978606457,
+      "caption": "A techno song that consists of a passionate female vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, wooden percussions and groovy synth bass. It sounds groovy and energetic - like something you would hear in clubs."
+    },
+    {
+      "song": 27,
+      "start_s": 110,
+      "pulse_proxy": 0.03962375802461551,
+      "caption": "The Electro song features a punchy \"4 on the floor\" kick pattern, followed by shimmering hi hats and groovy synth bass. It sounds groovy and like something you would hear in clubs."
+    },
+    {
+      "song": 27,
+      "start_s": 115,
+      "pulse_proxy": 0.05259328000824549,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every alternate count. The bass plays the root notes of the chords. Synth chords are played in the background."
+    },
+    {
+      "song": 27,
+      "start_s": 120,
+      "pulse_proxy": 0.050996123447576,
+      "caption": "This techno song features a female voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. A warbling sound is played in the background. The bass plays the root notes of the chords. Hand claps are played in between lines."
+    },
+    {
+      "song": 27,
+      "start_s": 125,
+      "pulse_proxy": 0.05059759098325807,
+      "caption": "A pop song that consists of a passionate female vocal, alongside harmonizing female vocal singing over sustained strings melody, mellow piano melody, shimmering hi hats, punchy kick and groovy bass."
+    },
+    {
+      "song": 27,
+      "start_s": 130,
+      "pulse_proxy": 0.05532466032579235,
+      "caption": "A pop song that consists of a passionate male vocal, alongside harmonizing vocals, singing over mellow piano chords, shimmering hi hats, punchy kick and groovy bass. It sounds soft, mellow and passionate."
+    },
+    {
+      "song": 27,
+      "start_s": 135,
+      "pulse_proxy": 0.03693835194169146,
+      "caption": "This pop song features a male voice singing the main melody. The melody is repetitive. This is accompanied by percussion playing a simple beat. The bass plays the root notes of the chords. A synth plays a repetitive melody in the background. The mood of this song is happy."
+    },
+    {
+      "song": 27,
+      "start_s": 140,
+      "pulse_proxy": 0.03408972094443482,
+      "caption": "A R&B song that consists of a passionate male vocal, alongside wide harmonizing background vocals, singing over shimmering cymbals, punchy kick and snare hits, synth lead melody and groovy bass."
+    },
+    {
+      "song": 27,
+      "start_s": 145,
+      "pulse_proxy": 0.038014299866162796,
+      "caption": "A male singer sings this cool melody with backup singers in vocal harmony. The song is medium tempo with a steady drumming rhythm, clapping percussions, keyboard accompaniment and other sonic effects. The song is an Arabic dance song."
+    },
+    {
+      "song": 27,
+      "start_s": 150,
+      "pulse_proxy": 0.015674337751672505,
+      "caption": "A male singer sings this cool melody with backup singers in vocal harmony. The song is medium tempo with a groovy bass line, steady drumming rhythm, keyboard accompaniment and various percussion hits. The song is groovy and has a dance rhythm. The audio quality is poor."
+    },
+    {
+      "song": 27,
+      "start_s": 155,
+      "pulse_proxy": 0.032074672192770874,
+      "caption": "A male singer sings this cool hip hop melody with backup singers in vocal harmony. The song is medium tempo with a steady drumming rhythm, clapping percussions, keyboard accompaniment and various percussion hits. The song is groovy and exciting with a dance groove."
+    },
+    {
+      "song": 27,
+      "start_s": 160,
+      "pulse_proxy": 0.02131501797216185,
+      "caption": "A male singer sings this cool melody with backup singers in vocal harmony. The song is medium tempo with a groovy drumming rhythm, keyboard accompaniment, percussive bass line and various percussion hits. The song is groovy and story telling in nature. The song is a modern Hip-Hop."
+    },
+    {
+      "song": 27,
+      "start_s": 165,
+      "pulse_proxy": 0.025189337866992033,
+      "caption": "A male singer sings this cool hip hop melody with backup singers in vocal harmony. The song is medium tempo with a groovy drumming rhythm, keyboard accompaniment, percussive bass line and various percussion hits. The song is an Arabic dance song."
+    },
+    {
+      "song": 27,
+      "start_s": 170,
+      "pulse_proxy": 0.03720034084059215,
+      "caption": "A R&B song that consists of passionate male vocals, alongside wide echoing female vocals, singing over punchy kick and snare hits, shimmering hi hats, reversed crash cymbals, groovy bass and synth pad melody. It sounds energetic and exciting."
+    },
+    {
+      "song": 27,
+      "start_s": 175,
+      "pulse_proxy": 0.024860161396194642,
+      "caption": "A R&B song that consists of flat male vocals, alongside wide echoing male vocals, singing over punchy kick and snare hits, shimmering hi hats, synth lead melody, wooden percussions and groovy bass. It sounds energetic and addictive."
+    },
+    {
+      "song": 27,
+      "start_s": 180,
+      "pulse_proxy": 0.013643699326415997,
+      "caption": "An electro song that consists of a flat male vocal singing over punchy kick and snare hits, shimmering hi hats, wooden percussions, groovy bass and synth lead melody. It sounds energetic, weird and exciting."
+    },
+    {
+      "song": 27,
+      "start_s": 185,
+      "pulse_proxy": 0.011964650335087711,
+      "caption": "This is a house music piece. There is a male vocalist singing melodically in the lead. The melody is being played by the digital drums with a strong bass sound. The rhythm is provided by an electronic drum beat. The atmosphere is danceable and energetic."
+    },
+    {
+      "song": 27,
+      "start_s": 190,
+      "pulse_proxy": 0.021312206780823274,
+      "caption": "A R&B song that consists of flat male vocals, alongside wide echoing male vocals, singing over punchy kick and snare hits, shimmering hi hats, tinny wide tinny wooden percussions, groovy bass and synth lead melody."
+    },
+    {
+      "song": 27,
+      "start_s": 195,
+      "pulse_proxy": 0.06577088110145177,
+      "caption": "The song is an instrumental. The tempo is medium with a keyboard accompaniment, steady drumming rhythm, percussion hits, flute harmony and a guitar accompaniment. The song is a modern techno dance tune. The song is a techno dance tune."
+    },
+    {
+      "song": 27,
+      "start_s": 200,
+      "pulse_proxy": 0.04769567919163574,
+      "caption": "This song features a synth lead playing the main melody. This is accompanied by programmed percussion playing a simple beat. The hi-hat is played in eighth notes. The bass plays the root notes of the chords. A synth plays a melody in the background. There are no voices in this song."
+    },
+    {
+      "song": 27,
+      "start_s": 205,
+      "pulse_proxy": 0.015941503572844448,
+      "caption": "This song contains a digital techno drum with a kick on every beat. A sub-bass is inviting to dance along with synth pluck sounds playing a melody in a higher key along with a female voice."
+    },
+    {
+      "song": 27,
+      "start_s": 210,
+      "pulse_proxy": 0.015811125062255654,
+      "caption": "This song features a male voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played on alternate counts of the bar. A synth plays a melody in the background. The bass plays the root notes of the chords."
+    },
+    {
+      "song": 27,
+      "start_s": 215,
+      "pulse_proxy": 0.03750428278367556,
+      "caption": "This song contains a male voice singing in the mid to higher register sounding like a ukulele. A e-guitar is playing a simple melody in the mid-range. This song may be playing live during a concert."
+    },
+    {
+      "song": 27,
+      "start_s": 220,
+      "pulse_proxy": 0.0839855716097299,
+      "caption": "This song contains an acoustic drum playing a simple groove along with an e-bass. A male voice is singing in a higher register while someone is strumming chords on an e-guitar. This song may be playing live on a bar."
+    },
+    {
+      "song": 27,
+      "start_s": 225,
+      "pulse_proxy": 0.03599061573163343,
+      "caption": "A pop song that consists of a flat male vocal singing over sustained strings melody, mellow piano melody, shimmering hi hats, punchy kick and groovy bass. It sounds happy, fun and the recording is noisy and in mono."
+    },
+    {
+      "song": 27,
+      "start_s": 230,
+      "pulse_proxy": 0.06372877811969187,
+      "caption": "This song contains digital drums playing a kick on every beat along with an e-bass. A male voice is singing in a higher key while a synth sound is playing a simple melody in the midrange. A male voice is singing in a higher register. This song may be playing while cruising down the highway."
+    },
+    {
+      "song": 27,
+      "start_s": 235,
+      "pulse_proxy": 0.08264807471535349,
+      "caption": "A indie song that consists of a flat male vocal, alongside harmonizing background vocals, singing over punchy kick and snare hits, shimmering hi hats, synth lead melody and groovy bass. It sounds happy, fun and joyful - like something kids would listen to."
+    },
+    {
+      "song": 27,
+      "start_s": 240,
+      "pulse_proxy": 0.04213467560963539,
+      "caption": "A pop song that consists of a flat male vocal, alongside mellow synth lead melody, singing over punchy kick and snare hits, shimmering hi hats, reversed hi hats and groovy bass. It sounds groovy, mellow and emotional."
+    },
+    {
+      "song": 27,
+      "start_s": 245,
+      "pulse_proxy": 0.03150876361242668,
+      "caption": "A male singer sings this cool melody with backup singers in vocal harmony. The song is medium tempo with a groovy bass line, steady drumming rhythm, keyboard accompaniment and synthesiser arrangements. The song is a retro pop hit with a lot of ambient crowd noises."
+    },
+    {
+      "song": 27,
+      "start_s": 250,
+      "pulse_proxy": 0.022349392472790355,
+      "caption": "A R&B song that consists of a passionate male vocal, alongside wide background male vocals, singing over shimmering hi hats, punchy kick and snare hits, shimmering hi hats, synth pad chords, mellow synth bass and groovy piano melody."
+    },
+    {
+      "song": 28,
+      "start_s": 15,
+      "pulse_proxy": 0.03704558583137881,
+      "caption": "This song features a male voice singing the main melody. This is accompanied by programmed percussion playing a simple beat. The hi-hat is played in eighth notes. The bass plays the root notes of the chords. A synth plays chords in the background. There are no voices in this song."
+    },
+    {
+      "song": 28,
+      "start_s": 20,
+      "pulse_proxy": 0.03448351594248195,
+      "caption": "A commercial song that consists of a flat male vocal talking, after which there is a synth pad played. The recording is noisy and in mono."
+    },
+    {
+      "song": 28,
+      "start_s": 25,
+      "pulse_proxy": 0.022019615392691698,
+      "caption": "A male vocalist sings this animated melody. The tempo is medium with synthesiser articulation, digital drums and an acoustic guitar accompaniment. The song is mellow, soft, emotional, sentimental,emotional, nostalgic, melancholic and pensive. This song is a Hip-Hop Pop."
+    },
+    {
+      "song": 28,
+      "start_s": 30,
+      "pulse_proxy": 0.07028914224392034,
+      "caption": "A commercial song that consists of a flat male vocal, alongside harmonizing background vocals, singing over tinny wooden percussion, punchy kick and shimmering hi hats and groovy bass. It sounds happy and fun - like something you would hear in clubs."
+    },
+    {
+      "song": 28,
+      "start_s": 35,
+      "pulse_proxy": 0.0520864115349255,
+      "caption": "An electro song that consists of a flat male vocal talking, after which there is a synth lead melody playing. The recording is noisy and in mono."
+    },
+    {
+      "song": 28,
+      "start_s": 40,
+      "pulse_proxy": 0.033572217792091984,
+      "caption": "A house song that consists of a flat male vocal talking, after which there is a synth lead melody playing. The recording is noisy and in mono."
+    },
+    {
+      "song": 28,
+      "start_s": 45,
+      "pulse_proxy": 0.044321162204593596,
+      "caption": "The song is an instrumental. The tempo is medium with a keyboard accompaniment and a hip-hop drumming rhythm. The song is youthful and groovy. The song is a techno dance rhythm."
+    },
+    {
+      "song": 28,
+      "start_s": 50,
+      "pulse_proxy": 0.04622636202216663,
+      "caption": "A commercial song that consists of a mellow synth pad, after which there is a punchy kick and snare hits. The recording is mono and noisy."
+    },
+    {
+      "song": 28,
+      "start_s": 55,
+      "pulse_proxy": 0.05156688428009138,
+      "caption": "A synth pad played at the very beginning of the loop, after which there is a mellow piano melody. It sounds weird and like something you would hear in a video game."
+    },
+    {
+      "song": 28,
+      "start_s": 60,
+      "pulse_proxy": 0.038089756062739316,
+      "caption": "This is an electronic dance music piece. There is a melodic pad playing the tune with a crisp synth sound. There is a strong bass sound in the background. The rhythmic background is provided by an electronic drum beat. The atmosphere is danceable and energetic."
+    },
+    {
+      "song": 28,
+      "start_s": 65,
+      "pulse_proxy": 0.05089148734970723,
+      "caption": "This song contains a digital techno drum with a kick on every beat. A sub-bass is inviting to dance along with synth pluck sounds playing a melody in a higher key along with a female voice."
+    },
+    {
+      "song": 28,
+      "start_s": 70,
+      "pulse_proxy": 0.053547805708139475,
+      "caption": "A techno song that consists an echoing male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and punchy \"4 on the floor\" kick pattern. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 75,
+      "pulse_proxy": 0.04556354864011944,
+      "caption": "An electro song that consists of a punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps and groovy synth bass. It sounds groovy and like something you would hear in clubs."
+    },
+    {
+      "song": 28,
+      "start_s": 80,
+      "pulse_proxy": 0.03658524791935977,
+      "caption": "An electro song that consists of a passionate female vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and haunting synth lead melody. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 85,
+      "pulse_proxy": 0.0668597799677904,
+      "caption": "An electro song that consists of a passionate male vocal, followed by punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps and groovy synth bass. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 90,
+      "pulse_proxy": 0.04424053653452546,
+      "caption": "A techno song that consists an echoing female vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and punchy \"4 on the floor\" kick pattern. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 95,
+      "pulse_proxy": 0.02930113297692965,
+      "caption": "An electro song that consists of a passionate male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and synth lead melody. It sounds energetic, fun and happy."
+    },
+    {
+      "song": 28,
+      "start_s": 100,
+      "pulse_proxy": 0.07089820232475728,
+      "caption": "An electro song that consists of a passionate female vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and echoing synth lead melody. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 105,
+      "pulse_proxy": 0.04553586780001115,
+      "caption": "An electro song that consists of a passionate female vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and haunting synth lead melody. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 110,
+      "pulse_proxy": 0.051442261879184714,
+      "caption": "An electro song that consists of a passionate male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and synth lead melody. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 115,
+      "pulse_proxy": 0.04819615448276189,
+      "caption": "A techno song that consists an echoing female vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, reversed synth lead melody, groovy bass, shimmering hi hats and punchy \"4 on the floor\" kick pattern."
+    },
+    {
+      "song": 28,
+      "start_s": 120,
+      "pulse_proxy": 0.03705337397656697,
+      "caption": "An electro song that consists of a flat male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and synth lead melody. It sounds energetic, exciting and like something you would hear in clubs."
+    },
+    {
+      "song": 28,
+      "start_s": 125,
+      "pulse_proxy": 0.08564886759772325,
+      "caption": "An electro song that consists of a passionate male vocal, followed by punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and synth lead melody. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 130,
+      "pulse_proxy": 0.032022211044237206,
+      "caption": "This song contains a digital techno drum with a kick on every beat. A sub-bass is inviting to dance along with synth pluck sounds playing a melody in a higher key along with a female voice."
+    },
+    {
+      "song": 28,
+      "start_s": 135,
+      "pulse_proxy": 0.03585440768625631,
+      "caption": "An electro song that consists of a flat male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and tinny wooden percussions. It sounds groovy and energetic."
+    },
+    {
+      "song": 28,
+      "start_s": 140,
+      "pulse_proxy": 0.05992248115623347,
+      "caption": "A techno song that consists an echoing female vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and punchy \"4 on the floor\" kick pattern. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 145,
+      "pulse_proxy": 0.03413050994353009,
+      "caption": "An electro song that consists of a passionate male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and synth lead melody. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 150,
+      "pulse_proxy": 0.06483207441812282,
+      "caption": "An electro song that consists of a flat male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and punchy \"4 on the floor\" kick pattern. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 155,
+      "pulse_proxy": 0.043271894007073604,
+      "caption": "A techno song that consists an echoing female vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and punchy \"4 on the floor\" kick pattern. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 160,
+      "pulse_proxy": 0.01936385140158601,
+      "caption": "This is an amateur recording of a R&B music piece. There is a flat male vocalist singing in a playful manner. Then, the electric guitar plays a backing tune. The atmosphere is easygoing."
+    },
+    {
+      "song": 28,
+      "start_s": 165,
+      "pulse_proxy": 0.013144999464877695,
+      "caption": "This audio contains someone playing a melody on a theremin. Then a deep male voice starts talking in the background. This is an amateur recording."
+    },
+    {
+      "song": 28,
+      "start_s": 170,
+      "pulse_proxy": 0.027541503423732433,
+      "caption": "An ambient song that consists of a flat male vocal talking, after which there is a synth pad playing. It sounds relaxing, calming and easygoing."
+    },
+    {
+      "song": 28,
+      "start_s": 175,
+      "pulse_proxy": 0.06345819127245333,
+      "caption": "A techno song that consists of a punchy kick, shimmering hi hats, reversed crash cymbals and mellow synth lead melody. It sounds relaxing and like something you would hear in a techno club."
+    },
+    {
+      "song": 28,
+      "start_s": 180,
+      "pulse_proxy": 0.060360833579185966,
+      "caption": "An electro song that consists of a flat male vocal talking, after which there is a punchy kick, claps, shimmering hi hats, groovy bass and synth lead melody. It sounds exciting and a bit too digital."
+    },
+    {
+      "song": 28,
+      "start_s": 185,
+      "pulse_proxy": 0.06951312308856517,
+      "caption": "An electro song that consists of a punchy kick, buzzy synth bass, claps and shimmering hi-hats. It sounds exciting and a bit too digital."
+    },
+    {
+      "song": 28,
+      "start_s": 190,
+      "pulse_proxy": 0.07666120777732051,
+      "caption": "A synth lead melody played over playback that consists of a punchy kick and snare hits, shimmering hi hats, synth lead melody and groovy synth bass. It sounds happy and fun - like something you would hear in clubs."
+    },
+    {
+      "song": 28,
+      "start_s": 195,
+      "pulse_proxy": 0.06060483118228449,
+      "caption": "A synth lead melody played over playback that consists of a flat male vocal, after which there is a synth lead melody. It sounds mellow, soft and the recording is noisy."
+    },
+    {
+      "song": 28,
+      "start_s": 200,
+      "pulse_proxy": 0.049870631077154975,
+      "caption": "A commercial song that consists of a synth lead melody, followed by echoing synth keys and shimmering hi hats. It sounds weird and like something you would hear in a club."
+    },
+    {
+      "song": 28,
+      "start_s": 205,
+      "pulse_proxy": 0.03523213698341353,
+      "caption": "A synth lead melody played over punchy kick and snare hits, shimmering hi hats and synth lead melody. It sounds energetic and the recording is noisy and in mono."
+    },
+    {
+      "song": 28,
+      "start_s": 210,
+      "pulse_proxy": 0.027785027684559895,
+      "caption": "The song is an instrumental. The tempo is medium with a synthesiser arrangement, digital drumming, groovy bass line and a synth lead harmony. The song is youthful, buoyant, punchy, groovy and energetic. The song is a techno dance tune."
+    },
+    {
+      "song": 28,
+      "start_s": 215,
+      "pulse_proxy": 0.028602512181518446,
+      "caption": "A synth melody played at the very beginning of the loop, after which there is a funky synth bass sound. It sounds happy, fun, joyful and the recording is noisy and in mono."
+    },
+    {
+      "song": 28,
+      "start_s": 220,
+      "pulse_proxy": 0.031821148653552074,
+      "caption": "This music is an electronic instrumental. The tempo is fast with synthesiser articulation, digital drumming and electronic arrangements. The music is incessant, trippy, hypnotic, psychedelic, new age, and trance like. This music is an EDM/Synth Pop."
+    },
+    {
+      "song": 28,
+      "start_s": 225,
+      "pulse_proxy": 0.044150872534286116,
+      "caption": "An electro song that consists of a flat male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and synth lead melody. It sounds addictive, energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 230,
+      "pulse_proxy": 0.051832902999720126,
+      "caption": "An electro song that consists of a flat male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, synth lead melody and groovy synth bass. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 235,
+      "pulse_proxy": 0.050920112857002306,
+      "caption": "An electro song that consists of a flat male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, claps, groovy synth bass and synth lead melody. It sounds energetic, exciting and like something you would hear in clubs."
+    },
+    {
+      "song": 28,
+      "start_s": 240,
+      "pulse_proxy": 0.031833204565967714,
+      "caption": "An electro song that consists of a flat male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, wide tinny wooden percussions, synth lead melody and groovy synth bass. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 245,
+      "pulse_proxy": 0.07724403486445713,
+      "caption": "An electro song that consists of a passionate male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, synth lead melody and groovy synth bass. It sounds energetic and exciting."
+    },
+    {
+      "song": 28,
+      "start_s": 250,
+      "pulse_proxy": 0.05430290090575839,
+      "caption": "An electro song that consists of a passionate female vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, wide synth lead melody and groovy synth bass. It sounds energetic and exciting."
+    },
+    {
+      "song": 29,
+      "start_s": 15,
+      "pulse_proxy": 0.02683530331351502,
+      "caption": "A techno song that consists of a punchy \"4 on the floor\" kick pattern, followed by shimmering hi hats and \"4 on the floor\" kick pattern. It sounds energetic and exciting."
+    },
+    {
+      "song": 29,
+      "start_s": 20,
+      "pulse_proxy": 0.01156288823494188,
+      "caption": "A techno song that consists of a synth bass played on the kick and snare hits, followed by shimmering hi hats and punchy \"4 on the floor\" kick pattern. It sounds energetic and exciting."
+    },
+    {
+      "song": 29,
+      "start_s": 25,
+      "pulse_proxy": 0.031876916768112745,
+      "caption": "This is a techno house music piece. There is a melodic pad playing the main tune. A strong bass line is being played by the acoustic guitar. The rhythmic background is provided by a basic electronic drum beat. The atmosphere is danceable and energetic."
+    },
+    {
+      "song": 29,
+      "start_s": 30,
+      "pulse_proxy": 0.026913622131767467,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a techno beat. A kick is played on every count of each bar. After four bars, the kick plays a four on the floor pattern and the hi-hat is struck."
+    },
+    {
+      "song": 29,
+      "start_s": 35,
+      "pulse_proxy": 0.0241899941562658,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a techno beat. A kick is played on every count of the bar. The hi-hat is played on the 'and' of the count."
+    },
+    {
+      "song": 29,
+      "start_s": 40,
+      "pulse_proxy": 0.025824161360007005,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a techno beat. A kick is played on every count of the bar. The hi-hat is played on the 'and' of the count of each bar."
+    },
+    {
+      "song": 29,
+      "start_s": 45,
+      "pulse_proxy": 0.02497955866477956,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a techno beat. A kick is played on every count of the bar. The hi-hat is played on the 'and' of the count of each bar. After four bars, the bass plays an ascending pattern."
+    },
+    {
+      "song": 29,
+      "start_s": 50,
+      "pulse_proxy": 0.03359626980881706,
+      "caption": "This techno song features programmed percussion. The kick is played on every count of the beat. A cymbal or shaker is played in the background. There are no other instruments in this song. There are no voices in this song. This is an instrumental song."
+    },
+    {
+      "song": 29,
+      "start_s": 55,
+      "pulse_proxy": 0.02694352941552299,
+      "caption": "This techno song features programmed percussion. The kick is played on every count of the beat. A cymbal or shaker is played in the background. There are no other instruments in this song. There are no voices in this song. This is an instrumental song."
+    },
+    {
+      "song": 29,
+      "start_s": 60,
+      "pulse_proxy": 0.03967317265209022,
+      "caption": "This techno song features programmed percussion. The kick is played on every count of the beat. A cymbal or shaker is played in the background. There are no other instruments in this song. There are no voices in this song. This is an instrumental song."
+    },
+    {
+      "song": 29,
+      "start_s": 65,
+      "pulse_proxy": 0.01844118485444053,
+      "caption": "An electro song that consists of a filtered male vocal singing over punchy kick and snare hits, shimmering hi hats, reversed crash cymbals and groovy synth bass. It sounds groovy and like something you would hear in clubs."
+    },
+    {
+      "song": 29,
+      "start_s": 70,
+      "pulse_proxy": 0.036883126506438525,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played at every count. After four bars, the kick is played on every count. Another synth plays the root notes of the chords."
+    },
+    {
+      "song": 29,
+      "start_s": 75,
+      "pulse_proxy": 0.03076150351668421,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a simple beat. A kick is played on every count. Another synth plays a repetitive melody. After two bars, the bass plays the root notes of the chords. Another synth plays a repetitive melody."
+    },
+    {
+      "song": 29,
+      "start_s": 80,
+      "pulse_proxy": 0.012637541850695351,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count of the bar. After four bars, the kick is played on every count of the bar. Another synth plays an arpeggiated melody."
+    },
+    {
+      "song": 29,
+      "start_s": 85,
+      "pulse_proxy": 0.021678813392472657,
+      "caption": "This techno song features programmed percussion. The kick is played on every count of the beat. A cymbal or shaker is played in the background. There are no other instruments in this song. There is no voice in this song. This song can be played in a club."
+    },
+    {
+      "song": 29,
+      "start_s": 90,
+      "pulse_proxy": 0.026859653134540945,
+      "caption": "This techno song features programmed percussion. The kick is played on every count of the beat. A synth plays a repetitive melody. Another synth is playing chords in the background. This is accompanied by programmed percussion playing a simple beat. The bass plays the root notes of the chords."
+    },
+    {
+      "song": 29,
+      "start_s": 95,
+      "pulse_proxy": 0.009737181462214148,
+      "caption": "This techno song features programmed percussion. The kick is played on every count of the beat. A cymbal or shaker is played in the background. Another synth plays a repetitive melody with the bass part of the song. There are no voices in this song. This is an instrumental song."
+    },
+    {
+      "song": 29,
+      "start_s": 100,
+      "pulse_proxy": 0.020705250833576182,
+      "caption": "This techno song features programmed percussion. The kick is played on every count of the beat. The kick is played on every count of the bar. A synth plays a repetitive melody. Another synth plays the root notes of the chords. After four bars, the kick is played and the third count of each bar."
+    },
+    {
+      "song": 29,
+      "start_s": 105,
+      "pulse_proxy": 0.02936802669126674,
+      "caption": "This techno song features programmed percussion. The kick is played on every count. The hi-hat is played on the 'and' of the beat. A synth plays a repetitive melody in the background. There are no other instruments in this song. There are no voices in this song."
+    },
+    {
+      "song": 29,
+      "start_s": 110,
+      "pulse_proxy": 0.012270515598989805,
+      "caption": "This audio contains a digital techno drum with a kick on every beat. A sub-bass is inviting to dance along with synth pluck sounds playing a melody in a higher key along with a female voice. This song may be playing in a techno club."
+    },
+    {
+      "song": 29,
+      "start_s": 115,
+      "pulse_proxy": 0.03408022151029977,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played at every count. The hi-hat is played on every count. After two bars, the kick is played on every count of the bar."
+    },
+    {
+      "song": 29,
+      "start_s": 120,
+      "pulse_proxy": 0.03915643150538446,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. Hand claps are played at every count. The bass plays the root notes of the chords. After two bars, the kick is played in a club."
+    },
+    {
+      "song": 29,
+      "start_s": 125,
+      "pulse_proxy": 0.019253889146602043,
+      "caption": "This techno song features programmed percussion playing at a fast tempo. The kick is played on every count of the beat. After two bars, the percussion plays a crash cymbal and pauses. A synth plays a solo using the same melody. This is an instrumental song. There are no voices in this song."
+    },
+    {
+      "song": 29,
+      "start_s": 130,
+      "pulse_proxy": 0.025288232616126127,
+      "caption": "This techno song features programmed percussion playing at a fast tempo. The kick is played on every count of the beat. A cymbal or shaker is played in the background. There are no voices in this song. This is an instrumental song. The bass plays the root notes of the chords."
+    },
+    {
+      "song": 29,
+      "start_s": 135,
+      "pulse_proxy": 0.020992670619967627,
+      "caption": "This techno song features programmed percussion. The kick is played on every count of the beat. A cymbal or shaker is played in eighth note patterns. This is accompanied by a synth playing a repetitive melody. Another synth plays the root notes of the chords."
+    },
+    {
+      "song": 29,
+      "start_s": 140,
+      "pulse_proxy": 0.0135991922948912,
+      "caption": "This techno song features programmed percussion playing at a fast tempo. The kick is played on every count of the beat. After two bars, the percussion plays a crash cymbal and pauses. A synth plays a repetitive melody. Another synth is playing the bass notes using the same melody."
+    },
+    {
+      "song": 29,
+      "start_s": 145,
+      "pulse_proxy": 0.028428205468870885,
+      "caption": "This techno song features programmed percussion. The kick is played on every count of the beat. A cymbal or shaker is played in the background. There are no other instruments in this song. There is no voice in this song. This song can be played in a club."
+    },
+    {
+      "song": 29,
+      "start_s": 150,
+      "pulse_proxy": 0.029021293459206673,
+      "caption": "This techno song features programmed percussion. The kick is played on every count of the beat. A cymbal or shaker is played in the background. There are no other instruments in this song. There is no vocal melody in this song. This song can be played in an instructional video."
+    },
+    {
+      "song": 29,
+      "start_s": 155,
+      "pulse_proxy": 0.01352142123431182,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. After four bars, the hi-hat is played in a pattern. The bass plays the root notes of the chords."
+    },
+    {
+      "song": 29,
+      "start_s": 160,
+      "pulse_proxy": 0.030508139492282108,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count. After four bars, the kick is played on every count and the third count of each bar. The bass plays the root notes of the chords."
+    },
+    {
+      "song": 29,
+      "start_s": 165,
+      "pulse_proxy": 0.038936250795699,
+      "caption": "An electro song that consists of a punchy \"4 on the floor\" kick pattern, shimmering hi hats, reversed crash cymbals and groovy synth bass. It sounds energetic and hypnotic."
+    },
+    {
+      "song": 29,
+      "start_s": 170,
+      "pulse_proxy": 0.011159362266513073,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count of the bar. Another synth plays the root notes of the chords. After four bars, the kick is played on every count of the bar."
+    },
+    {
+      "song": 29,
+      "start_s": 175,
+      "pulse_proxy": 0.008609128077054677,
+      "caption": "This song contains digital drums playing along with a synth lead sound playing a melody. Other synth sounds are playing a countermelody in a higher pitch. A e-guitar is playing a repeating melody along with the bass. This song may be playing in a club."
+    },
+    {
+      "song": 29,
+      "start_s": 180,
+      "pulse_proxy": 0.01795224472204683,
+      "caption": "This song features programmed percussion playing. The kick is played on every count. The hi-hat is played on the 'and' of the bar. The snare is played on the 'and' and the third count of each bar."
+    },
+    {
+      "song": 29,
+      "start_s": 185,
+      "pulse_proxy": 0.025228528133856724,
+      "caption": "This music is instrumental. The tempo is fast with synthesiser arrangements, digital drumming and various percussion hits. The music is incessant, trippy, hypnotic, psychedelic and trance like with a dance groove. This music is Techno Pop/EDM."
+    },
+    {
+      "song": 29,
+      "start_s": 190,
+      "pulse_proxy": 0.024569776238141324,
+      "caption": "This music is instrumental. The tempo is fast with an enthusiastic synthesiser arrangement, digital drumming and synthesiser arrangement. The music is youthful, buoyant, punchy, groovy, funky, psychedelic and incessant. This music is EDM/Synth Pop."
+    },
+    {
+      "song": 29,
+      "start_s": 195,
+      "pulse_proxy": 0.018430493037479942,
+      "caption": "This song contains a digital drum playing a kick on every beat along with a synth bassline. Other synth sounds are playing a lead melody. This song may be playing in a club."
+    },
+    {
+      "song": 29,
+      "start_s": 200,
+      "pulse_proxy": 0.009998475687225063,
+      "caption": "This song features a synth lead playing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played at every count of the bar. The hi-hat is played on the 'and' of every count. After four bars, the bass plays a note using the same melody."
+    },
+    {
+      "song": 29,
+      "start_s": 205,
+      "pulse_proxy": 0.027971512205669378,
+      "caption": "This music is instrumental. The tempo is fast with an enthusiastic synthesiser arrangement, digital drumming and synthesiser arrangement. The music is youthful, buoyant, punchy, groovy, funky, youthful and groovy. This music is Techno Pop/EDM."
+    },
+    {
+      "song": 29,
+      "start_s": 210,
+      "pulse_proxy": 0.021925148856114796,
+      "caption": "This song contains a digital drum playing a kick on every beat along with a synth bassline. Other synth sounds are playing a lead melody. This song may be playing in a club."
+    },
+    {
+      "song": 29,
+      "start_s": 215,
+      "pulse_proxy": 0.03616702636225728,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a simple beat. The kick is played on every count of the bar. After four bars, the kick is played on every count and the third count of each bar."
+    },
+    {
+      "song": 29,
+      "start_s": 220,
+      "pulse_proxy": 0.03614487602183125,
+      "caption": "A techno song that consists of a punchy \"4 on the floor\" kick pattern, shimmering hi hats, reversed crash cymbals and groovy synth bass. It sounds energetic and exciting."
+    },
+    {
+      "song": 29,
+      "start_s": 225,
+      "pulse_proxy": 0.031912702813156044,
+      "caption": "This music is an electronic instrumental. The tempo is medium with a male voice speaking in an instructive manner. The clip starts with the sound of a hi-hat on the 'and' toms and crash cymbal. There are no other instruments in this song."
+    },
+    {
+      "song": 29,
+      "start_s": 230,
+      "pulse_proxy": 0.03480884730792695,
+      "caption": "This music is instrumental. The tempo is fast with a male vocal rapping in the lead. The music is youthful, buoyant, punchy, groovy and energetic. This is an amateur recording."
+    },
+    {
+      "song": 29,
+      "start_s": 235,
+      "pulse_proxy": 0.037626937776252235,
+      "caption": "This audio contains a digital drum with a kick on every beat. Then a male voice starts rapping and then the sound of an e-bass. This is an amateur recording. This song may be playing for an advertisement jingle."
+    },
+    {
+      "song": 29,
+      "start_s": 240,
+      "pulse_proxy": 0.03159859144684158,
+      "caption": "A techno song that consists of a flat male vocal singing over punchy \"4 on the floor\" kick pattern, shimmering hi hats, tinny metallic percussions, groovy bass and synth lead melody. It sounds energetic and addictive."
+    },
+    {
+      "song": 29,
+      "start_s": 245,
+      "pulse_proxy": 0.02223087733998412,
+      "caption": "This techno song features a synth playing the main melody. This is accompanied by programmed percussion playing a simple beat. A kick is played on every count. The hi-hat is played at every count of the bar. After four bars, the bass plays the root notes of the chords."
+    },
+    {
+      "song": 29,
+      "start_s": 250,
+      "pulse_proxy": 0.026821739496739674,
+      "caption": "This audio contains a digital drum with a kick on every beat. A sub-bass is inviting to dance along with a synth pad sound playing in a higher key. Then the song changes to a higher pitch than an acoustic guitar strums chords. This song may be playing in a techno club."
+    },
+    {
+      "song": 30,
+      "start_s": 15,
+      "pulse_proxy": 0.012487686686132395,
+      "caption": "A drums solo, after which there is a punchy kick and snare hits. The recording is noisy and in mono."
+    },
+    {
+      "song": 30,
+      "start_s": 20,
+      "pulse_proxy": 0.007859585989790854,
+      "caption": "This song contains a acoustic drums groove along with a bassline playing the root note. A distorted e-guitar is playing a fast melody in the lower register. In the background you can hear a distorted e-guitar being played."
+    },
+    {
+      "song": 30,
+      "start_s": 25,
+      "pulse_proxy": 0.01275500989269428,
+      "caption": "This song contains a acoustic drums running through a filter playing along with a tambourine. A e-guitar is playing a fast melody in the lower register. A male voice is singing in a higher register with a lot of reverb."
+    },
+    {
+      "song": 30,
+      "start_s": 30,
+      "pulse_proxy": 0.010911399153778907,
+      "caption": "A cowbell percussion, after which there is a punchy kick and snare hits. The recording is noisy and in mono."
+    },
+    {
+      "song": 30,
+      "start_s": 35,
+      "pulse_proxy": 0.008608825826233027,
+      "caption": "This music is instrumental. The tempo is fast with a groovy bass line, keyboard accompaniment and various percussion hits. The music is upbeat, catchy, vivacious, punchy, buoyant and high-spirited. This music is a Hard Electronica."
+    },
+    {
+      "song": 30,
+      "start_s": 40,
+      "pulse_proxy": 0.01942168323487263,
+      "caption": "This song contains someone playing a fast paced drumming rhythm along with a tambourine. A e-guitar is playing a fast melody in the lower register. A male voice is singing in a higher register with a lot of reverb."
+    },
+    {
+      "song": 30,
+      "start_s": 45,
+      "pulse_proxy": 0.012985177139851265,
+      "caption": "This music is instrumental. The tempo is fast with a groovy bass line, keyboard accompaniment, steady drumming rhythm and various percussion hits. The music is upbeat, catchy, punchy, buoyant, groovy and energetic. This music is a Hard Electronica."
+    },
+    {
+      "song": 30,
+      "start_s": 50,
+      "pulse_proxy": 0.009798777115238013,
+      "caption": "This music is instrumental. The tempo is fast with a lively drumming rhythm, percussive bass line, keyboard accompaniment and various percussion hits. The music is upbeat, catchy, punchy, buoyant and energetic. This music is a Hard Electronica."
+    },
+    {
+      "song": 30,
+      "start_s": 55,
+      "pulse_proxy": 0.00641213546817654,
+      "caption": "This audio contains someone playing a complex rhythm on tablas. A distorted e-guitar is playing a fast melody in the higher register. In the background you can hear a fast paced bassline. This song may be playing in a fast paced video game."
+    },
+    {
+      "song": 30,
+      "start_s": 60,
+      "pulse_proxy": 0.01322816074440754,
+      "caption": "This song contains someone playing a fast paced drumming rhythm along with a synth bassline. A distorted e-guitar is playing a fast melody in the lower register. A male voice is singing in a higher key and then another female voice takes over singing in a higher pitch."
+    },
+    {
+      "song": 30,
+      "start_s": 65,
+      "pulse_proxy": 0.012120276899400055,
+      "caption": "A flat male vocal, alongside harmonizing vocals, singing over tinny wooden percussion, punchy kick and snare hits, shimmering hi hats, groovy bass, long crash cymbals and electric guitar melody. It sounds aggressive and energetic."
+    },
+    {
+      "song": 30,
+      "start_s": 70,
+      "pulse_proxy": 0.011164008167485322,
+      "caption": "This audio contains someone playing a complex and fast snare rolls on the drums. This song may be playing in a fast paced concert."
+    },
+    {
+      "song": 30,
+      "start_s": 75,
+      "pulse_proxy": 0.00614591155970924,
+      "caption": "This audio contains someone playing a fast complex drum groove with a fast paced beat. A distorted e-guitar is playing a fast lead melody in the lower register. A female voice is singing in a higher register. This song may be playing for a fast paced video-game."
+    },
+    {
+      "song": 30,
+      "start_s": 80,
+      "pulse_proxy": 0.011289617416295337,
+      "caption": "This is a hardcore techno music piece. There is a fast-paced and loud electronic drumming with a distorted e-guitar playing the same melody. The rhythmic background is provided by a loud and rapid acoustic drum beat. The atmosphere is violent and aggressive."
+    },
+    {
+      "song": 30,
+      "start_s": 85,
+      "pulse_proxy": 0.022175450661964094,
+      "caption": "This audio contains someone playing a fast complex drum groove with a kick on every beat. A distorted e-guitar is playing a fast paced melody along with a e-bass. Then the song stops and you can hear a distorted e-guitar playing a melody in the midrange."
+    },
+    {
+      "song": 30,
+      "start_s": 90,
+      "pulse_proxy": 0.01623848940392482,
+      "caption": "This is a hardcore techno music piece. There is a fast-paced and loud electronic drum beat with a distorted e-guitar playing the same melody. The rhythmic background is provided by a loud and rapid acoustic drum beat. The atmosphere is violent and aggressive."
+    },
+    {
+      "song": 30,
+      "start_s": 95,
+      "pulse_proxy": 0.01062651413539669,
+      "caption": "This audio contains someone playing a fast complex drum groove with a kick on every beat. A distorted e-guitar is playing a fast paced melody along with a piano in the midrange. This song may be playing in a fast paced video-game."
+    },
+    {
+      "song": 30,
+      "start_s": 100,
+      "pulse_proxy": 0.008489824691127024,
+      "caption": "This audio contains someone playing a fast complex drum groove with a kick on every beat. A distorted e-guitar is playing a fast paced melody in the midrange. In the background you can hear a fast paced e-guitar playing along with the bass in a lower register."
+    },
+    {
+      "song": 30,
+      "start_s": 105,
+      "pulse_proxy": 0.013946673798965097,
+      "caption": "This audio contains someone playing a fast complex drum groove with a kick on every beat. A distorted e-guitar is playing a fast paced melody along with a distorted e-guitar. This song may be playing in a fast paced video game."
+    },
+    {
+      "song": 30,
+      "start_s": 110,
+      "pulse_proxy": 0.009866646696594863,
+      "caption": "This audio contains an acoustic drum set playing fast snare rolls and then adding a kick on every beat along with a distorted e-guitar. A sub bass is playing a fast paced melody along with a distorted e-guitar. This song may be playing in a fast paced video-game."
+    },
+    {
+      "song": 30,
+      "start_s": 115,
+      "pulse_proxy": 0.020674807404584564,
+      "caption": "This audio contains an acoustic drum set playing fast snare rolls and then adding in a kick on every beat along with a distorted e-guitar. A synthesizer is playing a fast lead melody in the lower register."
+    },
+    {
+      "song": 30,
+      "start_s": 120,
+      "pulse_proxy": 0.01719791516670963,
+      "caption": "This audio contains an acoustic drum set playing fast snare rolls with a fast paced groove. A distorted e-guitar is playing a fast melody in the lower register. Then the song stops and you can hear a distorted e-guitar playing along with the bass in a lower register."
+    },
+    {
+      "song": 30,
+      "start_s": 125,
+      "pulse_proxy": 0.008833364148534171,
+      "caption": "This audio contains an acoustic drum playing a fast groove with a fast paced groove on the ride. A distorted e-guitar is playing a melody along with a piano. Then the song stops and you can hear a distorted e-guitar playing along with the bass in the midrange."
+    },
+    {
+      "song": 30,
+      "start_s": 130,
+      "pulse_proxy": 0.020949896203583788,
+      "caption": "This is a hardcore techno music piece. There is a female vocalist singing melodically in the lead. The melody is being played by the keyboard while the bass guitar is playing in the background. The rhythm is being played by the acoustic drums. The atmosphere is violent."
+    },
+    {
+      "song": 30,
+      "start_s": 135,
+      "pulse_proxy": 0.015434467902324731,
+      "caption": "This audio contains someone playing a fast paced drumming with a fast paced beat. The drummer is playing a fast lead melody in a higher register along with a distorted e-guitar. This song may be playing in a fast paced video game."
+    },
+    {
+      "song": 30,
+      "start_s": 140,
+      "pulse_proxy": 0.009639172787939859,
+      "caption": "A drum solo that consists of manic tom rolls, after which there is a punchy kick and snare hits. The recording is noisy and in mono, as it was probably recorded with a phone."
+    },
+    {
+      "song": 30,
+      "start_s": 145,
+      "pulse_proxy": 0.01622464976013346,
+      "caption": "A drum solo that consists of manic tom rolls, after which there is a punchy kick and snare hits. The recording is noisy and in mono, as it was probably recorded with a phone."
+    },
+    {
+      "song": 30,
+      "start_s": 150,
+      "pulse_proxy": 0.025149512672549074,
+      "caption": "A drum roll, after which there is a punchy kick and snare hits. It sounds energetic and the recording is noisy and in mono."
+    },
+    {
+      "song": 30,
+      "start_s": 155,
+      "pulse_proxy": 0.012643186461927143,
+      "caption": "A drum solo that consists of manic tom rolls, after which there is a punchy kick and snare hits. The recording is noisy and in mono, as it was probably recorded with a phone."
+    },
+    {
+      "song": 30,
+      "start_s": 160,
+      "pulse_proxy": 0.013420254527581468,
+      "caption": "A cowbell percussion, after which there is a punchy kick and snare hits. It sounds energetic and the recording is noisy and in mono."
+    },
+    {
+      "song": 30,
+      "start_s": 165,
+      "pulse_proxy": 0.018479722147390774,
+      "caption": "This music is instrumental. The tempo is fast with a groovy bass line, keyboard accompaniment and rhythmic percussion. The music is upbeat, catchy, punchy, buoyant and energetic. This music is a Drumming lesson/ tutorial."
+    },
+    {
+      "song": 30,
+      "start_s": 170,
+      "pulse_proxy": 0.012557640203592367,
+      "caption": "A cowbell percussion, after which there is a punchy kick and snare hits. It sounds groovy, energetic and the recording is noisy and in mono."
+    },
+    {
+      "song": 30,
+      "start_s": 175,
+      "pulse_proxy": 0.0057539642590743924,
+      "caption": "This music is instrumental. The tempo is fast with a lively drumming rhythm, percussive bass line, keyboard accompaniment and various percussion hits. The music is upbeat, catchy, punchy, buoyant and energetic. This music is a Hard Electronica."
+    },
+    {
+      "song": 30,
+      "start_s": 180,
+      "pulse_proxy": 0.01167514484622452,
+      "caption": "This song contains a acoustic drums groove along with a bassline playing the root note. A distorted e-guitar is playing a fast melody in the lower register. A male voice is singing in a higher register. In the background you can hear a distorted e-guitar speaking."
+    },
+    {
+      "song": 30,
+      "start_s": 185,
+      "pulse_proxy": 0.012156292470355125,
+      "caption": "This music is an aggressive instrumental. The tempo is fast with a fast tempo, vigorous drumming rhythm, keyboard accompaniment and synthesiser arrangements. The music is violent, harsh, muffled,passionate, boisterous and menacing. This music is a Hard Electronica."
+    },
+    {
+      "song": 30,
+      "start_s": 190,
+      "pulse_proxy": 0.015020576484668468,
+      "caption": "A reverberant wooden percussion, punchy kick and snare hits, shimmering hi hats and distorted bass guitar. It sounds energetic and addictive."
+    },
+    {
+      "song": 30,
+      "start_s": 195,
+      "pulse_proxy": 0.0071320273990063895,
+      "caption": "This music is an aggressive instrumental. The tempo is fast with a fast tempo, percussive bass line, strong drumming rhythm, keyboard accompaniment and various percussion hits. The audio quality is poor."
+    },
+    {
+      "song": 30,
+      "start_s": 200,
+      "pulse_proxy": 0.012827695686255972,
+      "caption": "This song contains a fast paced drumming rhythm along with a tambourine. A synth bassline is playing a fast paced melody. In the background you can hear a distorted e-guitar panned to the right side of the speakers."
+    },
+    {
+      "song": 30,
+      "start_s": 205,
+      "pulse_proxy": 0.01414133155282135,
+      "caption": "This music is an aggressive instrumental. The tempo is fast with a vigorous drumming rhythm, tambourine beats and synthesiser arrangements. The music is loud, powerful, emphatic, sinister, scary, anticipatory, spooky and menacing. This music is a Hard Electronica."
+    },
+    {
+      "song": 30,
+      "start_s": 210,
+      "pulse_proxy": 0.016105467111174214,
+      "caption": "This audio contains a fast paced drumming rhythm along with a tambourine. The drummer is playing a complex melody in a higher register along with a distorted e-guitar. This song may be playing in a fast paced video game."
+    },
+    {
+      "song": 30,
+      "start_s": 215,
+      "pulse_proxy": 0.007473548185929366,
+      "caption": "This audio contains a fast paced drumming rhythm along with a e-guitar playing a fast paced melody. A e-guitar is playing a fast lead melody in a higher register. In the background you can hear people talking. This song may be playing in a fast paced video-game."
+    },
+    {
+      "song": 30,
+      "start_s": 220,
+      "pulse_proxy": 0.012357632546801521,
+      "caption": "This audio contains someone playing a fast paced drumming rhythm along with a tambourine. This song may be playing in an arcade video-game."
+    },
+    {
+      "song": 30,
+      "start_s": 225,
+      "pulse_proxy": 0.01595105706336738,
+      "caption": "A flat male vocal, alongside harmonizing vocals, singing over wooden percussion, punchy kick and snare hits, shimmering bells melody and groovy bass. It sounds aggressive and energetic."
+    },
+    {
+      "song": 30,
+      "start_s": 230,
+      "pulse_proxy": 0.01712348580285046,
+      "caption": "This audio contains a complex and fast paced drumming rhythm along with a synth bassline. A brass section is playing a fast lead melody in a higher register. In the background you can hear a distorted e-guitar playing along with the kick."
+    },
+    {
+      "song": 30,
+      "start_s": 235,
+      "pulse_proxy": 0.01565516056535595,
+      "caption": "This audio contains a fast paced drumming rhythm along with a crash cymbal and toms. A synthesizer is playing a fast lead melody in a higher register. Then the song breaks into the next part and a brass section is playing a fast lead melody."
+    },
+    {
+      "song": 30,
+      "start_s": 240,
+      "pulse_proxy": 0.014727064264909575,
+      "caption": "This audio contains a fast paced drumming rhythm changing the beat with a fast paced and loud groove. A synthesizer is playing a fast lead melody in a higher pitch. Then the song breaks into the next part and a e-guitar is playing a fast lead melody."
+    },
+    {
+      "song": 30,
+      "start_s": 245,
+      "pulse_proxy": 0.011893336259472854,
+      "caption": "This music is an aggressive instrumental. The tempo is fast with vigorous drumming, synthesiser arrangements and various percussion hits. The music is muffled, harsh, distorted, muffled and full of suspense. This music is a Hard Electronica."
+    },
+    {
+      "song": 30,
+      "start_s": 250,
+      "pulse_proxy": 0.011685327769915106,
+      "caption": "This audio contains a fast paced drumming rhythm along with a synth bassline. Then a brass section is playing a complex melody. In the background you can hear birds chirping. This song may be playing at a fast paced concert."
+    }
+  ],
+  "timing": "Dataset song triggers; reference MP3 copies provide caption supervision.",
+  "eeg_preprocessing": "Existing 0.3–50 Hz then 200 Hz and ±300 µV cache; average reference applied here."
+}

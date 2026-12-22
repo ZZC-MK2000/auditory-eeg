@@ -1,0 +1,17 @@
+{
+  "checkpoint_sha256": "c18273a981a9e7aa3e6de1365b872ca9bc13dad065f3b0ce857b01bf16ee016c",
+  "seed": 20261213,
+  "bootstrap": 10000,
+  "permutations": 1000,
+  "matched_linear_ridge": 0.1,
+  "split": "full_early + validation to late",
+  "outputs": {
+    "attributes.csv": "f3db97bdfb11c21b1b0c7503c7e5884d816a13a7cc28787057d325bbb594390c",
+    "listeners.csv": "aaa6604e7b486b65f80aef05ab4115663c99060048a1a032f864d6bdbedbb974",
+    "musin_beams.json": "e0a7bfd1a59f28f873e12533f5677615fd28b751fbe2a6a4fb083a8660c3aa5a",
+    "nmedt_beams.json": "f107beb88ee38d1669dc4ea2c48d9fe2e603ed58956e0d73e25ecd85c387000f",
+    "sentences.csv": "3fead0df8c3c3eeef613634f7ac6e1a675a8d556eb843243912eedb3c62da9ca",
+    "summary.csv": "1baf9417a258bc5bb6e9bf1eb4654a29de7b768815b245d062cd0efcafb1a528",
+    "trials.csv": "600ef9f600dc0ec0cedfca5af162d16cdff3df2d9d765487afc426eb633417f2"
+  }
+}

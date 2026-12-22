@@ -1,0 +1,151 @@
+{
+  "checkpoint": "c18273a981a9e7aa3e6de1365b872ca9bc13dad065f3b0ce857b01bf16ee016c",
+  "budgets": {
+    "musin": [
+      12,
+      24,
+      48,
+      60,
+      96,
+      120,
+      144,
+      168
+    ],
+    "nmedt": [
+      10,
+      20,
+      40,
+      60,
+      80,
+      120,
+      160,
+      320,
+      420
+    ],
+    "dtu": [
+      4,
+      8,
+      16,
+      32,
+      60,
+      64,
+      120,
+      128,
+      264,
+      420
+    ],
+    "NH": [
+      4,
+      8,
+      16,
+      32,
+      60,
+      64,
+      120,
+      128,
+      264,
+      304
+    ],
+    "CI": [
+      4,
+      8,
+      16,
+      32,
+      60,
+      64,
+      120,
+      128,
+      264,
+      304
+    ]
+  },
+  "inputs": {
+    "tmp\\unified\\joint_four_v1\\musin.npz": "017e6bb0f39611b2f24ec83dab65faab2d26783677d54b07df9c5e9539f2ebe2",
+    "tmp\\p0\\musin\\P.npy": "f5f855e0b492bbc94c849488fd0ba0b08a3d5c377e377ebdd26f87bba90137e7",
+    "tmp\\p0\\musin\\T.npy": "9b8863d5ab5d23a8134d34c9c81994a36bea9709301ca3bc5cbe73b553e9302c",
+    "tmp\\p0\\musin\\S.npy": "7fd082d2e5a4432a1b884dd5ca0fc5dd9f594f5605e7fcf19abbdb933e93bc87",
+    "tmp\\p0\\musin\\PTS.npy": "3db57eb072dda09619c9dfbcb233ca88e70da2436cea8332981c6f05c46b0176",
+    "tmp\\unified\\joint_four_v1\\NH.npz": "24f4fc94692b43146672016dd0601d3429f205ae6dbc06fcbf144db7ca29f0c7",
+    "tmp\\p0\\NH\\P.npy": "03ea13e9e5ef34215ae939c1a1ef53cc949c2042f9c706eeb1cc60ae897d8760",
+    "tmp\\p0\\NH\\T.npy": "48200fce588b7dd95f21fc91363f0cf9a5f72780b907e03e89a8092cb0d36976",
+    "tmp\\p0\\NH\\S.npy": "11c27583aee505936a9d9e7ab8347dd69fb49bc8175fcdf87572f4b9b2c6726e",
+    "tmp\\p0\\NH\\PTS.npy": "a188d6333c0b3f865a86310e44b851cdd3fcb18d1870d1121e8814e509028d1c",
+    "tmp\\unified\\joint_four_v1\\CI.npz": "992f5063f29e4434ecc68effb90f7c2b6761b3eb3b940c1766be13675e40df89",
+    "tmp\\p0\\CI\\P.npy": "9cc0817886bd92fb997ad235ba310b6ea41fb5eba7abeca04edd8f9bb90dd2d1",
+    "tmp\\p0\\CI\\T.npy": "aa19786eb8bbfc61024f923cf09afc579918c6cd8e17df42cf863f9623b9de45",
+    "tmp\\p0\\CI\\S.npy": "b7c8ca1289d5c20019070f6f8da18a6ce939db4c5da377d450d99a7ab8330b01",
+    "tmp\\p0\\CI\\PTS.npy": "095dd05ba88b20115abe426ef97eb5f02cf32e93525a997a54e1ce39cd926c0d",
+    "tmp\\unified\\joint_four_v1\\dtu.npz": "f1d81dbc6119f3606ff2a6a47c8940c69c7c1cb500e2e5a9780aebbad9ba0d81",
+    "tmp\\p0\\dtu\\P.npy": "2920afaac0a2e300f100e7d3c67dbd5666b7b7647c9b570155672b1dd8cfe856",
+    "tmp\\p0\\dtu\\T.npy": "6e9926fdb11013b4381c58a8452ab02be00f00aa5f95dd6d01352c6887597712",
+    "tmp\\p0\\dtu\\S.npy": "84f972f10429d6e5a805f252de9efc13ea10312de73880e4790884a2c7af3f04",
+    "tmp\\p0\\dtu\\PTS.npy": "0f0abcc70608319c980432d0480ce512bf81ac15d1ddc0081206a5c814942cc4",
+    "tmp\\unified\\joint_four_v1\\nmedt.npz": "101536cd8be47c59e9e554b5e127f39ff01e2be866f1d1d8832239c3d8da0de1",
+    "tmp\\p0\\nmedt\\P.npy": "2e07a1390e980cefc0f076444d2e2f857fd21d8dda7a345afc5d701aa1d543c0",
+    "tmp\\p0\\nmedt\\T.npy": "cd49e4d22ef0043d832ad24ae55c51815ddb3cd257f3bbed1bde4b084c663dd7",
+    "tmp\\p0\\nmedt\\S.npy": "62515e1897fa4a901171540aae98c003d69ca38144d7ba133d2fcab672cabca1",
+    "tmp\\p0\\nmedt\\PTS.npy": "bcd5e64052ab17ecb4d42d728e54c5284ad4e183cf2611813389a144d2b1eec2"
+  },
+  "dims": {
+    "musin": {
+      "P": 4384,
+      "S": 2028,
+      "T": 8336,
+      "C": 950,
+      "window": 4384,
+      "token": 4384,
+      "shared": 4384,
+      "private": 4384,
+      "PTS": 14492,
+      "Z": 128
+    },
+    "NH": {
+      "P": 1568,
+      "S": 2028,
+      "T": 1496,
+      "C": 950,
+      "window": 1568,
+      "token": 1568,
+      "shared": 1568,
+      "private": 1568,
+      "PTS": 4836,
+      "Z": 128
+    },
+    "CI": {
+      "P": 1568,
+      "S": 2028,
+      "T": 1496,
+      "C": 950,
+      "window": 1568,
+      "token": 1568,
+      "shared": 1568,
+      "private": 1568,
+      "PTS": 4836,
+      "Z": 128
+    },
+    "dtu": {
+      "P": 1568,
+      "S": 2028,
+      "T": 1496,
+      "C": 950,
+      "window": 1568,
+      "token": 1568,
+      "shared": 1568,
+      "private": 1568,
+      "PTS": 4836,
+      "Z": 128
+    },
+    "nmedt": {
+      "P": 3372,
+      "S": 2028,
+      "T": 6968,
+      "C": 950,
+      "window": 3372,
+      "token": 3372,
+      "shared": 3372,
+      "private": 3372,
+      "PTS": 12112,
+      "Z": 128
+    }
+  }
+}

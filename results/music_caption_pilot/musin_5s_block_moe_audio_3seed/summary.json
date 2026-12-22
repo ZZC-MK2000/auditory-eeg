@@ -1,0 +1,6 @@
+{
+  "manifest_sha256": "38b0fa5da64acafbb71855562ab89ee166975992dffcb2d5d7754e112e48aa79",
+  "configuration": {
+    "cache": "tmp/music_caption/musin"
+  }
+}
