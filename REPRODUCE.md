@@ -68,7 +68,7 @@ Use the authors' releases under their respective terms. Source adapters check pi
 | Input | Location |
 |---|---|
 | [LaBraM](https://github.com/935963004/LaBraM) | `LABRAM_HOME` defaults to `models/LaBraM-main`. Include `modeling_finetune.py` and `checkpoints/labram-base.pth`. Use the original LF source. |
-| [PCRNet](https://github.com/SunshineGreeny/PCRNet) | Set `PCRNET_SOURCE` to [the tested Python module](https://github.com/ZZC-MK2000/promptmix-eeg/blob/80208f660f8c89c56557cba12b78b123901edb1e/code/auditory_encoder/pcrnet_official.py) saved as `external/pcrnet_official.py`. |
+| [PCRNet](https://github.com/SunshineGreeny/PCRNet) | Set `PCRNET_SOURCE` to [the authors’ pinned model.py](https://github.com/SunshineGreeny/PCRNet/blob/0c4ab30629fa06214b2c1ad5aa670bc01bd31681/model.py) saved as `external/pcrnet_official.py`. |
 | [PredANN++](https://github.com/ShogoNoguchi/PredANNpp/tree/69ad31806249841465db45094a4f6f3059537b6a), [SongCNN](https://github.com/byteB8/es606/tree/c6f66e1870111b7dc7fc8083323d3fc943ff1e8c), [PredANN](https://github.com/JURIUENO11/PredANN/tree/a4eaa2e41a3a8bebc81eb69b6a47f7481a2ae8f8) | Set `SONG_SOURCE` to the directory containing `PredANNpp/codes_3s`, `es606/src` and `PredANN/codes_3s`. Default is `tmp/five/inspect`. The last repository is only needed for paired PredANN. |
 | Reference MP3s for paired PredANN only | Supply the matching stereo 44.1 kHz files under `NMED_SONGS/Music/`. Names are in `protocol/nmedt/song_mapping.json`. An optional local `NMED_SONGS/song_mapping.json` can rename files. The checksums must still match. |
 | Experiment A author checkpoints | Provide `papp42.ckpt`, `MuQ.ckpt`, `Surprisal-ctx16.ckpt` and `Entropy-ctx16.ckpt` in `tmp/five/`. See [required hashes](paper/five/predann_audit.py). |
