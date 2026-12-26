@@ -119,8 +119,7 @@ def frame(a, j, h, q, m, pred):
                              **{f"pred_{seed}": pred[:, i] for i, seed in enumerate(SEEDS)}))
 
 
-@torch.no_grad()
-def main():
+def load_nets():
     weights = WORK if LOCAL else OUT / "checkpoints"
     manifest = None if LOCAL else json.loads((weights / "manifest.json").read_text())["checkpoints"]
     nets = []
@@ -130,6 +129,12 @@ def main():
         net = UnifiedSpatialMoE().cuda().eval()
         net.load_state_dict(torch.load(path, map_location="cuda", weights_only=True)["model"])
         nets.append(net)
+    return nets
+
+
+@torch.no_grad()
+def main():
+    nets = load_nets()
     for n in sys.argv[1:] or SETS:
         df = replay(n, nets)
         assert df.windows.max() == FULL[n]

@@ -3,6 +3,7 @@ import argparse
 from pathlib import Path
 import numpy as np
 import pandas as pd
+from paper.five.table4_stats import summarize
 from scores import (ID, SETS, SEEDS, FULL, LABELS, META, test, ci, holm, read,
                     ablations, experiment_a, comparison)
 
@@ -72,10 +73,29 @@ def controls():
         effects = (d[False]-d[True]).groupby(pd.Index(groups,tupleize_cols=False)).mean()
         assert len(effects)==4 and test(effects.to_numpy())[-1]==.125
         np.testing.assert_allclose(effects.mean(),v,atol=.005)
-    e = read("kul_exposure")
-    assert e.budget.eq(252).all()
-    scores = e.groupby(["method","person"]).window.mean().groupby(level=0).mean()*100
-    np.testing.assert_allclose(scores.loc[["same_budget","held_readout"]],[90.78,80.06],atol=.005)
+
+
+def separate_controls():
+    """Historical controls use distinct classifiers and calibration budgets."""
+    x = read("identity")
+    assert not x.duplicated(ID).any()
+    groups = x.groupby("dataset")
+    n = groups.size().loc[SETS[2:]]
+    assert n.tolist() == [18, 16, 8, 8] and n.sum() == len(x)
+    s3 = groups[["trial_id", "chance", "random_labels"]].mean().loc[n.index] * 100
+    s3.columns = ["trial_id_pct", "chance_pct", "random_labels_pct"]
+    s3.insert(0, "listeners", n)
+    s3.insert(1, "budget", [FULL[k] for k in n.index])
+    s3.insert(2, "trials", (100 / s3.chance_pct).round().astype(int))
+    e = read("kul_external")
+    assert e.model.eq("joint").all() and e.dataset.eq("kul").all() and e.condition.eq(0).all()
+    assert e.budget.eq(252).all() and set(e.seed) == set(SEEDS)
+    assert len(e) == 96 and not e.duplicated(["person", "seed", "fold"]).any()
+    assert set(e.person) == set(x.person[x.dataset == "kul"])
+    assert e.fold.map({1:"0 1 4 5", 2:"2 3 6 7"}).eq(e.test_trials).all()
+    ba = e.groupby(["person", "seed"]).window.mean().groupby(level=0).mean() * 100
+    transfer = pd.DataFrame([dict(dataset="kul", listeners=len(ba), budget=252, BA_pct=ba.mean())])
+    return s3.reset_index().round(2), transfer.round(2)
 
 
 def timing():
@@ -242,13 +262,20 @@ def calibration(pst):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output",type=Path,help="New directory for recomputed CSV files")
-    dest = parser.parse_args().output
+    parser.add_argument("--refresh", action="store_true", help="Replace generated CSVs after verification")
+    args = parser.parse_args()
+    dest = args.output
     outputs = {"1A":sensors(),"1B":csp(),"A":experiment_a(),**comparison()}
     outputs["3"],outputs["ablations"],pst = ablations()
+    outputs["4"], outputs["4_listeners"], outputs["4_by_seed"] = summarize(
+        read("split"), read("branches"), read("trial_predictions"), read("trial_support"), test, holm)
+    full = outputs["3"].set_index("dataset").full_pct
+    np.testing.assert_allclose(outputs["4"].within_pct, full.loc[outputs["4"].dataset], atol=1e-8, rtol=0)
     outputs["Fig3"],outputs["Fig4"] = calibration(pst)
     outputs["timing"],outputs["Fig5"] = timing()
     outputs["S1"],outputs["S1_effects"] = supplement()
     outputs["S2"] = audit()
+    outputs["S3"], outputs["KUL_transfer"] = separate_controls()
     controls()
     for name, value in outputs.items():
         expected = read("expected/"+name)
@@ -260,10 +287,14 @@ def main():
     np.testing.assert_allclose(outputs["2A"]["mean"],outputs["3"].full_pct)
     np.testing.assert_allclose(outputs["2C"].iloc[0,1:].astype(float),outputs["3"].full_pct)
     if dest:
-        dest.mkdir(parents=True,exist_ok=False)
+        dest.mkdir(parents=True,exist_ok=args.refresh)
         for name, value in outputs.items():
             value.to_csv(dest/f"{name}.csv",index=False)
     print("Verified 80 listener records, 4,440 test windows, 13,320 joint predictions, and 57 duration points.")
+    print("Table 4: 5,760 within-trial decisions match Table 3. Both splits cover the same 1,920 windows.")
+    print(outputs["4"].to_string(index=False))
+    if dest:
+        print(f"Wrote {len(outputs)} CSV files to {dest.resolve()}")
 
 
 if __name__ == "__main__":

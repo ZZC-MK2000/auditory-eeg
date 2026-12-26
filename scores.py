@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 ARCHIVE = Path(__file__).with_name("data.zip")
-DIGEST = "e8e946f0b27df0eb6a61a8eb48bec5181b8cc095a22d7650c6eeaa00ac633a67"
+DIGEST = "b07e6101e03c3b8b0d4dd6110e66bacabe593818b5b57ca5f29d51b1eed43c6e"
 if not __debug__:
     raise RuntimeError("Verification requires assertions. Run Python without -O.")
 if hashlib.sha256(ARCHIVE.read_bytes()).hexdigest() != DIGEST:

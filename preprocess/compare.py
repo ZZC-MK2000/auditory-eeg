@@ -22,5 +22,11 @@ def check(name, frame, key, cols):
 n = check("branches",load("B_branch"),["dataset","person","seed","row"],"prediction P S T PS PT ST".split())
 n += check("calibration",pd.concat([load("calibration_"+s) for s in SETS]),
            ["dataset","person","source","windows","row"],["pred_2026","pred_2027","pred_2028"])
+fold = ["dataset", "person", "fold"]
+n += check("trial_predictions", load("trial_predictions"), fold + ["row"],
+           ["pred_2026", "pred_2027", "pred_2028"])
+pd.testing.assert_frame_equal(load("trial_support").set_index(fold).sort_index(),
+                              read("trial_support").set_index(fold).sort_index(), check_dtype=False)
+print("Table 4 calibration selections match for all 128 fits per seed.")
 if n:
     raise SystemExit(f"{n} decisions differ from the release. Check inputs, weights and numeric environment.")

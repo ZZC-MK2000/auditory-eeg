@@ -28,7 +28,7 @@ STEPS = {
     ],
     "train": ["fair_final"],
     "evaluate": ["fair_final_evaluate --ablate", "chapter_tables --joint",
-                 "calibration_replay", "calibration_tables"],
+                 "calibration_replay", "calibration_tables", "table4_replay"],
     "compare": ["preprocess/compare"],
     "replay": ["replay"],
     "auxiliary": ["replay", "probes", "matched", "donor", "sensors --null", "sensors",
@@ -43,13 +43,13 @@ STEPS = {
     "baselines": ["selected_alignment", "selected_models SVM EEGNet PCRNet SongCNN LaBraM PredANNpp PredANN",
                   "pooled_data", "pooled_queue", "benchmark_tables"],
     "original": ["predann_audit evaluate", "selected_predann_a", "selected_report"],
-    "archive": ["./verify --output tmp/archived_tables"],
+    "archive": ["./verify --output tmp/archived_tables --refresh"],
 }
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("stage", choices=STEPS)
+    ap.add_argument("stage", choices=STEPS, nargs="?", default="archive")
     ap.add_argument("--raw", type=Path, default=ROOT/"raw")
     ap.add_argument("--from-step", type=int, default=1, help="1-based index from --dry-run")
     ap.add_argument("--dry-run", action="store_true")
