@@ -1,4 +1,8 @@
-"""KUL 4004271. Eight non-repetition trials, ordered left/right, EEG and dry stimuli on physical clocks."""
+"""KUL v2.0 (Zenodo 4004271). Eight non-repetition trials, ordered left/right.
+
+Use the archived release time bases for EEG and dry stimuli; alignment is
+approximate, not sample-exact. See REPRODUCE.md for the v2.1 timing update.
+"""
 
 import sys, json, hashlib, os
 from pathlib import Path
